@@ -3,6 +3,396 @@
     "alkmaar"
   ],
   "items": {
+    "0abfe0b9e55c03c94286ac9bb9b7c4b975548e26d967a0196cd1dc6473cb58bb": {
+      "title": "SideQuest Festival brengt muziek en verrassende activiteiten samen in Alkmaar",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX0t3cUdQZUYzcXRaaUV5Qm1GMDRCMUlpZXZJNFpqX2haZ3N4Rl9Nak9OY0RUd00xNkJha2ZDVlZMN3NsS1JyVWdhdW9uNkxXN1Y0bGI0UDhPcFRzTFl1TVBZcU5URzF0VEVRSUVlUXBHN2NnQ0pmSXR1aXRQOWhFMTViX0pNQWZPd2U1b3V3WXkwSk80SXhXU3JDRFRrWHh6Z3FKdmpwYWVJVHpsWERNUTNuUElrQkk?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-01T08:32:10+00:00",
+      "updated": "2026-12-01T08:32:10+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Alkmaarsdagblad.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-01",
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-01T08:59+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||SideQuest Festival brengt muziek en verrassende activiteiten samen in Alkmaar|"
+    },
+    "aaa62b1914401147c03d0b239dd8a24428a630ba425d74d3b6d4c923bc79aeb5": {
+      "title": "Omgevingsvergunning verlenging beslistermijn: het plaatsen van traditionele markiezen aan voorgevel, Koorstraat 30, 1811 GP Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-558241.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-01T08:30:48+00:00",
+      "updated": "2026-12-01T08:30:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "geo": [
+        52.631167,
+        4.743412
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Koorstraat 30 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning verlenging beslistermijn: het plaatsen van traditionele markiezen aan voorgevel, Koorstraat 30, 1811 GP Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01"
+    },
+    "bf8997abfd997f1a782699726f1662785e64c0e975d3fa99735af3beace62bda": {
+      "title": "Omgevingsvergunning verlenging beslistermijn: het behouden van vier palen die op de overkapping zijn geplaatst (klimplanten), Bregwaard 50, 1824 EL Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-559189.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-01T08:30:48+00:00",
+      "updated": "2026-12-01T08:30:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "geo": [
+        52.639549,
+        4.74935
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Bregwaard 50 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning verlenging beslistermijn: het behouden van vier palen die op de overkapping zijn geplaatst (klimplanten), Bregwaard 50, 1824 EL Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01"
+    },
+    "4b4abd3f7759ae4ba39fbc5bb96ae7fd729cd101585074024a885537473b84f6": {
+      "title": "Omgevingsvergunning aangevraagd: het transformeren van een bestaand kantoorgebouw naar 58 appartementen , James Wattstraat 19, 1817 DC Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-559303.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-01T08:30:48+00:00",
+      "updated": "2026-12-01T08:30:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "geo": [
+        52.649311,
+        4.740014
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "James Wattstraat 19 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het transformeren van een bestaand kantoorgebouw naar 58 appartementen , James Wattstraat 19, 1817 DC Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01"
+    },
+    "ecd8ba3e12b342a72dc3f6e2af28c616954e6cff9bd03f345d87b957bf296440": {
+      "title": "Omgevingsvergunning ingetrokken: het schilderen van de buitenkozijnen, de langsgoot en de sierstenen , Kapelsteeg 4, 1811 ER Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-557942.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-01T08:30:48+00:00",
+      "updated": "2026-12-01T08:30:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "geo": [
+        52.629534,
+        4.749876
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Kapelsteeg 4 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning ingetrokken: het schilderen van de buitenkozijnen, de langsgoot en de sierstenen , Kapelsteeg 4, 1811 ER Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01"
+    },
+    "0f21bc1f25f8a04093d31c6a659ef184ed8da37ba1ef2788e90afcc2667cec40": {
+      "title": "Omgevingsvergunning regulier Verleend: het realiseren van een ondergeschikte horecavoorziening binnen bestaand bedrijf, Koraalstraat 9, 1812 RK Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-558624.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-01T08:30:48+00:00",
+      "updated": "2026-12-01T08:30:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "geo": [
+        52.610461,
+        4.750202
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Koraalstraat 9 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het realiseren van een ondergeschikte horecavoorziening binnen bestaand bedrijf, Koraalstraat 9, 1812 RK Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01"
+    },
+    "b3a8ead94c66e63603fa0ee7774239351da260881d1022e1e5d78c6bafa661f8": {
+      "title": "Omgevingsvergunning aangevraagd: het realiseren van 2 woningen, Herenweg 63, 1829 AB Oudorp",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-559312.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-01T08:30:48+00:00",
+      "updated": "2026-12-01T08:30:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "geo": [
+        52.63444,
+        4.774112
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Herenweg 63 te Oudorp",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het realiseren van 2 woningen, Herenweg 63, 1829 AB Oudorp|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01"
+    },
+    "6ce99b5edb25a0232d6abbdb61e502f3f0e4225af62932cc3f326d2948f76b42": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een container op 18 en 19-12-2026, Dijkgraafstraat 7, 1821 AT Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-557983.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-01T08:30:48+00:00",
+      "updated": "2026-12-01T08:30:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "geo": [
+        52.63008,
+        4.759145
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Dijkgraafstraat 7 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een container op 18 en 19-12-2026, Dijkgraafstraat 7, 1821 AT Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01"
+    },
+    "9869997e0b1b722318bfb1621c72cbab272fc911af8568baa09ca73df2cad2e1": {
+      "title": "Nr. 1420888, P. C. Boutensstraat, opheffen algemene gehandicaptenparkeerplaats",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-558354.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-01T08:30:48+00:00",
+      "updated": "2026-12-01T08:30:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "geo": [
+        52.653445,
+        4.771635
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "verkeersbesluit of -mededeling",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Nr. 1420888, P. C. Boutensstraat, opheffen algemene gehandicaptenparkeerplaats|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01"
+    },
+    "2f723bee7ccfd0f7d74c0f742b555b34818beb5108e7ff1772ef6873eca9557b": {
+      "title": "Omgevingsvergunning aangevraagd: het maken van een inrit, bij perceel Marijkelaan 3 aan kant Magrietlaan, Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-558348.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-01T08:30:48+00:00",
+      "updated": "2026-12-01T08:30:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "bij perceel Marijkelaan 3 aan kant Magrietlaan, Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het maken van een inrit, bij perceel Marijkelaan 3 aan kant Magrietlaan, Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01"
+    },
+    "5efd92e6deca61511c280995b9f9a78b34f91c4d412820544808726552962f21": {
+      "title": "Omgevingsvergunning regulier Verleend: het tijdelijk opvangen van daklozen in de winterperiode, Pettemerstraat 17, 1823 CW Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-558868.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-01T08:30:48+00:00",
+      "updated": "2026-12-01T08:30:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "geo": [
+        52.637741,
+        4.750732
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Pettemerstraat 17 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het tijdelijk opvangen van daklozen in de winterperiode, Pettemerstraat 17, 1823 CW Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01"
+    },
+    "f4777932bfba46dbfa1d100aac3b5af0a39b122a81515e755cc59140f47b56db": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een tijdelijke woonunit, Kanaaldijk 209, 1831 BD Koedijk",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-558006.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-01T08:30:48+00:00",
+      "updated": "2026-12-01T08:30:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "geo": [
+        52.670097,
+        4.753035
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Kanaaldijk 209 te Koedijk",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een tijdelijke woonunit, Kanaaldijk 209, 1831 BD Koedijk|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01"
+    },
     "2a686fe72f01fa7f9a43f09ec332b532cd798abd8b8640675c9fc53f85c0b6f7": {
       "title": "Oranje bankjes in Alkmaar vragen aandacht voor geweld in huis: ‘Je staat er niet alleen voor’",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb2VFUHRoRlgtXzd4d2JmRlozZURkaWFaTmlGakdXYWxRTERMLWRyVm5rQXczODlESTBmS2FGbktJN3B0SXRSMHBSMThuSF9ZLTB4QjIycXNCYVFBU05CSHV6QkhuVnpzenhPbk1mdW5PdDVHN25tRkVxeGVBWlZSZzZwTmhlTkJVa1UyUHpXWExwUTRrOFRGR255V2lYMU5FamJRREdoY1JaajlKNUF1S0JmeVJWc1psdWpDb0ZsWVg5UFptbjJPTTJTc2c?oc=5",
@@ -17834,7 +18224,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 17 november 2026 · agendapunt 2.3 Aandeelhoudersvergadering (AVA) en Opdrachtgeversoverleg Ontwikkelingsbedrijf Noord-Holland Noord d.d. 19 november 2026 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "6701d180904e5a754c2e4d90241fbbd8290c4f2bec95763e876596957a869dbf",
-      "content_checked": "2026-12-01T02:03:02+00:00",
+      "content_checked": "2026-12-01T08:32:24+00:00",
       "kw_sig": "4f53cda18c2b|6701d180904e5a754c2e4d90241fbbd8290c4f2bec95763e876596957a869dbf|Bijlage 10. OGO Bijlage 5 - 260916 Overzicht Plusopdrachten 2027 tbv OGO|B&W Openbare besluiten college dinsdag 17 november 2026 · agendapunt 2.3 Aandeelhoudersvergadering (AVA) en Opdrachtgeversoverleg Ontwikkelingsbedrijf Noord-Holland Noord d.d. 19 november 2026 (Marco Wiesehahn-Vrijman)"
     },
     "68199430503308ad85d923f6050964b6170a29438f66a356f31e916362473735": {
@@ -17864,7 +18254,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 17 november 2026 · agendapunt 2.3 Aandeelhoudersvergadering (AVA) en Opdrachtgeversoverleg Ontwikkelingsbedrijf Noord-Holland Noord d.d. 19 november 2026 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "42b18af990ca4b34a80af507e3088be5232b948e106aa528a2d4b74aab9418e6",
-      "content_checked": "2026-12-01T02:03:03+00:00",
+      "content_checked": "2026-12-01T08:32:25+00:00",
       "kw_sig": "4f53cda18c2b|42b18af990ca4b34a80af507e3088be5232b948e106aa528a2d4b74aab9418e6|Bijlage 11. OGO Bijlage 6 - Oplegnotitie OGO Actieagenda MKB Dienstverlening|B&W Openbare besluiten college dinsdag 17 november 2026 · agendapunt 2.3 Aandeelhoudersvergadering (AVA) en Opdrachtgeversoverleg Ontwikkelingsbedrijf Noord-Holland Noord d.d. 19 november 2026 (Marco Wiesehahn-Vrijman)"
     },
     "ee63e19a8e2878f86ec4d59a9a1a679cb9a6f37fd1a3a2163ef5793510818739": {
@@ -217988,14 +218378,14 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-01T08:00:53+00:00",
+        "checked": "2026-12-01T08:30:48+00:00",
         "ok": true,
-        "count": 429,
-        "new": 0,
-        "note": "Laatste 30 dagen: 429 van 429 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 440,
+        "new": 11,
+        "note": "Laatste 30 dagen: 440 van 440 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-01T08:01:08+00:00",
+        "checked": "2026-12-01T08:31:06+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -218003,7 +218393,7 @@
         "note": "10 van 15 vergaderingen in venster bijgewerkt; 892 documenten bekend. Dekking: vergaderingen van 2026-10-02 t/m 2027-01-15 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-01T08:01:09+00:00",
+        "checked": "2026-12-01T08:31:08+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -218011,40 +218401,40 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-01T08:01:10+00:00",
+        "checked": "2026-12-01T08:31:09+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-01T08:02:10+00:00",
+        "checked": "2026-12-01T08:32:10+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-01T08:02:14+00:00",
+        "checked": "2026-12-01T08:32:14+00:00",
         "ok": true,
-        "count": 48,
+        "count": 45,
         "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Alkmaar, De Rijp, Driehuizen, Graft, Grootschermer, Koedijk, Markenbinnen, Noordeinde, Oost-Graftdijk, Oterleek, Oudorp, Schermerhorn, Starnmeer, Stompetoren, Ursem, West-Graftdijk, Zuidschermer. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-01T08:02:33+00:00",
+        "checked": "2026-12-01T08:32:25+00:00",
         "ok": true,
-        "count": 13,
+        "count": 2,
         "errors": 0,
-        "note": "13 documenten gecontroleerd (13 pdf), 723 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "2 documenten gecontroleerd (2 pdf), 723 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-01T08:02:33+00:00",
+        "checked": "2026-12-01T08:32:25+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-01T08:02:33+00:00",
+        "checked": "2026-12-01T08:32:25+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -218060,7 +218450,7 @@
     },
     "meetings": {
       "170604ef-321c-4dd4-b448-72939e18b362": {
-        "checked": "2026-12-01T08:00:53+00:00",
+        "checked": "2026-12-01T08:30:48+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-20",
@@ -218068,7 +218458,7 @@
         "documents": 1
       },
       "68637b20-8a26-4252-9b11-458e7128428e": {
-        "checked": "2026-12-01T08:00:53+00:00",
+        "checked": "2026-12-01T08:30:48+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-06",
@@ -218327,7 +218717,7 @@
         "label": "dinsdag 6 januari 2026"
       },
       "66f82c03-7aee-49c8-9507-5db1639e8cea": {
-        "checked": "2026-12-01T08:00:53+00:00",
+        "checked": "2026-12-01T08:30:48+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-07",
@@ -218335,7 +218725,7 @@
         "documents": 18
       },
       "dcc6411b-600b-4103-9480-0c96305035a4": {
-        "checked": "2026-12-01T08:00:53+00:00",
+        "checked": "2026-12-01T08:30:48+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-06",
@@ -218622,7 +219012,7 @@
         "label": "dinsdag 6 januari 2026"
       },
       "a20aa4f9-d62a-47ac-838c-e215c3c93652": {
-        "checked": "2026-12-01T08:00:53+00:00",
+        "checked": "2026-12-01T08:30:48+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-20",
@@ -218630,7 +219020,7 @@
         "documents": 71
       },
       "76d0f4f5-e1b7-4995-b9f2-74d91963993a": {
-        "checked": "2026-12-01T07:30:45+00:00",
+        "checked": "2026-12-01T08:30:48+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-27",
@@ -218646,7 +219036,7 @@
         "documents": 64
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2026-12-01T07:30:45+00:00",
+        "checked": "2026-12-01T08:30:48+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -218654,7 +219044,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2026-12-01T07:30:45+00:00",
+        "checked": "2026-12-01T08:30:48+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -218694,7 +219084,7 @@
         "documents": 40
       },
       "27f30b34-b856-4ee3-ab56-d1a4c3a9d4f3": {
-        "checked": "2026-12-01T07:30:45+00:00",
+        "checked": "2026-12-01T08:30:48+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-24",
@@ -218702,7 +219092,7 @@
         "documents": 1
       },
       "39bab978-e3d4-406f-86d2-60e143ad5468": {
-        "checked": "2026-12-01T07:30:45+00:00",
+        "checked": "2026-12-01T08:30:48+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-24",
@@ -218711,7 +219101,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-01T08:00:56+00:00"
+      "alkmaar": "2026-12-01T08:30:51+00:00"
     },
     "reports": {
       "alkmaar": {
