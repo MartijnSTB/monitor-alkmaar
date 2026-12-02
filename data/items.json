@@ -3,6 +3,46 @@
     "alkmaar"
   ],
   "items": {
+    "c148cf961056d5866804694547bcab3027e9a448c413f6821b9b88ea9e20f4ca": {
+      "title": "Middelbrand op Elisabethtuinen in Alkmaar",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmVJckJOQnBIM0oyN1VuNTdhM252cmVUeXRxYS1xT1FrRldMNHhNY3dXaXN0QW41eHZ2aUZ5VlAtU0dGLTF0ZkUwd3V4bkRJeHdaSHBORE1YVGpHRjJzUVNFM1ROcjZsZGJtbGR3NkVLXzJYNS0wdUozTzkxc1Zlbl91UzNuT2NkOU1leFJQOWpuZw?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-02T04:32:07+00:00",
+      "updated": "2026-12-02T04:32:07+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "AD.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-02",
+      "doc_date": "2026-12-02",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-02T02:40+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Middelbrand op Elisabethtuinen in Alkmaar|"
+    },
+    "3555875857077fb8e3b4056fc6c575719b1e4d6db448c831666c9647768ece96": {
+      "title": "Gemeente Bloemendaal was volgens de wethouder helemaal niet op de hoogte van nieuwbouwplannen Kennemerhart voor zorglocatie De Rijp. ’Er is geen contact geweest’",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNRGRuNHFFU0JUNG9lcHJjLV9mZ05feE55aFBIa0tqd2ZqQ1B4d09WSExkbTByeDFMOUJWOTVKVy1GOGpCYWRrQlV2MUlDeVNTdndib3VlN1ZObE9XeHhqRXdJUzFoNzNDNWtDQ2dKdE9Ka2ZPN1lSZGF4amp6WU5RcE1RYmNROFF0aDNwZjltZFV5NC1sMnZhdVJDODloYTdDWHFqbTVxTVJaUTVRdGlMVmR2SlBkZm9TNVhIeXJWaS1EXzhmcUxqUERBdDRJUmRkbG9jRThia05BVkNLam1PQ0tubDFVVUwtZFM0b216TXROOWV1TXh2VHAxYmVxMkZIMk9qZkxKekt4RHROazU0eWZSQllObl8wWjMxQ3lUeFdHMl9NbkFTX3hWVFJYdFh4RXRjN1p3WWlKNE5RSHVMTw?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-02T04:32:07+00:00",
+      "updated": "2026-12-02T04:32:07+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Haarlems Dagblad",
+      "media_match": "kop",
+      "last_seen": "2026-12-02",
+      "doc_date": "2026-12-02",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-02T05:07+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gemeente Bloemendaal was volgens de wethouder helemaal niet op de hoogte van nieuwbouwplannen Kennemerhart voor zorglocatie De Rijp. ’Er is geen contact geweest’|"
+    },
     "d6038139688b748b449769f191ed1ea27883690de604c2f6ad9c327d0352c8e7": {
       "title": "Middelbrand op Elisabethtuinen in Alkmaar",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0dFcDl0MnpyS2NKSm1sWWg3LTVyd1hBWm5pTnp6Nm5UUm1GZ1E2dU9JR3BMXzN2RmNMSm5nUWcwTTZPeUtkSi15azJhbGNxMDlPRGotSzJKQ0I1ZjE0aDBrX3pUcDVBaDNjRmJNYS1MXy1mWXNXeXpNZkVuZnVBY0s4T3NzdUs1YWxKbXNRbTBEUQ?oc=5",
@@ -96,7 +136,7 @@
       "kind": "media",
       "media_bron": "DagjeWeg",
       "media_match": "kop",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "doc_date": "2026-11-30",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-11-30T06:02+01:00",
@@ -16296,7 +16336,7 @@
       "kw_sig": "4f53cda18c2b|96d2e8205e4ff5a536d4b299628647d7ee8c7051b4c999179d4a9ea9f2f38e4b|Vier Alkmaar Ontzet: Alkmaarse Glorie staat centraal|Op donderdag 8 oktober kleurt Alkmaar weer rood-wit voor Alkmaar Ontzet. Dit jaar staat de viering in het teken van ‘Alkmaars Glorie’. Met dit thema worden Alkmaarders die door de eeuwen heen hebben bijgedragen aan de ontwikkeling van de stad en de dorpen in het zonnetje gezet. Van bijzondere gebeurtenissen uit het verleden tot de inzet van inwoners van nu. Samen maken zij het verhaal van Alkmaar.",
       "missing_count": 0,
       "text_hash": "96d2e8205e4ff5a536d4b299628647d7ee8c7051b4c999179d4a9ea9f2f38e4b",
-      "content_checked": "2026-12-01T04:03:12+00:00",
+      "content_checked": "2026-12-02T04:32:41+00:00",
       "changes": [
         {
           "at": "2026-10-23T11:02:12+00:00",
@@ -44558,7 +44598,7 @@
       "excerpt": "B&W Agenda dinsdag 27 oktober 2026 · agendapunt Agenda collegevergadering van 27 oktober 2026 · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "0f20369b05dc6936c3e6b859a19a367758303450968ff7648c906876b2e07461",
-      "content_checked": "2026-12-01T04:03:02+00:00",
+      "content_checked": "2026-12-02T04:32:31+00:00",
       "kw_sig": "4f53cda18c2b|0f20369b05dc6936c3e6b859a19a367758303450968ff7648c906876b2e07461|Agenda Collegevergadering van 27 oktober 2026|B&W Agenda dinsdag 27 oktober 2026 · agendapunt Agenda collegevergadering van 27 oktober 2026 · ook in 1 andere vergadering(en)"
     },
     "64ca29446e273cd609566cc086ee5e60a73425f7dad36f031be517b061a43750": {
@@ -50460,7 +50500,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 1 Besluitenlijst collegevergadering van 27 oktober 2026",
       "missing_count": 0,
       "text_hash": "b3e7afba01479fcea53907cfa8b06711f8a566a16e77468da0b519eda957e90b",
-      "content_checked": "2026-12-01T04:03:24+00:00",
+      "content_checked": "2026-12-02T04:32:44+00:00",
       "kw_sig": "4f53cda18c2b|b3e7afba01479fcea53907cfa8b06711f8a566a16e77468da0b519eda957e90b|Besluitenlijst Collegevergadering van 27 oktober 2026|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 1 Besluitenlijst collegevergadering van 27 oktober 2026"
     },
     "510cce8209ae25dd5803f6aae199c27945375584d9298f698a54a21589352db5": {
@@ -52262,7 +52302,7 @@
       "kw_sig": "4f53cda18c2b|fbcdfa35788940fd2ea7257e97560007ea0e7138951efd5e5edb2ed2de65539e|Raadsinformatiebrief Evaluatie Uitvoeringsplan Cultuur 2025-2028|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 4.8 Raadsinformatiebrief Evaluatie Uitvoeringsplan Cultuur 2025-2028 en uitnodiging Cultuur in Uitvoering",
       "missing_count": 0,
       "text_hash": "fbcdfa35788940fd2ea7257e97560007ea0e7138951efd5e5edb2ed2de65539e",
-      "content_checked": "2026-12-01T04:02:50+00:00"
+      "content_checked": "2026-12-02T04:32:19+00:00"
     },
     "62a0c9060faef94029766c2c9997ddd0828f120682e78511ad42e091ee92a842": {
       "title": "GS besluitenlijst 20 oktober 2026",
@@ -52292,7 +52332,7 @@
       "kw_sig": "4f53cda18c2b|d6364431581a964fd1589ee053e9427952518e3124b4b19787eec98476679df4|GS besluitenlijst 20 oktober 2026|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 5.1 Besluitenlijst Gedeputeerde Staten Noord-Holland van 20 oktober 2026",
       "missing_count": 0,
       "text_hash": "d6364431581a964fd1589ee053e9427952518e3124b4b19787eec98476679df4",
-      "content_checked": "2026-12-01T04:03:06+00:00"
+      "content_checked": "2026-12-02T04:32:35+00:00"
     },
     "bdf763c45fef40e171f98dff504104b10697405366500c88a192bcaeb4bcf2a6": {
       "title": "Brief aan PS over Handreiking woningbouw kern en dorpslint",
@@ -52322,7 +52362,7 @@
       "kw_sig": "4f53cda18c2b|71ce49619f348087cd2d4f481f906fef19071cc5b6705f5dc9665103ac1695ea|Brief aan PS over Handreiking woningbouw kern en dorpslint|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 5.2.1 Besluit 7: Handreiking woningbouw kern en dorpslint_2026",
       "missing_count": 0,
       "text_hash": "71ce49619f348087cd2d4f481f906fef19071cc5b6705f5dc9665103ac1695ea",
-      "content_checked": "2026-12-01T04:03:10+00:00"
+      "content_checked": "2026-12-02T04:32:39+00:00"
     },
     "0bd2abb5e51fd8747fc371d6077fa4e74fc1d05e0fc825651df70c6f8c330b8b": {
       "title": "Handreiking woningbouw kern en dorpslint_2026",
@@ -52352,7 +52392,7 @@
       "kw_sig": "4f53cda18c2b||Handreiking woningbouw kern en dorpslint_2026|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 5.2.1 Besluit 7: Handreiking woningbouw kern en dorpslint_2026",
       "missing_count": 0,
       "file_hash": "groot|attachment; filename=\"Handreiking woningbouw kern en dorpslint_2026.pdf\"; filename*=UTF-8''Handreiking%20woningbouw%20kern%20en%20dorpslint_2026.pdf|49be6b2a2a8624fcf9b2934d86efb08356ac42beaf592d8e5bc2112161224dbf",
-      "content_checked": "2026-12-01T04:03:17+00:00"
+      "content_checked": "2026-12-02T04:32:42+00:00"
     },
     "cc0234ab9cbbb0348635df9049b7292797152ae6531cb4c90322246606bf94ae": {
       "title": "B&W Agenda dinsdag 27 oktober 2026",
@@ -53547,9 +53587,9 @@
       "published_at": "2026-10-27T16:48+01:00",
       "published_at_source": "RSS-feed",
       "excerpt": "test",
-      "missing_count": 67,
+      "missing_count": 68,
       "text_hash": "b738aa9c7875399e5f6cd301fc6c038dc979ea47bc4ca1e995f2653aa06211b8",
-      "content_checked": "2026-12-01T04:03:18+00:00",
+      "content_checked": "2026-12-02T04:32:43+00:00",
       "kw_sig": "4f53cda18c2b|b738aa9c7875399e5f6cd301fc6c038dc979ea47bc4ca1e995f2653aa06211b8|test|test",
       "changes": [
         {
@@ -53593,9 +53633,9 @@
       "published_at": "2026-10-27T16:11+01:00",
       "published_at_source": "RSS-feed",
       "excerpt": "test",
-      "missing_count": 67,
+      "missing_count": 68,
       "text_hash": "b738aa9c7875399e5f6cd301fc6c038dc979ea47bc4ca1e995f2653aa06211b8",
-      "content_checked": "2026-12-01T04:03:19+00:00",
+      "content_checked": "2026-12-02T04:32:44+00:00",
       "kw_sig": "4f53cda18c2b|b738aa9c7875399e5f6cd301fc6c038dc979ea47bc4ca1e995f2653aa06211b8|test|test",
       "changes": [
         {
@@ -191106,7 +191146,7 @@
       "kw_sig": "4f53cda18c2b|79ff1e93c684e7fe2981f69b2c819714514cea3b437159091b8fee93dbb90534|Concept Regionaal Water- en Bodemprogramma 2028-2033|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.2.3 Concept Regionaal Water- en Bodemprogramma 2028-2033 (besluit 4)",
       "missing_count": 0,
       "text_hash": "79ff1e93c684e7fe2981f69b2c819714514cea3b437159091b8fee93dbb90534",
-      "content_checked": "2026-12-01T04:02:42+00:00"
+      "content_checked": "2026-12-02T04:32:14+00:00"
     },
     "d0e149dd985e3291093a276e0e758ad3c84d9aa56b9e8d8d4031ac479c0896e5": {
       "title": "Brief aan PS over informatievoorziening uitvoering en handhaving",
@@ -191136,7 +191176,7 @@
       "kw_sig": "4f53cda18c2b|c6a434294428b99c4d448a3cfa498fc22b31c7a4635fad03212078bc29670f29|Brief aan PS over informatievoorziening uitvoering en handhaving|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.2.4 Informatievoorziening Uitvoering en handhaving provinciale bedrijven 16 sept 26 (besluit 11)",
       "missing_count": 0,
       "text_hash": "c6a434294428b99c4d448a3cfa498fc22b31c7a4635fad03212078bc29670f29",
-      "content_checked": "2026-12-01T04:02:45+00:00"
+      "content_checked": "2026-12-02T04:32:15+00:00"
     },
     "e6b9014060d69a8a7f04b0dd5d2dff9b6d0264cfdc71f01a94156c6beee45e4b": {
       "title": "Brief aan PS over voortgang realisatie NNN, Natuurherstel en KTA",
@@ -191166,7 +191206,7 @@
       "kw_sig": "4f53cda18c2b|0d8d0b61fd1c85206eb0e998b73b50902fc2a19f59a4fe9cca2a5a775b8ba8da|Brief aan PS over voortgang realisatie NNN, Natuurherstel en KTA|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.2.5 Vernieuwd Programma Natuurnetwerk, voortgang NNN Realisatie (besluit 13)",
       "missing_count": 0,
       "text_hash": "0d8d0b61fd1c85206eb0e998b73b50902fc2a19f59a4fe9cca2a5a775b8ba8da",
-      "content_checked": "2026-12-01T04:02:46+00:00"
+      "content_checked": "2026-12-02T04:32:17+00:00"
     },
     "4f69bdb7476876993f7ea2299cd2af76230f6d23a1d898ce651f70aa8629206e": {
       "title": "Landelijke Voortgangsrapportage Natuur 2025",
@@ -191196,7 +191236,7 @@
       "kw_sig": "4f53cda18c2b||Landelijke Voortgangsrapportage Natuur 2025|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.2.5 Vernieuwd Programma Natuurnetwerk, voortgang NNN Realisatie (besluit 13)",
       "missing_count": 0,
       "file_hash": "groot|attachment; filename=\"Landelijke Voortgangsrapportage Natuur 2025.pdf\"; filename*=UTF-8''Landelijke%20Voortgangsrapportage%20Natuur%202025.pdf|ce026f1d489d8df54e8a6fd75cc6851a265d8c3903d3508c49f7fd7a4e85bef0",
-      "content_checked": "2026-12-01T04:02:49+00:00"
+      "content_checked": "2026-12-02T04:32:18+00:00"
     },
     "d88854ab7149a1adc09ffbe5b0f8a93cd028ebc06e0780fb0f1cb0a90806d1d2": {
       "title": "Memo Overzicht Bossenstrategie versie 16 sept",
@@ -191226,7 +191266,7 @@
       "kw_sig": "4f53cda18c2b|2c1bdfb64dd58e53b1ce4cc16770c64270a4942db242c74833c5e2c4893a0d0c|Memo Overzicht Bossenstrategie versie 16 sept|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.2.5 Vernieuwd Programma Natuurnetwerk, voortgang NNN Realisatie (besluit 13)",
       "missing_count": 0,
       "text_hash": "2c1bdfb64dd58e53b1ce4cc16770c64270a4942db242c74833c5e2c4893a0d0c",
-      "content_checked": "2026-12-01T04:02:51+00:00"
+      "content_checked": "2026-12-02T04:32:19+00:00"
     },
     "5a611f9682d6e3da358bdce36336dc9d2f3ca0a7137be18ab3ff8cd56957a32c": {
       "title": "Programma Natuurnetwerk 2027",
@@ -191256,7 +191296,7 @@
       "kw_sig": "4f53cda18c2b|07a4243a5ab96d78f586c0c4053d139a3c4fd94c6d9b7e2f70b0d0e099beeef4|Programma Natuurnetwerk 2027|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.2.5 Vernieuwd Programma Natuurnetwerk, voortgang NNN Realisatie (besluit 13)",
       "missing_count": 0,
       "text_hash": "07a4243a5ab96d78f586c0c4053d139a3c4fd94c6d9b7e2f70b0d0e099beeef4",
-      "content_checked": "2026-12-01T04:02:55+00:00"
+      "content_checked": "2026-12-02T04:32:22+00:00"
     },
     "243025545f94fa1616f01842d6a2264339607c91b5cd331bddeef3dd1d4cd3d3": {
       "title": "Voortgangsrapportage KTA 2026",
@@ -191286,7 +191326,7 @@
       "kw_sig": "4f53cda18c2b|bd7d3f57640bc97959f9e8dd46360e3810fe8bad5d52491208174ef5c4f05935|Voortgangsrapportage KTA 2026|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.2.5 Vernieuwd Programma Natuurnetwerk, voortgang NNN Realisatie (besluit 13)",
       "missing_count": 0,
       "text_hash": "bd7d3f57640bc97959f9e8dd46360e3810fe8bad5d52491208174ef5c4f05935",
-      "content_checked": "2026-12-01T04:02:57+00:00"
+      "content_checked": "2026-12-02T04:32:22+00:00"
     },
     "a55a28c1d5b2fabda1631d0fd3e3a9310e1dd0544df87261ca67601e7c8e596b": {
       "title": "Voortgangsrapportage Programma Natuurherstel 2026",
@@ -191316,7 +191356,7 @@
       "kw_sig": "4f53cda18c2b|c4e869d0befff48af08f41254384ee3c007862ba97ad2f62ef61b2c8c1f5e224|Voortgangsrapportage Programma Natuurherstel 2026|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.2.5 Vernieuwd Programma Natuurnetwerk, voortgang NNN Realisatie (besluit 13)",
       "missing_count": 0,
       "text_hash": "c4e869d0befff48af08f41254384ee3c007862ba97ad2f62ef61b2c8c1f5e224",
-      "content_checked": "2026-12-01T04:02:58+00:00"
+      "content_checked": "2026-12-02T04:32:23+00:00"
     },
     "2f2e3553bc3ef58695817a153025a5a63744747542afe688b944a10828b0b55f": {
       "title": "Brief aan PS over Natuurbeheerplan 2027",
@@ -191346,7 +191386,7 @@
       "kw_sig": "4f53cda18c2b|564f0741f47c02cbb705f7651a813ca2706806eb01ebcf2c814e9b46e6e0c06c|Brief aan PS over Natuurbeheerplan 2027|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.2.6 Natuurbeheerplan 2027 (besluit 15)",
       "missing_count": 0,
       "text_hash": "564f0741f47c02cbb705f7651a813ca2706806eb01ebcf2c814e9b46e6e0c06c",
-      "content_checked": "2026-12-01T04:03:00+00:00"
+      "content_checked": "2026-12-02T04:32:29+00:00"
     },
     "20b9710e64991ab41fb86836bf60e8fd0eb76c576c93769576312ffa805c68e1": {
       "title": "Ontwerp Natuurbeheerplan 2027",
@@ -191376,7 +191416,7 @@
       "kw_sig": "4f53cda18c2b|fc15fae4d92479a158c4d3b9cdc7c1d7966e4e3acfc4b0f42a78b05826c687e8|Ontwerp Natuurbeheerplan 2027|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.2.6 Natuurbeheerplan 2027 (besluit 15)",
       "missing_count": 0,
       "text_hash": "fc15fae4d92479a158c4d3b9cdc7c1d7966e4e3acfc4b0f42a78b05826c687e8",
-      "content_checked": "2026-12-01T04:03:01+00:00"
+      "content_checked": "2026-12-02T04:32:30+00:00"
     },
     "54bbe80b5b1ad6795b1ce32ae648958889095a99e6191613162cc3b91a05098a": {
       "title": "Brief aan PS over vervolg alle prioritaire projecten iNHi 2024- 2028 en start iNHi 2028-2032",
@@ -191406,7 +191446,7 @@
       "kw_sig": "4f53cda18c2b|72069220bdca7fcbe4a02700f323ef6adfc61c6be92fcb5e0041dc54637cab53|Brief aan PS over vervolg alle prioritaire projecten iNHi 2024- 2028 en start iNHi 2028-2032|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.2.7 Vervolg prioritaire projecten iNHi 2024-2028 (besluit 16)",
       "missing_count": 0,
       "text_hash": "72069220bdca7fcbe4a02700f323ef6adfc61c6be92fcb5e0041dc54637cab53",
-      "content_checked": "2026-12-01T04:03:04+00:00"
+      "content_checked": "2026-12-02T04:32:31+00:00"
     },
     "0b972c4599074dd82b57d6e9c3718dabc32223dc7d086c0aa1892950b871e7c3": {
       "title": "Rapport investeringsstrategie voor de Noord-Hollandse infrastructuur 2024-2028",
@@ -191436,7 +191476,7 @@
       "kw_sig": "4f53cda18c2b||Rapport investeringsstrategie voor de Noord-Hollandse infrastructuur 2024-2028|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.2.7 Vervolg prioritaire projecten iNHi 2024-2028 (besluit 16)",
       "missing_count": 0,
       "file_hash": "groot|attachment; filename=\"Rapport investeringsstrategie voor de Noord-Hollandse infrastructuur 2024-2028.pdf\"; filename*=UTF-8''Rapport%20investeringsstrategie%20voor%20de%20Noord-Hollandse%20infrastructuur%202024-2028.pdf|bc1e5dc6eeeb96eaf87f56eba424c2b2e1607786944475ae90b1a624284653a5",
-      "content_checked": "2026-12-01T04:03:06+00:00"
+      "content_checked": "2026-12-02T04:32:36+00:00"
     },
     "59ee3d127cb5d0ca12a88e2dab81232caf05e8d21b5f3995e5066e3065f58615": {
       "title": "20261002 VNG Lobbymemo",
@@ -191466,7 +191506,7 @@
       "kw_sig": "4f53cda18c2b|e21df83a3817d7d8de30b524495eb55fc74c533697e0f1be24da6b1b96696fa8|20261002 VNG Lobbymemo|B&W Openbare besluiten college dinsdag 6 oktober 2026 · agendapunt 5.3 VNG Lobbymemo",
       "missing_count": 0,
       "text_hash": "e21df83a3817d7d8de30b524495eb55fc74c533697e0f1be24da6b1b96696fa8",
-      "content_checked": "2026-12-01T04:03:09+00:00"
+      "content_checked": "2026-12-02T04:32:38+00:00"
     },
     "d3441596ab9a823b3421a4a8051306969ee60610b61f2e569c28600c842651dd": {
       "title": "B&W Openbare besluiten college woensdag 7 oktober 2026",
@@ -219038,14 +219078,14 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-02T04:00:53+00:00",
+        "checked": "2026-12-02T04:30:42+00:00",
         "ok": true,
         "count": 440,
         "new": 0,
         "note": "Laatste 30 dagen: 440 van 440 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-02T04:01:36+00:00",
+        "checked": "2026-12-02T04:30:58+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -219053,7 +219093,7 @@
         "note": "10 van 16 vergaderingen in venster bijgewerkt; 893 documenten bekend. Dekking: vergaderingen van 2026-10-03 t/m 2027-01-16 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-02T04:01:37+00:00",
+        "checked": "2026-12-02T04:31:06+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -219061,38 +219101,40 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-02T04:01:38+00:00",
+        "checked": "2026-12-02T04:31:07+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-02T04:02:39+00:00",
+        "checked": "2026-12-02T04:32:07+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-02T04:02:39+00:00",
+        "checked": "2026-12-02T04:32:11+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 55,
+        "new": 2,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Alkmaar, De Rijp, Driehuizen, Graft, Grootschermer, Koedijk, Markenbinnen, Noordeinde, Oost-Graftdijk, Oterleek, Oudorp, Schermerhorn, Starnmeer, Stompetoren, Ursem, West-Graftdijk, Zuidschermer. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-02T04:02:53+00:00",
+        "checked": "2026-12-02T04:32:44+00:00",
         "ok": true,
-        "count": 11,
+        "count": 22,
         "errors": 0,
-        "note": "11 documenten gecontroleerd (10 pdf), 724 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "22 documenten gecontroleerd (16 pdf), 724 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-02T04:02:53+00:00",
+        "checked": "2026-12-02T04:32:44+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-02T04:02:53+00:00",
+        "checked": "2026-12-02T04:32:44+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -219108,7 +219150,7 @@
     },
     "meetings": {
       "170604ef-321c-4dd4-b448-72939e18b362": {
-        "checked": "2026-12-02T04:00:53+00:00",
+        "checked": "2026-12-02T04:30:42+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-20",
@@ -219116,7 +219158,7 @@
         "documents": 1
       },
       "68637b20-8a26-4252-9b11-458e7128428e": {
-        "checked": "2026-12-02T04:00:53+00:00",
+        "checked": "2026-12-02T04:30:42+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-06",
@@ -219375,7 +219417,7 @@
         "label": "dinsdag 6 januari 2026"
       },
       "66f82c03-7aee-49c8-9507-5db1639e8cea": {
-        "checked": "2026-12-02T04:00:53+00:00",
+        "checked": "2026-12-02T04:30:42+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-07",
@@ -219383,7 +219425,7 @@
         "documents": 18
       },
       "dcc6411b-600b-4103-9480-0c96305035a4": {
-        "checked": "2026-12-02T04:00:53+00:00",
+        "checked": "2026-12-02T04:30:42+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-06",
@@ -219686,7 +219728,7 @@
         "documents": 1
       },
       "f339467e-beb6-47d2-9d1f-e8fd285b0283": {
-        "checked": "2026-12-02T03:30:46+00:00",
+        "checked": "2026-12-02T04:30:42+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-27",
@@ -219710,7 +219752,7 @@
         "documents": 41
       },
       "bd0b6951-d6cf-4609-9cf9-810712dbd67d": {
-        "checked": "2026-12-02T03:30:46+00:00",
+        "checked": "2026-12-02T04:30:42+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-10",
@@ -219718,7 +219760,7 @@
         "documents": 1
       },
       "d8a8b9b0-d4f7-4b40-bd69-8939700e04b6": {
-        "checked": "2026-12-02T03:30:46+00:00",
+        "checked": "2026-12-02T04:30:42+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-10",
@@ -219726,7 +219768,7 @@
         "documents": 43
       },
       "250bb8c3-b2a9-4eda-b56e-44f612becf26": {
-        "checked": "2026-12-02T03:30:46+00:00",
+        "checked": "2026-12-02T04:30:42+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-17",
@@ -219734,7 +219776,7 @@
         "documents": 1
       },
       "983827f6-8833-455c-80d9-c880a2263c1b": {
-        "checked": "2026-12-02T03:30:46+00:00",
+        "checked": "2026-12-02T04:30:42+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-17",
@@ -219758,7 +219800,7 @@
         "documents": 70
       },
       "5d972321-133b-47e6-b996-a042578567e5": {
-        "checked": "2026-12-02T03:30:46+00:00",
+        "checked": "2026-12-02T04:30:42+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-01",
@@ -219767,7 +219809,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-02T04:00:56+00:00"
+      "alkmaar": "2026-12-02T04:30:44+00:00"
     },
     "reports": {
       "alkmaar": {
