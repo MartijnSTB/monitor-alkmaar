@@ -3,6 +3,66 @@
     "alkmaar"
   ],
   "items": {
+    "152075aab98ca3cc400d4eb309665294f09b52424037bba92c42f1ab378129c1": {
+      "title": "Nachtbus N50 tussen Alkmaar en Den Oever blijft definitief rijden",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ3oydV9WVjhaYm1fbHoyVVUtRVRTQXVURXdYSGl0a3BJQTZPN1Nqcms0YjBlSTZObk9xS1h4RDVScnkxb05EaEpVcVpoTlJGMVJydEZyVDE3WERNLUNxTlRveUhyLXpYNG1GcURxY0F4bHVmVVo3ZDNrSlF0c3BFVFd1Und3RmYtMGZubUgyUTdxSnVXYjJqVmg0ZWw?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-03T15:32:42+00:00",
+      "updated": "2026-12-03T15:32:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Noordkop247",
+      "media_match": "kop",
+      "last_seen": "2026-12-03",
+      "doc_date": "2026-12-03",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-03T13:35+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Nachtbus N50 tussen Alkmaar en Den Oever blijft definitief rijden|"
+    },
+    "d8e940ae68df412a1d8de46d123d71d2fc472501a1b67192e4915758a2e66224": {
+      "title": "De Parallel keert terug in Alkmaar met nacht vol industrial hard techno",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHNSa2hrcEZkMFp5aE5zeWVtX1dUd0kwRU00d3R0SVBXdGl4bWZRWl9MTUk1RlkwRmp6U3ItZnNlQzI0eXhkOTR1dk5MWWlISnhLWlFwYW9mNjVXbkkwMmJFOVZDQVRacFNSX3RXcGx5ajVRYjMyczRCZjJOYmVGSlpMdW9iY2g3bk9hT2UtUGtZWGpmTEZDbVlKQ1E5aDFCS0RHeGdkbXBNb1k?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-03T15:32:42+00:00",
+      "updated": "2026-12-03T15:32:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "AD.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-03",
+      "doc_date": "2026-12-03",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-03T16:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||De Parallel keert terug in Alkmaar met nacht vol industrial hard techno|"
+    },
+    "db4f9956a35dc103d02a993fe9a45ac8fd080c7a404f3e523c11249cbfa36fb3": {
+      "title": "Stroomstoring in Alkmaar opgelost",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0b2o1b3lmTm9kWTlTSk1xSVBmZF9JWElNZTBWX1NoajhEdkpfc3pJX0xBQmlqNG8wMDVrSVRwcjAwV3FQV3BMQWlpRFVjdDVJRU9xdlJJWDI1RkhIblllT0Z3U04wSkdUd1BJanJnR2dHMFM3enJYcQ?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-03T15:32:42+00:00",
+      "updated": "2026-12-03T15:32:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "AD.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-03",
+      "doc_date": "2026-12-03",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-03T15:16+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Stroomstoring in Alkmaar opgelost|"
+    },
     "5ae06226dc01e8e586f6a5cbdd1f3e59c5642b925cf6828ab84ff758aaa89c3a": {
       "title": "Nachtbus van Alkmaar naar Den Oever blijft definitief rijden",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdDhjUGJWNXJYb2VPSEJvcHMxYjdSMmJFTHpZNDhiNWFhaHI5NDQ0MlpnQnFJM1hXUlZkSC1RV1hUbnhSZ3ZNYmthU1gxa2FpdkVsM0ZQSnRfUlpOeEQyQ3lMSUZqY29kbnhVbTZPcTJ0WUxRb1YzUHljczVJMUpZanA5c1k0bk50VnVDenZXRlE4N0JBNFdnN2M3bXFrUDR6M2c?oc=5",
@@ -222323,22 +222383,22 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T15:00:57+00:00",
+        "checked": "2026-12-03T15:31:01+00:00",
         "ok": true,
         "count": 452,
         "new": 0,
         "note": "Laatste 30 dagen: 452 van 452 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-03T15:02:00+00:00",
-        "ok": false,
+        "checked": "2026-12-03T15:31:39+00:00",
+        "ok": true,
         "count": 10,
         "new": 0,
-        "error": "B&W Agenda 2026: 429 Client Error: Too Many Requests for url: https://alkmaar",
+        "error": null,
         "note": "10 van 16 vergaderingen in venster bijgewerkt; 894 documenten bekend. Dekking: vergaderingen van 2026-10-04 t/m 2027-01-17 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-03T15:02:02+00:00",
+        "checked": "2026-12-03T15:31:40+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -222346,40 +222406,40 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-03T15:02:03+00:00",
+        "checked": "2026-12-03T15:31:41+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-03T15:03:03+00:00",
+        "checked": "2026-12-03T15:32:41+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-03T15:03:07+00:00",
+        "checked": "2026-12-03T15:32:45+00:00",
         "ok": true,
-        "count": 97,
-        "new": 0,
+        "count": 99,
+        "new": 3,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Alkmaar, De Rijp, Driehuizen, Graft, Grootschermer, Koedijk, Markenbinnen, Noordeinde, Oost-Graftdijk, Oterleek, Oudorp, Schermerhorn, Starnmeer, Stompetoren, Ursem, West-Graftdijk, Zuidschermer. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-03T15:03:15+00:00",
+        "checked": "2026-12-03T15:32:45+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "errors": 0,
-        "note": "3 documenten gecontroleerd (2 pdf), 726 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "0 documenten gecontroleerd (0 pdf), 726 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-03T15:03:15+00:00",
+        "checked": "2026-12-03T15:32:45+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-03T15:03:15+00:00",
+        "checked": "2026-12-03T15:32:46+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -222395,7 +222455,7 @@
     },
     "meetings": {
       "170604ef-321c-4dd4-b448-72939e18b362": {
-        "checked": "2026-12-03T15:00:57+00:00",
+        "checked": "2026-12-03T15:31:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-20",
@@ -222403,7 +222463,7 @@
         "documents": 1
       },
       "68637b20-8a26-4252-9b11-458e7128428e": {
-        "checked": "2026-12-03T15:00:57+00:00",
+        "checked": "2026-12-03T15:31:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-06",
@@ -222662,7 +222722,7 @@
         "label": "dinsdag 6 januari 2026"
       },
       "66f82c03-7aee-49c8-9507-5db1639e8cea": {
-        "checked": "2026-12-03T15:00:57+00:00",
+        "checked": "2026-12-03T15:31:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-07",
@@ -222670,7 +222730,7 @@
         "documents": 18
       },
       "dcc6411b-600b-4103-9480-0c96305035a4": {
-        "checked": "2026-12-03T15:00:57+00:00",
+        "checked": "2026-12-03T15:31:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-06",
@@ -222957,7 +223017,7 @@
         "label": "dinsdag 6 januari 2026"
       },
       "a20aa4f9-d62a-47ac-838c-e215c3c93652": {
-        "checked": "2026-12-03T14:30:44+00:00",
+        "checked": "2026-12-03T15:31:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-20",
@@ -222965,7 +223025,7 @@
         "documents": 71
       },
       "76d0f4f5-e1b7-4995-b9f2-74d91963993a": {
-        "checked": "2026-12-03T14:30:44+00:00",
+        "checked": "2026-12-03T15:31:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-27",
@@ -222981,7 +223041,7 @@
         "documents": 64
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2026-12-03T14:30:44+00:00",
+        "checked": "2026-12-03T15:31:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -222989,7 +223049,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2026-12-03T14:30:44+00:00",
+        "checked": "2026-12-03T15:31:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -223029,7 +223089,7 @@
         "documents": 40
       },
       "27f30b34-b856-4ee3-ab56-d1a4c3a9d4f3": {
-        "checked": "2026-12-03T14:30:44+00:00",
+        "checked": "2026-12-03T15:31:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-24",
@@ -223037,7 +223097,7 @@
         "documents": 1
       },
       "39bab978-e3d4-406f-86d2-60e143ad5468": {
-        "checked": "2026-12-03T14:30:44+00:00",
+        "checked": "2026-12-03T15:31:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-24",
@@ -223054,7 +223114,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-03T15:01:02+00:00"
+      "alkmaar": "2026-12-03T15:31:08+00:00"
     },
     "reports": {
       "alkmaar": {
