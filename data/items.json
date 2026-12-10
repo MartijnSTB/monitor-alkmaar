@@ -3,6 +3,832 @@
     "alkmaar"
   ],
   "items": {
+    "0e93a6203fcca19449dfe91c546d971db4d792aab4374c50de3d77fe92018f73": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Noorderstraat 48, 1486 MZ West-Graftdijk",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575774.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.557563,
+        4.794013
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Noorderstraat 48 te West-Graftdijk",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Noorderstraat 48, 1486 MZ West-Graftdijk|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "4b49fcfbe82c0e5e8f9fba6c9624af6473e11d7f52b27e4967ecea1a3b47bb15": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Arendsweg 34, 1826 JD Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575831.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.658941,
+        4.768961
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Arendsweg 34 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Arendsweg 34, 1826 JD Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "6a876634bad2d8b708e2d1bdf14810764ffa8e351bcf32246eaf7d8dda2ab399": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een container van 14-12-26 t/m 18-12-26, Langestraat 109, 1811 JE Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-576303.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.632169,
+        4.745077
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Langestraat 109 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een container van 14-12-26 t/m 18-12-26, Langestraat 109, 1811 JE Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "d088d5a3ddd3191dbb534a6e1f3bdcf9f41bf800c9098ffd58504a01ac618235": {
+      "title": "Omgevingsvergunning regulier Verleend: het plaatsen van een bouwdepot van 03-10-26 t/m 28-5-27, hoek Jupiterstraat, Herenweg Oudorp",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575920.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "hoek Jupiterstraat, Herenweg Oudorp",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het plaatsen van een bouwdepot van 03-10-26 t/m 28-5-27, hoek Jupiterstraat, Herenweg Oudorp|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "e27c1a2070759c9c9129eda2bcd69ef5301da590d693a6fe4c81943621c86751": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een container van 18-12-26 t/m 21-12-26, Lekerwaard 32, 1824 HC Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-574663.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.643197,
+        4.755606
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Lekerwaard 32 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een container van 18-12-26 t/m 21-12-26, Lekerwaard 32, 1824 HC Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "31c44f97d8b06a82be67495b837f5f1aab1b0cdc2961f9319d2078ff552d2380": {
+      "title": "Algemene plaatselijke verordening Aangevraagd: Evenementenvergunning, het organiseren van Rijper Kerstmarkt op 12-12-2026, Grote Dam 6, 1483 BK De Rijp",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-574644.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.559382,
+        4.849761
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "evenementenvergunning",
+      "locatie": "Grote Dam 6 te De Rijp",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Algemene plaatselijke verordening Aangevraagd: Evenementenvergunning, het organiseren van Rijper Kerstmarkt op 12-12-2026, Grote Dam 6, 1483 BK De Rijp|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "5c51262521fd1b545ee9c2518536c5ee5ff2521651110a9ca57b9699e226adc3": {
+      "title": "Omgevingsvergunning regulier Verleend: het plaatsen van 12 houten palen van 1,90m voor het geleiden van druivenplanten, t.h.v. Bergerweg 98, Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575642.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "t.h.v. Bergerweg 98, Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het plaatsen van 12 houten palen van 1,90m voor het geleiden van druivenplanten, t.h.v. Bergerweg 98, Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "e40c731aff76dbc4df07af015e154b5b2f2aca6b7b572945e28807d7e09063fa": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Smederij 10, 1825 HV Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575807.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.662286,
+        4.754208
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Smederij 10 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Smederij 10, 1825 HV Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "4716b4af8a771460115f2987cf03cef6a50f05a9bd3041df9ff5d483aaddf8e1": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Kajakstraat 11, 1826 DN Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575820.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.654588,
+        4.760207
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Kajakstraat 11 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Kajakstraat 11, 1826 DN Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "a11965d729daa7826f2d27fe68e5b18984cb1fdc6032cdb3a5d1347b28ebb18e": {
+      "title": "Omgevingsvergunning regulier Verleend: het plaatsen van een autolaadkraan op 3-12-26, Burgemeester Palingstraat 17, 1814 HE Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-574943.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.623699,
+        4.739085
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Burgemeester Palingstraat 17 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het plaatsen van een autolaadkraan op 3-12-26, Burgemeester Palingstraat 17, 1814 HE Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "7e14e2ef30d9090d87ba4d151b7d18869a74222c57910ba853fc8711263ba38f": {
+      "title": "Omgevingsvergunning aangevraagd: het aanleggen van middenspanningskabels (Helix), Mesdaglaan en diverse locaties, Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-576528.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Mesdaglaan en diverse locaties, Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het aanleggen van middenspanningskabels (Helix), Mesdaglaan en diverse locaties, Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "bce6b23bdccc5010c57aca65a1c85f918f0462988ac58d92eb09aefa21befca1": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Macedoniëstraat 28, 1827 CL Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575448.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.66426,
+        4.763511
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Macedoniëstraat 28 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Macedoniëstraat 28, 1827 CL Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "216ddd816b559611c6aefb2716747b149279157084b57a960bcf1a1178ad6d9f": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Sperwerstraat 1, 1826 KL Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575841.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.664546,
+        4.771117
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Sperwerstraat 1 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Sperwerstraat 1, 1826 KL Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "a505b230d8c087130ac473a5851099d2f87b8385e9a0a62bfc7ae460855a2073": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een dakkapel op de voorgevel, Vogelweg 153, 1826 HL Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-574983.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.66161,
+        4.768458
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Vogelweg 153 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een dakkapel op de voorgevel, Vogelweg 153, 1826 HL Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "9745d8add353111af7a1c7d3659c13f20907b8cfad021fb24599e7d23d23954e": {
+      "title": "Algemene plaatselijke verordening Verleend: Evenementenvergunning, het organiseren van Hielander whisky Festival op 12 en 13 februari 2027, Grote Kerk, Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575829.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "evenementenvergunning",
+      "locatie": "Grote Kerk, Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Algemene plaatselijke verordening Verleend: Evenementenvergunning, het organiseren van Hielander whisky Festival op 12 en 13 februari 2027, Grote Kerk, Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "f6324b0417636da9a37ff7dc61c5aa2f6feb7a870a8b3c54546f7b2c081ab50f": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Beneluxplein 1, 1825 RT Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575474.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.65425,
+        4.757029
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Beneluxplein 1 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Beneluxplein 1, 1825 RT Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "44206745f8df2b76f75d9437920b49d60204dcddfc8b8a2763e62cae7463015a": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een dakkapel aan de voor- en achterzijde van de woning, Joke Smitstraat 8, 1827 LV Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-576339.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.66625,
+        4.768942
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Joke Smitstraat 8 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een dakkapel aan de voor- en achterzijde van de woning, Joke Smitstraat 8, 1827 LV Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "9ef2c6be6d7cacbeb57844461c78884fd3a986c3bc57ff93ca575cc0d6e3cf9f": {
+      "title": "Omgevingsvergunning aangevraagd: het uitvoeren van funderingsherstel aan een woning, Zuideinde 15, 1843 JL Grootschermer",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575043.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.581812,
+        4.849884
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Zuideinde 15 te Grootschermer",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het uitvoeren van funderingsherstel aan een woning, Zuideinde 15, 1843 JL Grootschermer|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "8d70cf6ff34c38605fdc388b41666f6988ae09d27c23e5d839acf4f6072595ee": {
+      "title": "Omgevingsvergunning ingetrokken: het plaatsen van een autolaadkraan op 16-11-2026, Klareweid 32, 1831 BS Koedijk",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575506.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.672066,
+        4.753882
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Klareweid 32 te Koedijk",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning ingetrokken: het plaatsen van een autolaadkraan op 16-11-2026, Klareweid 32, 1831 BS Koedijk|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "ba4698b928b1b1376af52df67b019980242c574496a1569d1eb5a808bb187479": {
+      "title": "Omgevingsvergunning regulier Verleend: het plaatsen van een container van 11-12-26 t/m 14-12-26, op een parkeerplaats t.h.v. Lekerwaard 32",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575728.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "op een parkeerplaats t.h.v. Lekerwaard 32",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het plaatsen van een container van 11-12-26 t/m 14-12-26, op een parkeerplaats t.h.v. Lekerwaard 32|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "4894f6d10bbb7aaebecf5360f31e8f2520950a9e498d3d1ec45dc5f12de008b9": {
+      "title": "Algemene plaatselijke verordening Aangevraagd: Evenementenvergunning, het organiseren van De dijkloop op 4 april 2027, Saskerstraat 22, 1831 CR Koedijk",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575139.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.675476,
+        4.754357
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "evenementenvergunning",
+      "locatie": "Saskerstraat 22 te Koedijk",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "het organiseren van de Dijkloop op 4 april 2027",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Algemene plaatselijke verordening Aangevraagd: Evenementenvergunning, het organiseren van De dijkloop op 4 april 2027, Saskerstraat 22, 1831 CR Koedijk|het organiseren van de Dijkloop op 4 april 2027"
+    },
+    "dbb894f27ad70eae22d133eb56138490e0a6ec2bfb3dd980261a0a2835798a28": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Graveurstraat 79, 1825 EH Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575792.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.657582,
+        4.747579
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Graveurstraat 79 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Graveurstraat 79, 1825 EH Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "6e119b3997b82b71a9cd7dd0cdcbb294e9f4328ee65f9e0a623150e748bee0ab": {
+      "title": "Omgevingsvergunning regulier Verleend: het plaatsen van een container van 4-1 t/m 3-2 2027, Varnebroek 7, 1815 HA Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575539.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.629145,
+        4.740782
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Varnebroek 7 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het plaatsen van een container van 4-1 t/m 3-2 2027, Varnebroek 7, 1815 HA Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "c9c199a31da509490dc52823b81550283c59ac6b3bbd6bfec043b4b7abb2d174": {
+      "title": "Algemene plaatselijke verordening Verleend: Evenementenvergunning, het organiseren van de Vijfdorpentocht op 31 december 2026, Ursem",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-576068.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "evenementenvergunning",
+      "locatie": "Ursem",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Algemene plaatselijke verordening Verleend: Evenementenvergunning, het organiseren van de Vijfdorpentocht op 31 december 2026, Ursem|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "b7c34db62455f3c9abc75faf174d077bfca75fa12d7dea98098ef877ed8b0032": {
+      "title": "Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, De Hertog 1, Koedijk",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575489.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-10T08:30:46+00:00",
+      "updated": "2026-12-10T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.675831,
+        4.753648
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "De Hertog 1 te Koedijk",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, De Hertog 1, Koedijk|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
     "475138f67d8b4216163b9034803a04ef8d511a1753234b3febf7e70b55958d7e": {
       "title": "UITagenda: Activiteiten op 9 december 2026 in Alkmaar - Pagina 5",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOcHJBZUYyUVJ4SVh6aUZuSXE1Y2RaVWpQenhhQzFNdHhEMENCc0x2Q2xPZ0s4OC01YXV0M0VTSE9TVFFkcnBlWEVzU3RpaTUwekxOa19ycDAwc2c3alhrY3dvbW5ZbVVNWVVPS3pNLUY?oc=5",
@@ -233247,14 +234073,14 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T08:14:04+00:00",
+        "checked": "2026-12-10T08:30:46+00:00",
         "ok": true,
-        "count": 427,
-        "new": 0,
-        "note": "Laatste 30 dagen: 427 van 427 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 452,
+        "new": 25,
+        "note": "Laatste 30 dagen: 452 van 452 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T08:14:19+00:00",
+        "checked": "2026-12-10T08:31:02+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -233262,7 +234088,7 @@
         "note": "10 van 15 vergaderingen in venster bijgewerkt; 946 documenten bekend. Dekking: vergaderingen van 2026-10-11 t/m 2027-01-24 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-10T08:14:20+00:00",
+        "checked": "2026-12-10T08:31:09+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -233270,38 +234096,38 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-10T08:14:21+00:00",
+        "checked": "2026-12-10T08:31:10+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-10T08:15:21+00:00",
+        "checked": "2026-12-10T08:32:11+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-10T08:15:21+00:00",
+        "checked": "2026-12-10T08:32:11+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-10T08:15:31+00:00",
+        "checked": "2026-12-10T08:32:30+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "errors": 0,
-        "note": "3 documenten gecontroleerd (3 pdf), 778 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "0 documenten gecontroleerd (0 pdf), 778 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-10T08:15:31+00:00",
+        "checked": "2026-12-10T08:32:30+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-10T08:15:31+00:00",
+        "checked": "2026-12-10T08:32:30+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -233317,7 +234143,7 @@
     },
     "meetings": {
       "170604ef-321c-4dd4-b448-72939e18b362": {
-        "checked": "2026-12-10T08:14:04+00:00",
+        "checked": "2026-12-10T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-20",
@@ -233879,7 +234705,7 @@
         "label": "dinsdag 6 januari 2026"
       },
       "a20aa4f9-d62a-47ac-838c-e215c3c93652": {
-        "checked": "2026-12-10T08:14:04+00:00",
+        "checked": "2026-12-10T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-20",
@@ -233887,7 +234713,7 @@
         "documents": 71
       },
       "76d0f4f5-e1b7-4995-b9f2-74d91963993a": {
-        "checked": "2026-12-10T08:14:04+00:00",
+        "checked": "2026-12-10T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-27",
@@ -233895,7 +234721,7 @@
         "documents": 1
       },
       "f339467e-beb6-47d2-9d1f-e8fd285b0283": {
-        "checked": "2026-12-10T08:14:04+00:00",
+        "checked": "2026-12-10T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-27",
@@ -233903,7 +234729,7 @@
         "documents": 64
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2026-12-10T08:14:04+00:00",
+        "checked": "2026-12-10T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -233911,7 +234737,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2026-12-10T08:01:05+00:00",
+        "checked": "2026-12-10T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -233935,7 +234761,7 @@
         "documents": 43
       },
       "250bb8c3-b2a9-4eda-b56e-44f612becf26": {
-        "checked": "2026-12-10T08:01:05+00:00",
+        "checked": "2026-12-10T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-17",
@@ -233943,7 +234769,7 @@
         "documents": 1
       },
       "983827f6-8833-455c-80d9-c880a2263c1b": {
-        "checked": "2026-12-10T08:01:05+00:00",
+        "checked": "2026-12-10T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-17",
@@ -233967,7 +234793,7 @@
         "documents": 70
       },
       "5d972321-133b-47e6-b996-a042578567e5": {
-        "checked": "2026-12-10T08:01:05+00:00",
+        "checked": "2026-12-10T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-01",
@@ -233975,7 +234801,7 @@
         "documents": 1
       },
       "ca29ba7d-e204-4036-8f78-fe5b960f2f4e": {
-        "checked": "2026-12-10T08:01:05+00:00",
+        "checked": "2026-12-10T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-01",
@@ -233992,7 +234818,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-10T08:01:07+00:00"
+      "alkmaar": "2026-12-10T08:30:49+00:00"
     },
     "reports": {
       "alkmaar": {
