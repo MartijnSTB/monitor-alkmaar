@@ -3,6 +3,133 @@
     "alkmaar"
   ],
   "items": {
+    "7f096bee7ee1bf23d256d81d7ddb4325ba20e299e77388b0f3bca7583b793bc6": {
+      "title": "Leerlingen blij met plannen voor groener schoolplein",
+      "url": "https://www.alkmaar.nl/nieuws/leerlingen-blij-met-plannen-voor-groener-schoolplein/",
+      "source": "Nieuws",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-11-30T15:31:08+00:00",
+      "updated": "2026-12-15T20:32:20+00:00",
+      "last_change": "2026-12-15T20:32:20+00:00",
+      "hash": "",
+      "revisions": 3,
+      "doc_date": "2026-11-30",
+      "doc_date_label": "publicatiedatum",
+      "publication_date": "2026-11-30",
+      "last_seen": "2026-12-15",
+      "published_at": "2026-11-30T17:23+01:00",
+      "published_at_source": "RSS-feed",
+      "excerpt": "De leerlingen van de St. Matthiasschool in Overdie reageerden blij toen zij hoorden dat hun schoolplein een flinke opknapbeurt krijgt....",
+      "missing_count": 0,
+      "text_hash": "a15a626c48ee01d3f874644eee3491a7f747f74becad87cf443428087f263efe",
+      "content_checked": "2026-12-15T20:32:20+00:00",
+      "kw_sig": "4f53cda18c2b|a15a626c48ee01d3f874644eee3491a7f747f74becad87cf443428087f263efe|Leerlingen blij met plannen voor groener schoolplein|De leerlingen van de St. Matthiasschool in Overdie reageerden blij toen zij hoorden dat hun schoolplein een flinke opknapbeurt krijgt....",
+      "changes": [
+        {
+          "at": "2026-12-14T13:32:45+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden",
+            "Dinsdag 15 december 2026 sluiten we iets eerder, namelijk om 15.30 uur.",
+            "Excuses voor het ongemak."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-15T20:32:20+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Aangepaste openingstijden",
+            "Dinsdag 15 december 2026 sluiten we iets eerder, namelijk om 15.30 uur.",
+            "Excuses voor het ongemak."
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "d0e728562613a925b981dfecd3d82830be42b5a9f435163f425348cdf5949e3f": {
+      "title": "UITagenda: Activiteiten op 15 december 2026 in Alkmaar",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGa0tvdEpobl9YS0RNVWtnQzJodkQ1NTlndzZVMWtzazRKeHpZNmdoUEZlM1ZOQ3EwamRmdU9UdmlWOUlYNVRrQ1VBanBUczUxYWpLZzZJbTRtSTlYZ1pUVms2ejlDMGJv?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-15T20:32:15+00:00",
+      "updated": "2026-12-15T20:32:15+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "DagjeWeg",
+      "media_match": "kop",
+      "last_seen": "2026-12-15",
+      "doc_date": "2026-12-15",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-15T17:48+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||UITagenda: Activiteiten op 15 december 2026 in Alkmaar|"
+    },
+    "70e5724ff04670f7c2d0d0e2da73da00df3b425b2d51290cd4c1e35b589c8662": {
+      "title": "Man gewond bij steekincident in park Alkmaar, zoektocht naar dader(s)",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRURQVHRSMGVoYjdXdF8yTlZmMFI3X2Z3T1hRYVJjNjhOVnYwM2ZwbGdXdHZISHg1Rk9ub1hhLW9kZ2VkT1FPMUFKVXQ1Z3RqaUVMME9hX1ZvLS1mSzZZWnFEb1ktRGZBeEFFUDNScDBXLUpjWnNoZTZSUnJBZTFwZm1iaWhCc3NGUDBzQ3N3d1gtRHFsSTM0M0FycV9ta0tCSmtzTmcwV2xOMmR6UDRYUDAwZmgzNEVRSUVsemRILVVWOWxjZUJEcWhOYw?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-15T20:32:15+00:00",
+      "updated": "2026-12-15T20:32:15+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Noordhollands Dagblad",
+      "media_match": "kop",
+      "last_seen": "2026-12-15",
+      "doc_date": "2026-12-15",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-15T21:16+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Man gewond bij steekincident in park Alkmaar, zoektocht naar dader(s)|"
+    },
+    "02cb42dfc0ce7181a31278c3b37a038c4046a4e68ddb4ab5c3413d20ff81999f": {
+      "title": "Man gewond bij steekincident in park aan Europaboulevard Alkmaar [FOTO'S]",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUzdaOXh2WUMwZW11c1NXdFc1MHk3VGlNelpvcWRpdWc1X2dwcmQtUng5Ny04ZFZTR0FtTGpodm5rX2I1QjdfemR4aEY1QndEaWdtbUlPS1lFWWdLMHlmeUVOdklDZW4wMFRzYVE0UVFjZDJLWkUyMXZwYXB3R3NkZG1xRUU0S1hDR3d4a2p6TTdaTVRzRUd4RXQ3MjFpc0FNZ0xtZDJn?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-15T20:32:15+00:00",
+      "updated": "2026-12-15T20:32:15+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "BeatFM",
+      "media_match": "kop",
+      "last_seen": "2026-12-15",
+      "doc_date": "2026-12-15",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-15T21:16+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Man gewond bij steekincident in park aan Europaboulevard Alkmaar [FOTO'S]|"
+    },
+    "ca2e029bae4d1f714b8188c6a16bf4abc782453723ec0e2bfa03750dfbdb814f": {
+      "title": "Man gewond aan been na steekpartij, politie zoekt dader",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVV80bExzSURsX1RuTkJ3UnBkcmtkSzN4WHJQQXVSRE1xQTdTVEZSdmpSYVdTNHk3c3NyWVVna29rV0FCbXEzaGxkMG5hTHBqVm5nV1dnM2dKd2pQeFJiVzlSX0FXdDlVN09PaU10LS1fd3V2VlVINWVQNDJ1cTdrQWFFRi1yODBZOWdxQWdQM0RkS2ZIWGJr?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-15T20:32:15+00:00",
+      "updated": "2026-12-15T20:32:15+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "NH Nieuws",
+      "media_match": "tekst",
+      "last_seen": "2026-12-15",
+      "doc_date": "2026-12-15",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-15T21:25+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Man gewond aan been na steekpartij, politie zoekt dader|"
+    },
     "0f604c02b820d5eb06892dcf07aa6ebcbb4608b0d1b6892e1062952f5aee649b": {
       "title": "Ook komende 1 januari is weer nieuwjaarsduik in Alkmaar in Emmakwartier [VIDEO]",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNVJLV2t1cDJvMFlkcjFwYnJwMW1NRFlDT0tfV1NsejltOWEtTzMyZ181UXBEMmJnVmdxdXhEZFNkX0FGUVRTa3ZaOEpGM3FsQXZyZ1hHQVR3emVvWmU5ZDdTTEdwUy1QTmYzc2dpM3BuRmk0UnkydzFCdXlkVW5Hd2VOR0JremhITnhBbndFeVZFQXVQTFBkdE02a1hYZ29wek0wNU1uX2ZMaEwtRFJF?oc=5",
@@ -4414,42 +4541,6 @@
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Op de verkeerde tijd, op de verkeerde plek. Prullenbak in boom na explosie park Oosterhout in Alkmaar, fietser zwaargewond: ’Het zou je maar gebeuren’|"
     },
-    "7f096bee7ee1bf23d256d81d7ddb4325ba20e299e77388b0f3bca7583b793bc6": {
-      "title": "Leerlingen blij met plannen voor groener schoolplein",
-      "url": "https://www.alkmaar.nl/nieuws/leerlingen-blij-met-plannen-voor-groener-schoolplein/",
-      "source": "Nieuws",
-      "gemeente": "alkmaar",
-      "first_seen": "2026-11-30T15:31:08+00:00",
-      "updated": "2026-12-14T13:32:45+00:00",
-      "last_change": "2026-12-14T13:32:45+00:00",
-      "hash": "",
-      "revisions": 2,
-      "doc_date": "2026-11-30",
-      "doc_date_label": "publicatiedatum",
-      "publication_date": "2026-11-30",
-      "last_seen": "2026-12-15",
-      "published_at": "2026-11-30T17:23+01:00",
-      "published_at_source": "RSS-feed",
-      "excerpt": "De leerlingen van de St. Matthiasschool in Overdie reageerden blij toen zij hoorden dat hun schoolplein een flinke opknapbeurt krijgt....",
-      "missing_count": 0,
-      "text_hash": "55020fdf77813e73f1aa30b35821f0a11bd46a4536d51994e4ddee097e9717f3",
-      "content_checked": "2026-12-14T20:02:31+00:00",
-      "kw_sig": "4f53cda18c2b|55020fdf77813e73f1aa30b35821f0a11bd46a4536d51994e4ddee097e9717f3|Leerlingen blij met plannen voor groener schoolplein|De leerlingen van de St. Matthiasschool in Overdie reageerden blij toen zij hoorden dat hun schoolplein een flinke opknapbeurt krijgt....",
-      "changes": [
-        {
-          "at": "2026-12-14T13:32:45+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Aangepaste openingstijden",
-            "Dinsdag 15 december 2026 sluiten we iets eerder, namelijk om 15.30 uur.",
-            "Excuses voor het ongemak."
-          ],
-          "removed": []
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "f4730f8100de208c61fc9caf589ae13acf7747ccda8acf895efdfc27a0795be7": {
       "title": "Betaald parkeren als oplossing tijdens bouw bij station Alkmaar Noord",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0E0OXNabmZfMlNfeXlZdjhxWjc0bDZxcktKZ1JrdlJ4T1QxRVdEZmFxMk9RbFFva3FqS2xrZ2FweDN1QmM2YWJ2VXJ6aVhHekxndkgyUHVfbTAwTm9DVmdJcUR2RFlYMmZZN2JnV0l2amtsaktoWTRiNHNqbEJSbEh3eWZEUl9hMU9DYmZwVWFTRE5nRzJkZFRQbUJaYkM0LXVwOHZKMlJEcVBDOTUzWU5qbkU?oc=5",
@@ -4703,7 +4794,7 @@
       "kind": "media",
       "media_bron": "112Meldkamer.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "doc_date": "2026-12-14",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-14T05:59+01:00",
@@ -244102,22 +244193,22 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-15T20:00:52+00:00",
+        "checked": "2026-12-15T20:30:54+00:00",
         "ok": true,
         "count": 419,
         "new": 0,
         "note": "Laatste 30 dagen: 419 van 419 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-15T20:01:15+00:00",
-        "ok": false,
-        "count": 9,
+        "checked": "2026-12-15T20:31:12+00:00",
+        "ok": true,
+        "count": 10,
         "new": 0,
-        "error": "B&W Openbare besluiten college 2026-10-27: 429 Client Error: Too Many Requests for url: https://alkmaar",
-        "note": "9 van 17 vergaderingen in venster bijgewerkt; 1008 documenten bekend. Dekking: vergaderingen van 2026-10-16 t/m 2027-01-29 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
+        "error": null,
+        "note": "10 van 17 vergaderingen in venster bijgewerkt; 1008 documenten bekend. Dekking: vergaderingen van 2026-10-16 t/m 2027-01-29 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-15T20:01:15+00:00",
+        "checked": "2026-12-15T20:31:13+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -244125,40 +244216,40 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-15T20:01:17+00:00",
+        "checked": "2026-12-15T20:31:14+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-15T20:02:17+00:00",
+        "checked": "2026-12-15T20:32:15+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-15T20:02:21+00:00",
+        "checked": "2026-12-15T20:32:19+00:00",
         "ok": true,
-        "count": 76,
-        "new": 2,
+        "count": 80,
+        "new": 4,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Alkmaar, De Rijp, Driehuizen, Graft, Grootschermer, Koedijk, Markenbinnen, Noordeinde, Oost-Graftdijk, Oterleek, Oudorp, Schermerhorn, Starnmeer, Stompetoren, Ursem, West-Graftdijk, Zuidschermer. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-15T20:02:35+00:00",
+        "checked": "2026-12-15T20:32:20+00:00",
         "ok": true,
-        "count": 12,
+        "count": 1,
         "errors": 0,
-        "note": "12 documenten gecontroleerd (11 pdf), 840 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (0 pdf), 840 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-15T20:02:35+00:00",
+        "checked": "2026-12-15T20:32:20+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-15T20:02:35+00:00",
+        "checked": "2026-12-15T20:32:20+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -244174,7 +244265,7 @@
     },
     "meetings": {
       "170604ef-321c-4dd4-b448-72939e18b362": {
-        "checked": "2026-12-15T20:00:52+00:00",
+        "checked": "2026-12-15T20:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-20",
@@ -244736,7 +244827,7 @@
         "label": "dinsdag 6 januari 2026"
       },
       "a20aa4f9-d62a-47ac-838c-e215c3c93652": {
-        "checked": "2026-12-15T20:00:52+00:00",
+        "checked": "2026-12-15T20:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-20",
@@ -244744,7 +244835,7 @@
         "documents": 71
       },
       "76d0f4f5-e1b7-4995-b9f2-74d91963993a": {
-        "checked": "2026-12-15T20:00:52+00:00",
+        "checked": "2026-12-15T20:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-27",
@@ -244776,7 +244867,7 @@
         "documents": 41
       },
       "bd0b6951-d6cf-4609-9cf9-810712dbd67d": {
-        "checked": "2026-12-15T19:30:51+00:00",
+        "checked": "2026-12-15T20:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-10",
@@ -244784,7 +244875,7 @@
         "documents": 1
       },
       "d8a8b9b0-d4f7-4b40-bd69-8939700e04b6": {
-        "checked": "2026-12-15T19:30:51+00:00",
+        "checked": "2026-12-15T20:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-10",
@@ -244808,7 +244899,7 @@
         "documents": 40
       },
       "27f30b34-b856-4ee3-ab56-d1a4c3a9d4f3": {
-        "checked": "2026-12-15T19:30:51+00:00",
+        "checked": "2026-12-15T20:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-24",
@@ -244816,7 +244907,7 @@
         "documents": 1
       },
       "39bab978-e3d4-406f-86d2-60e143ad5468": {
-        "checked": "2026-12-15T19:30:51+00:00",
+        "checked": "2026-12-15T20:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-24",
@@ -244840,7 +244931,7 @@
         "documents": 50
       },
       "c608d673-ea57-4583-a971-6e70610c7f19": {
-        "checked": "2026-12-15T19:30:51+00:00",
+        "checked": "2026-12-15T20:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-08",
@@ -244848,7 +244939,7 @@
         "documents": 1
       },
       "e59ca5bc-d04d-4fd4-90ad-face2152315f": {
-        "checked": "2026-12-15T19:30:51+00:00",
+        "checked": "2026-12-15T20:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-08",
@@ -244856,7 +244947,7 @@
         "documents": 51
       },
       "2100189b-51e5-497d-a25a-a5fc132d5aab": {
-        "checked": "2026-12-15T19:30:51+00:00",
+        "checked": "2026-12-15T20:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-15",
@@ -244865,7 +244956,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-15T20:00:56+00:00"
+      "alkmaar": "2026-12-15T20:30:56+00:00"
     },
     "reports": {
       "alkmaar": {
