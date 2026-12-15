@@ -3,6 +3,56 @@
     "alkmaar"
   ],
   "items": {
+    "460edae5b01186344ac5ee72a101352c86dba91a188d36c40b80f17649a6426a": {
+      "title": "Hekelstraat tijdelijk veiligheidsrisicogebied",
+      "url": "https://www.alkmaar.nl/nieuws/hekelstraat-tijdelijk-veiligheidsrisicogebied/",
+      "source": "Nieuws",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-11-21T09:01:12+00:00",
+      "updated": "2026-12-15T01:02:20+00:00",
+      "last_change": "2026-12-15T01:02:20+00:00",
+      "hash": "",
+      "revisions": 3,
+      "doc_date": "2026-11-21",
+      "doc_date_label": "publicatiedatum",
+      "publication_date": "2026-11-21",
+      "last_seen": "2026-12-15",
+      "published_at": "2026-11-21T11:00+01:00",
+      "published_at_source": "RSS-feed",
+      "excerpt": "Burgemeester Anja Schouten wijst de Hekelstraat tijdelijk aan als veiligheidsrisicogebied. Dit gebeurt vanwege meerdere ernstige incidenten met vuurwapens. De maatregel...",
+      "missing_count": 0,
+      "text_hash": "5fb93a9ba6511dc2dd1ac18dfb8a48e1f88efb2f559d981ccc394826f977ccf1",
+      "content_checked": "2026-12-15T01:02:20+00:00",
+      "kw_sig": "4f53cda18c2b|5fb93a9ba6511dc2dd1ac18dfb8a48e1f88efb2f559d981ccc394826f977ccf1|Hekelstraat tijdelijk veiligheidsrisicogebied|Burgemeester Anja Schouten wijst de Hekelstraat tijdelijk aan als veiligheidsrisicogebied. Dit gebeurt vanwege meerdere ernstige incidenten met vuurwapens. De maatregel...",
+      "changes": [
+        {
+          "at": "2026-12-03T11:02:33+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 3 verwijderd of vervangen",
+          "added": [
+            "Groen licht voor bouw 350 woningen in Stompetoren-West",
+            "3 december 2026"
+          ],
+          "removed": [
+            "Last van vuurwerk in uw buurt?",
+            "Meld het!",
+            "16 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-15T01:02:20+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden",
+            "Dinsdag 15 december 2026 sluiten we iets eerder, namelijk om 15.30 uur.",
+            "Excuses voor het ongemak."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "0cf0fac618d30504a35f7a871a0269fcee455ae5b4d48fc3fbfa7e13f5a381e8": {
       "title": "Kom in actie tegen geweld tegen vrouwen!",
       "url": "https://www.alkmaar.nl/nieuws/kom-in-actie-tegen-geweld-tegen-vrouwen/",
@@ -976,7 +1026,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "tekst",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "doc_date": "2026-12-14",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-14T14:19+01:00",
@@ -4205,7 +4255,7 @@
       "kind": "media",
       "media_bron": "NH Nieuws",
       "media_match": "tekst",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "doc_date": "2026-12-13",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-13T07:16+01:00",
@@ -23819,45 +23869,6 @@
       ],
       "change_type": "Tekst gewijzigd"
     },
-    "460edae5b01186344ac5ee72a101352c86dba91a188d36c40b80f17649a6426a": {
-      "title": "Hekelstraat tijdelijk veiligheidsrisicogebied",
-      "url": "https://www.alkmaar.nl/nieuws/hekelstraat-tijdelijk-veiligheidsrisicogebied/",
-      "source": "Nieuws",
-      "gemeente": "alkmaar",
-      "first_seen": "2026-11-21T09:01:12+00:00",
-      "updated": "2026-12-03T11:02:33+00:00",
-      "last_change": "2026-12-03T11:02:33+00:00",
-      "hash": "",
-      "revisions": 2,
-      "doc_date": "2026-11-21",
-      "doc_date_label": "publicatiedatum",
-      "publication_date": "2026-11-21",
-      "last_seen": "2026-12-15",
-      "published_at": "2026-11-21T11:00+01:00",
-      "published_at_source": "RSS-feed",
-      "excerpt": "Burgemeester Anja Schouten wijst de Hekelstraat tijdelijk aan als veiligheidsrisicogebied. Dit gebeurt vanwege meerdere ernstige incidenten met vuurwapens. De maatregel...",
-      "missing_count": 0,
-      "text_hash": "6cc77298b95bb11ebfe60ae10117be4e085d4eb6270f57d5203208cdf262fbe3",
-      "content_checked": "2026-12-14T01:02:11+00:00",
-      "kw_sig": "4f53cda18c2b|6cc77298b95bb11ebfe60ae10117be4e085d4eb6270f57d5203208cdf262fbe3|Hekelstraat tijdelijk veiligheidsrisicogebied|Burgemeester Anja Schouten wijst de Hekelstraat tijdelijk aan als veiligheidsrisicogebied. Dit gebeurt vanwege meerdere ernstige incidenten met vuurwapens. De maatregel...",
-      "changes": [
-        {
-          "at": "2026-12-03T11:02:33+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 3 verwijderd of vervangen",
-          "added": [
-            "Groen licht voor bouw 350 woningen in Stompetoren-West",
-            "3 december 2026"
-          ],
-          "removed": [
-            "Last van vuurwerk in uw buurt?",
-            "Meld het!",
-            "16 november 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "9c9224e571db0f237f2e923479607dc4f42e2e8a6d97573c7cc6a52489bf947a": {
       "title": "Overval op een snackbar aan de Johanna Naberstraat in Alkmaar",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMkVWYkVGLVNwVV8tOGhxNzB4QjJnUkl4bVcxc09tcmh0Y21UWExUTlltWE05N2QtN2x2MUhvc1o3NnpfWGl3eTVmeU1mQU5DaFhzamdDMXdDMmd5SXozVHJnbmQ0ZXVMbW5YWDZVUEg4V2F5a08wbW5ORll5cm9mM2FNc2toODg5bEtTd0RGM0NSMGlyaWNtaV9sdXphelFPQTJ4MGYzZw?oc=5",
@@ -42570,7 +42581,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 17 november 2026 · agendapunt 2.3 Aandeelhoudersvergadering (AVA) en Opdrachtgeversoverleg Ontwikkelingsbedrijf Noord-Holland Noord d.d. 19 november 2026 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "e123a4aaf211a4c6c4e3c112ff42d9875db33ffd5dd30f63d5d56d49dc8499a3",
-      "content_checked": "2026-12-14T01:02:10+00:00",
+      "content_checked": "2026-12-15T01:02:19+00:00",
       "kw_sig": "4f53cda18c2b|e123a4aaf211a4c6c4e3c112ff42d9875db33ffd5dd30f63d5d56d49dc8499a3|Bijlage 1. AVA 261119 AVA agenda|B&W Openbare besluiten college dinsdag 17 november 2026 · agendapunt 2.3 Aandeelhoudersvergadering (AVA) en Opdrachtgeversoverleg Ontwikkelingsbedrijf Noord-Holland Noord d.d. 19 november 2026 (Marco Wiesehahn-Vrijman)"
     },
     "e50ab6aacd5eccf2861dc4dec18109af725208d2cae9737b8b70a295857eff50": {
@@ -243000,14 +243011,14 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-15T00:30:41+00:00",
+        "checked": "2026-12-15T01:00:54+00:00",
         "ok": true,
         "count": 414,
         "new": 0,
         "note": "Laatste 30 dagen: 414 van 414 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-15T00:31:04+00:00",
+        "checked": "2026-12-15T01:01:11+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -243015,7 +243026,7 @@
         "note": "10 van 16 vergaderingen in venster bijgewerkt; 1007 documenten bekend. Dekking: vergaderingen van 2026-10-16 t/m 2027-01-29 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-15T00:31:05+00:00",
+        "checked": "2026-12-15T01:01:12+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -243023,19 +243034,19 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-15T00:31:06+00:00",
+        "checked": "2026-12-15T01:01:13+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-15T00:32:06+00:00",
+        "checked": "2026-12-15T01:02:13+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-15T00:32:10+00:00",
+        "checked": "2026-12-15T01:02:17+00:00",
         "ok": true,
         "count": 41,
         "new": 0,
@@ -243044,19 +243055,19 @@
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-15T00:32:44+00:00",
+        "checked": "2026-12-15T01:02:20+00:00",
         "ok": true,
-        "count": 20,
+        "count": 2,
         "errors": 0,
-        "note": "20 documenten gecontroleerd (19 pdf), 839 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "2 documenten gecontroleerd (1 pdf), 839 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-15T00:32:44+00:00",
+        "checked": "2026-12-15T01:02:20+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-15T00:32:44+00:00",
+        "checked": "2026-12-15T01:02:20+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -243072,7 +243083,7 @@
     },
     "meetings": {
       "170604ef-321c-4dd4-b448-72939e18b362": {
-        "checked": "2026-12-15T00:30:41+00:00",
+        "checked": "2026-12-15T01:00:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-20",
@@ -243634,7 +243645,7 @@
         "label": "dinsdag 6 januari 2026"
       },
       "a20aa4f9-d62a-47ac-838c-e215c3c93652": {
-        "checked": "2026-12-15T00:30:41+00:00",
+        "checked": "2026-12-15T01:00:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-20",
@@ -243642,7 +243653,7 @@
         "documents": 71
       },
       "76d0f4f5-e1b7-4995-b9f2-74d91963993a": {
-        "checked": "2026-12-15T00:30:41+00:00",
+        "checked": "2026-12-15T01:00:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-27",
@@ -243650,7 +243661,7 @@
         "documents": 1
       },
       "f339467e-beb6-47d2-9d1f-e8fd285b0283": {
-        "checked": "2026-12-15T00:30:41+00:00",
+        "checked": "2026-12-15T01:00:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-27",
@@ -243658,7 +243669,7 @@
         "documents": 69
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2026-12-15T00:00:54+00:00",
+        "checked": "2026-12-15T01:00:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -243666,7 +243677,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2026-12-15T00:00:54+00:00",
+        "checked": "2026-12-15T01:00:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -243690,7 +243701,7 @@
         "documents": 43
       },
       "250bb8c3-b2a9-4eda-b56e-44f612becf26": {
-        "checked": "2026-12-15T00:00:54+00:00",
+        "checked": "2026-12-15T01:00:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-17",
@@ -243698,7 +243709,7 @@
         "documents": 1
       },
       "983827f6-8833-455c-80d9-c880a2263c1b": {
-        "checked": "2026-12-15T00:00:54+00:00",
+        "checked": "2026-12-15T01:00:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-17",
@@ -243722,7 +243733,7 @@
         "documents": 70
       },
       "5d972321-133b-47e6-b996-a042578567e5": {
-        "checked": "2026-12-15T00:00:54+00:00",
+        "checked": "2026-12-15T01:00:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-01",
@@ -243730,7 +243741,7 @@
         "documents": 1
       },
       "ca29ba7d-e204-4036-8f78-fe5b960f2f4e": {
-        "checked": "2026-12-15T00:00:54+00:00",
+        "checked": "2026-12-15T01:00:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-01",
@@ -243755,7 +243766,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-15T00:30:44+00:00"
+      "alkmaar": "2026-12-15T01:00:55+00:00"
     },
     "reports": {
       "alkmaar": {
