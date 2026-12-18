@@ -3,6 +3,322 @@
     "alkmaar"
   ],
   "items": {
+    "8694acd08091009538985647ea345bdbd01c06f5ccec6c9545b33d7c8ee8e775": {
+      "title": "Alkmaar wil zes daklozen huisvesten in Skaeve Huse bij spoorlijn en Achtergeestpad",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYTFXTlgxWlpVaFQ4M3R3OGR2cl9IdU1ITzlnaFJnc3BJaHdhb3kyNVFLZkJweFZyc1FxTDVrclQ0OEJQbTlidnB2UGFaR3BvdmthN0twM09lQU1CSmdHeGdMTldZdGcwNERPd19HQUxxbmoyakQtbVFzTTREMGNWcFBLbGFLNWVrY0MwM0lVWFhsdU5jdV9yb3M2ZS0ybVVqbXFtT1BzNm4zSkEzWXBiXzdJbm1nbEtNcTVnR0FWU1ZRdTZ6TXlrdktReG1vNGxCcGxicjc4UTFQS05nOTNxag?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-18T08:32:59+00:00",
+      "updated": "2026-12-18T08:32:59+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Noordhollands Dagblad",
+      "media_match": "kop",
+      "last_seen": "2026-12-18",
+      "doc_date": "2026-12-18",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-18T09:05+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Alkmaar wil zes daklozen huisvesten in Skaeve Huse bij spoorlijn en Achtergeestpad|"
+    },
+    "588d7d1b3a3bf7eb8f0d42dde7a301bd8f36983f163b639d7ec9accf327db3e2": {
+      "title": "Omgevingsvergunning regulier Verleend: het aanleggen van middenspanningskabels (Helix), Mesdaglaan en diverse locaties, Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590880.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-18T08:30:46+00:00",
+      "updated": "2026-12-18T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-18",
+      "koop_dates": {
+        "available": "2026-12-18",
+        "issued": null,
+        "date": "2026-12-18"
+      },
+      "doc_date": "2026-12-18",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Mesdaglaan en diverse locaties, Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18",
+      "published_at_tried": true,
+      "published_at": "2026-12-18T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het aanleggen van middenspanningskabels (Helix), Mesdaglaan en diverse locaties, Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18"
+    },
+    "2a6500ff78ca9b6e57363ddbcb080e30af1fe1ee64647b4d7ea8574294234643": {
+      "title": "Algemene plaatselijke verordening Verleend: Horeca-inrichting exploitatievergunning, De Ruiterstok, Oostmijzerdijk 4, 1636 WC Schermerhorn",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590203.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-18T08:30:46+00:00",
+      "updated": "2026-12-18T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-18",
+      "koop_dates": {
+        "available": "2026-12-18",
+        "issued": null,
+        "date": "2026-12-18"
+      },
+      "doc_date": "2026-12-18",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "koop_type": "exploitatievergunning",
+      "locatie": "Oostmijzerdijk 4 te Schermerhorn",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18",
+      "published_at_tried": true,
+      "published_at": "2026-12-18T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.60204,
+        4.89098
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Schermerhorn",
+      "kw_sig": "4f53cda18c2b||Algemene plaatselijke verordening Verleend: Horeca-inrichting exploitatievergunning, De Ruiterstok, Oostmijzerdijk 4, 1636 WC Schermerhorn|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18"
+    },
+    "810d61271dfd37fc18c61953d04b644c7cdc8c9593074b8b54561c5bc94c63e1": {
+      "title": "Omgevingsvergunning aangevraagd: het wijzigen van bestemming van bedrijf naar maatschappelijk, Heilooërdijk 42 A, 1814 LP Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590673.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-18T08:30:46+00:00",
+      "updated": "2026-12-18T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-18",
+      "geo": [
+        52.620606,
+        4.737863
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-18",
+        "issued": null,
+        "date": "2026-12-18"
+      },
+      "doc_date": "2026-12-18",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Heilooërdijk 42 A te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18",
+      "published_at_tried": true,
+      "published_at": "2026-12-18T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het wijzigen van bestemming van bedrijf naar maatschappelijk, Heilooërdijk 42 A, 1814 LP Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18"
+    },
+    "c8d999e6e5b0cd29c5ed2622571512e5623f060e7d7f1c7455dc945d6715cd3f": {
+      "title": "Omgevingsvergunning ingetrokken: het plaatsen van een container van 05-01-27 t/m 06-01-27, Scheepsjagerstraat 21, 1821 CG Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590997.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-18T08:30:46+00:00",
+      "updated": "2026-12-18T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-18",
+      "geo": [
+        52.627435,
+        4.759325
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-18",
+        "issued": null,
+        "date": "2026-12-18"
+      },
+      "doc_date": "2026-12-18",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Scheepsjagerstraat 21 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18",
+      "published_at_tried": true,
+      "published_at": "2026-12-18T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning ingetrokken: het plaatsen van een container van 05-01-27 t/m 06-01-27, Scheepsjagerstraat 21, 1821 CG Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18"
+    },
+    "f76ff8e07518bca33323d629e4a0dcd3b16aa8fbe8d2ba4397ee44f063c82b44": {
+      "title": "Omgevingsvergunning regulier Verleend: het plaatse van een container van 07-01-27 t/m 06-02-27, t.h.v. Morgenstraat 13, de Rijp",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-591140.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-18T08:30:46+00:00",
+      "updated": "2026-12-18T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-18",
+      "koop_dates": {
+        "available": "2026-12-18",
+        "issued": null,
+        "date": "2026-12-18"
+      },
+      "doc_date": "2026-12-18",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "t.h.v. Morgenstraat 13, de Rijp",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18",
+      "published_at_tried": true,
+      "published_at": "2026-12-18T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het plaatse van een container van 07-01-27 t/m 06-02-27, t.h.v. Morgenstraat 13, de Rijp|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18"
+    },
+    "25daf4fc05a2b7c2a434c60c4d2695eeff8574aa66803d19e2406754f54bb90f": {
+      "title": "Omgevingsvergunning aangevraagd: het wijzigen van de bestaande contructie, Doelenstraat 22, 1811 KZ Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590783.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-18T08:30:46+00:00",
+      "updated": "2026-12-18T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-18",
+      "geo": [
+        52.633452,
+        4.746388
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-18",
+        "issued": null,
+        "date": "2026-12-18"
+      },
+      "doc_date": "2026-12-18",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Doelenstraat 22 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18",
+      "published_at_tried": true,
+      "published_at": "2026-12-18T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning aangevraagd: het wijzigen van de bestaande contructie, Doelenstraat 22, 1811 KZ Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18"
+    },
+    "ffc8c10ddbf4fe035a5bcdb52495a0011d0afc2f9b0a5ade0f1a9d0668e6fc1a": {
+      "title": "Omgevingsvergunning regulier Verleend: het plaatsen van een dakkapel aan de voorzijde van de woning, De Klip 78, 1831 AS Koedijk",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590016.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-18T08:30:46+00:00",
+      "updated": "2026-12-18T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-18",
+      "geo": [
+        52.671188,
+        4.758803
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-18",
+        "issued": null,
+        "date": "2026-12-18"
+      },
+      "doc_date": "2026-12-18",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "De Klip 78 te Koedijk",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18",
+      "published_at_tried": true,
+      "published_at": "2026-12-18T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het plaatsen van een dakkapel aan de voorzijde van de woning, De Klip 78, 1831 AS Koedijk|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18"
+    },
+    "4d437b8fb9e95ba9b879ced2d28fd76590a5b4db72071999acbb53c23ef4c445": {
+      "title": "Omgevingsvergunning regulier Verleend: het aanvragen van een postcode voor tijdelijke bewoning, Oostdijkje 10, De Rijp",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590504.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-18T08:30:46+00:00",
+      "updated": "2026-12-18T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-18",
+      "geo": [
+        52.560912,
+        4.859237
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-18",
+        "issued": null,
+        "date": "2026-12-18"
+      },
+      "doc_date": "2026-12-18",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Oostdijkje 10 te De Rijp",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18",
+      "published_at_tried": true,
+      "published_at": "2026-12-18T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het aanvragen van een postcode voor tijdelijke bewoning, Oostdijkje 10, De Rijp|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18"
+    },
+    "1a4df33bab22f65cf8d0af1c329a38ddf57ce8a17d4f6d10836efdfec934f5da": {
+      "title": "Omgevingsvergunning regulier Verleend: het kappen van 4 bomen, langs Huiswaarderweg, Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590549.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-18T08:30:46+00:00",
+      "updated": "2026-12-18T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-18",
+      "koop_dates": {
+        "available": "2026-12-18",
+        "issued": null,
+        "date": "2026-12-18"
+      },
+      "doc_date": "2026-12-18",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "langs Huiswaarderweg, Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18",
+      "published_at_tried": true,
+      "published_at": "2026-12-18T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het kappen van 4 bomen, langs Huiswaarderweg, Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-18"
+    },
     "92f0a9a09131bda6533dd00edeacd4769058786e51575a5afc89e33e4b0a5ce8": {
       "title": "In aanloop naar jaarwisseling in Alkmaar meer dan 353 meldingen van vuurwerkoverlast en 5 kilo vuurwerk in beslag genomen",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTkpESjlPUEdxU0JuM3RQMVlmVTNmZWNNdW96OEhwNDAydGFyTXowZmZqdE1Za1NYdW1McGpWR0s0WWpHX0lhZFdfT2dPMWd4eHBKQVdYOGVBUzBNdEdKZldUSjNrOTdSbktOWW4xdFdXTV9PSUxoenI1Tk1GQlpTU3g5UGh2NXhSUUE4TDVUMi1RM2dDbXdnTldhVmF2N2JpMHM3LU92LUZOa0c4RFZidEJGNDVNQzlSU0tVYVBQV3JLRUNLakhHYkFEMW8xNEF0eDdEUnFNZEdkWEtLUFYzRGFGODJTbXhZb3c?oc=5",
@@ -4741,7 +5057,7 @@
       "excerpt": "Het Dr. Schaepmanplein in het Alkmaarse Staatsliedenkwartier is flink opgeknapt. Op vrijdag 6 november opende wethouder Robert te Beest de nieuwe speelplek op het plein feestelijk.",
       "missing_count": 0,
       "text_hash": "ea92d40895dc3c36f2b63912f6d600236956348881dad0c7072ab24eb293b46e",
-      "content_checked": "2026-12-17T08:33:11+00:00",
+      "content_checked": "2026-12-18T08:33:17+00:00",
       "kw_sig": "4f53cda18c2b|ea92d40895dc3c36f2b63912f6d600236956348881dad0c7072ab24eb293b46e|Feestelijke opening van de nieuwe speelplek op het Dr. Schaepmanplein|Het Dr. Schaepmanplein in het Alkmaarse Staatsliedenkwartier is flink opgeknapt. Op vrijdag 6 november opende wethouder Robert te Beest de nieuwe speelplek op het plein feestelijk.",
       "changes": [
         {
@@ -12902,7 +13218,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.1 Focusagenda Regio Alkmaar (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "f5913822f544304b9c6fe1b1df2643f37c7798a7ac268a657427459ee232dbd9",
-      "content_checked": "2026-12-18T02:02:59+00:00",
+      "content_checked": "2026-12-18T08:33:20+00:00",
       "kw_sig": "4f53cda18c2b|f5913822f544304b9c6fe1b1df2643f37c7798a7ac268a657427459ee232dbd9|Bijlage 1. Evaluatie Regio Alkmaar d.d. 7 augustus|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.1 Focusagenda Regio Alkmaar (Anja Schouten)"
     },
     "e44810b20d8156b0aa45e7621eb3daf018207c5766efe74d43aaa6861f798e5b": {
@@ -12932,7 +13248,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.1 Focusagenda Regio Alkmaar (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "8af8d7033b2f52d4d94839c5d9c09cce55d9c9c54c02e5aa0db372c38110d083",
-      "content_checked": "2026-12-18T02:02:59+00:00",
+      "content_checked": "2026-12-18T08:33:21+00:00",
       "kw_sig": "4f53cda18c2b|8af8d7033b2f52d4d94839c5d9c09cce55d9c9c54c02e5aa0db372c38110d083|Bijlage 2. Advies Stuurgroep Focusagenda opvolging evaluatie|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.1 Focusagenda Regio Alkmaar (Anja Schouten)"
     },
     "eddfc64595b2c047d3c8050d17cbc0b9977908e7cf4615fcc2d60c2136cab6a3": {
@@ -12962,7 +13278,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.1 Focusagenda Regio Alkmaar (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "f68f94df5ab5eea54ca7ef9396ef80dd5d9451e819e14b31da63f28b167ad341",
-      "content_checked": "2026-12-18T02:03:00+00:00",
+      "content_checked": "2026-12-18T08:33:28+00:00",
       "kw_sig": "4f53cda18c2b|f68f94df5ab5eea54ca7ef9396ef80dd5d9451e819e14b31da63f28b167ad341|Bijlage 3. Raadsinformatiebrief Regio Alkmaar - resultaten evaluatie en stappen 2027|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.1 Focusagenda Regio Alkmaar (Anja Schouten)"
     },
     "c6dd9f17e5e456355969d85459bd640c9edf3ab01a379df83e2c87d37de9bef9": {
@@ -12992,7 +13308,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.2 Ontwerp aanvullend aanwijzingsbesluit losloopgebied voor honden in de gemeente Alkmaar, wijk Huiswaard n.a.v. Wijk aan zet (Odile Rasch)",
       "missing_count": 0,
       "text_hash": "47ecbbe62b471ba64158113f406bccec5b1a1a82213b9caa32a4c32aed31d0db",
-      "content_checked": "2026-12-18T02:03:01+00:00",
+      "content_checked": "2026-12-18T08:33:29+00:00",
       "kw_sig": "4f53cda18c2b|47ecbbe62b471ba64158113f406bccec5b1a1a82213b9caa32a4c32aed31d0db|Collegevoorstel Ontwerp Aanvullend Aanwijzingsbesluit losloopgebied voor honden|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.2 Ontwerp aanvullend aanwijzingsbesluit losloopgebied voor honden in de gemeente Alkmaar, wijk Huiswaard n.a.v. Wijk aan zet (Odile Rasch)"
     },
     "c8ed39072278ac30961277eeb67270f2312ce2ddd52833607637755b6b77f215": {
@@ -13022,7 +13338,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.2 Ontwerp aanvullend aanwijzingsbesluit losloopgebied voor honden in de gemeente Alkmaar, wijk Huiswaard n.a.v. Wijk aan zet (Odile Rasch)",
       "missing_count": 0,
       "text_hash": "bbd9e604e7c56d669db7ad92e8caaa6efcfd39d10cf99c09ba8b4108e1980877",
-      "content_checked": "2026-12-18T02:03:02+00:00",
+      "content_checked": "2026-12-18T08:33:29+00:00",
       "kw_sig": "4f53cda18c2b|bbd9e604e7c56d669db7ad92e8caaa6efcfd39d10cf99c09ba8b4108e1980877|Bijlage 1. Ontwerp aanvullend aanwijzingsbesluit losloopgebied voor honden Huiswaard-1 in de gemeente Alkmaar|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.2 Ontwerp aanvullend aanwijzingsbesluit losloopgebied voor honden in de gemeente Alkmaar, wijk Huiswaard n.a.v. Wijk aan zet (Odile Rasch)"
     },
     "a4346011bb845e632a721016842190f35d1a116d24ea35e2f498196eb946d034": {
@@ -13052,7 +13368,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.3 Regionale Agenda Mobiliteit Regio Alkmaar (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "56bbfa1cd6f146e6a3be78af00b67c43b88ac3e0cdfe2207c228461ee406134a",
-      "content_checked": "2026-12-18T02:03:03+00:00",
+      "content_checked": "2026-12-18T08:33:30+00:00",
       "kw_sig": "4f53cda18c2b|56bbfa1cd6f146e6a3be78af00b67c43b88ac3e0cdfe2207c228461ee406134a|Collegevoorstel Regionale Agenda Mobiliteit Regio Alkmaar|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.3 Regionale Agenda Mobiliteit Regio Alkmaar (Marius Wiegman)"
     },
     "d558d5f7db03c8d33e5c68a51524e94cc544e0e02c9f5152fcdf208d279abad2": {
@@ -13082,7 +13398,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.3 Regionale Agenda Mobiliteit Regio Alkmaar (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "c89f954d514adf8214fa32d5e6f87177d818ca955499d57f83ea223248f44b80",
-      "content_checked": "2026-12-18T02:03:04+00:00",
+      "content_checked": "2026-12-18T08:33:30+00:00",
       "kw_sig": "4f53cda18c2b|c89f954d514adf8214fa32d5e6f87177d818ca955499d57f83ea223248f44b80|Raadsinformatiebrief Regionale Agenda Mobiliteit Regio Alkmaar 2026-2028|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.3 Regionale Agenda Mobiliteit Regio Alkmaar (Marius Wiegman)"
     },
     "d67b346a01e72e1c5b3ad04026740a3b07c481012f81ccf7d8814ec36637e6f9": {
@@ -68561,7 +68877,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.2 Raadsinformatiebrief Regiorapport vaccinatiegraad rijksvaccinatieprogramma (RVP)",
       "missing_count": 0,
       "text_hash": "22f4d83d426c6af5c5e8a139461e914daa7221aafe840714bb658c8011f6cc86",
-      "content_checked": "2026-12-17T08:33:01+00:00",
+      "content_checked": "2026-12-18T08:33:13+00:00",
       "kw_sig": "4f53cda18c2b|22f4d83d426c6af5c5e8a139461e914daa7221aafe840714bb658c8011f6cc86|Bijlage 1. Regiorapport Vaccinatiegraad 2025|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.2 Raadsinformatiebrief Regiorapport vaccinatiegraad rijksvaccinatieprogramma (RVP)"
     },
     "465bc94842066260bf7fbf51594904c7268a3f0f4384152fb80eb69e3499f67b": {
@@ -68591,7 +68907,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.3 Raadsinformatiebrief Ingediende bezwaarschriften tegen handhavingsbesluiten",
       "missing_count": 0,
       "text_hash": "874aa430aeb61816baa2ef7f3162bf4b248b3343519c4d669e0b8618c1b2fe61",
-      "content_checked": "2026-12-17T08:33:02+00:00",
+      "content_checked": "2026-12-18T08:33:13+00:00",
       "kw_sig": "4f53cda18c2b|874aa430aeb61816baa2ef7f3162bf4b248b3343519c4d669e0b8618c1b2fe61|Raadsinformatiebrief Ingediende bezwaarschriften tegen handhavingsbesluiten|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.3 Raadsinformatiebrief Ingediende bezwaarschriften tegen handhavingsbesluiten"
     },
     "5c9952b05674dce0d13137ce38c9205b5913bb00948c2381a3c4fa989df4ccbb": {
@@ -68621,7 +68937,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.4 Tussenbericht motie 16-M-1 Openbare BBQ",
       "missing_count": 0,
       "text_hash": "cee49165b97e687c6a141c32e1ad25dbff9ccf16cd02367341e1c36ae1be6f18",
-      "content_checked": "2026-12-17T08:33:05+00:00",
+      "content_checked": "2026-12-18T08:33:14+00:00",
       "kw_sig": "4f53cda18c2b|cee49165b97e687c6a141c32e1ad25dbff9ccf16cd02367341e1c36ae1be6f18|Tussenbericht Motie 16-M-1 Openbare BBQ|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.4 Tussenbericht motie 16-M-1 Openbare BBQ"
     },
     "0aecd02fee49b643f7801c48e0437a1d8a8d4806ca7dc74f05b722cca2008822": {
@@ -68651,7 +68967,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.4 Tussenbericht motie 16-M-1 Openbare BBQ",
       "missing_count": 0,
       "file_hash": "cce41836a0d856d98ee942f840b7c2b126f2f0616b3cca1caea3940b6722ef95",
-      "content_checked": "2026-12-17T08:33:05+00:00",
+      "content_checked": "2026-12-18T08:33:15+00:00",
       "kw_sig": "4f53cda18c2b||260416 16-M-1 Motie vreemd - OPA - Openbare BBQ - aangenomen|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.4 Tussenbericht motie 16-M-1 Openbare BBQ"
     },
     "278c5871509f6f0188b36e8cb8477f9448a980c1df0ee80cf8ccac62e3854a42": {
@@ -68681,7 +68997,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.5 Voorstel afdoening motie Slimme drukknoppen bij verkeerslichten",
       "missing_count": 0,
       "text_hash": "d8876f36cf64334fac1fde2daa3967a1f055f648c9291184661c6bcd598c3ba4",
-      "content_checked": "2026-12-17T08:33:06+00:00",
+      "content_checked": "2026-12-18T08:33:15+00:00",
       "kw_sig": "4f53cda18c2b|d8876f36cf64334fac1fde2daa3967a1f055f648c9291184661c6bcd598c3ba4|GT Beantwoording motie 30-M-1 Slimme drukknoppen|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.5 Voorstel afdoening motie Slimme drukknoppen bij verkeerslichten"
     },
     "daad0ab0716de3189ccc215e36430c4c61b02a681d3c6bf90351f693dc9f4d4b": {
@@ -68711,7 +69027,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.5 Voorstel afdoening motie Slimme drukknoppen bij verkeerslichten",
       "missing_count": 0,
       "file_hash": "01d485dd5973b88195d09435633412dce0c4db4038ba07b11efd6350153d65cf",
-      "content_checked": "2026-12-17T08:33:10+00:00",
+      "content_checked": "2026-12-18T08:33:16+00:00",
       "kw_sig": "4f53cda18c2b||260219 30-M-1 Motie Vreemd - OlV OPA SPA D66 PvdD BAS GL PvdA CU - aangenomen|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.5 Voorstel afdoening motie Slimme drukknoppen bij verkeerslichten"
     },
     "f7d914e33fd0753c9bb776aa2c5a8df04f612bb8abf00b88e5bbf4cd472cdfb8": {
@@ -248642,22 +248958,22 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-18T08:00:55+00:00",
+        "checked": "2026-12-18T08:30:46+00:00",
         "ok": true,
-        "count": 440,
-        "new": 0,
-        "note": "Laatste 30 dagen: 440 van 440 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 449,
+        "new": 9,
+        "note": "Laatste 30 dagen: 449 van 449 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-18T08:01:43+00:00",
-        "ok": false,
-        "count": 9,
+        "checked": "2026-12-18T08:31:57+00:00",
+        "ok": true,
+        "count": 10,
         "new": 0,
-        "error": "B&W Openbare besluiten college 2026: 429 Client Error: Too Many Requests for url: https://alkmaar; B&W Openbare besluiten college 2026-10-20: 429 Client Error: Too Many Requests for url: https://alkmaar",
-        "note": "9 van 17 vergaderingen in venster bijgewerkt; 1008 documenten bekend. Dekking: vergaderingen van 2026-10-19 t/m 2027-02-01 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
+        "error": null,
+        "note": "10 van 17 vergaderingen in venster bijgewerkt; 1008 documenten bekend. Dekking: vergaderingen van 2026-10-19 t/m 2027-02-01 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-18T08:01:44+00:00",
+        "checked": "2026-12-18T08:31:57+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -248665,19 +248981,19 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-18T08:01:45+00:00",
+        "checked": "2026-12-18T08:31:58+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-18T08:02:45+00:00",
+        "checked": "2026-12-18T08:32:59+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-18T08:02:49+00:00",
+        "checked": "2026-12-18T08:33:03+00:00",
         "ok": true,
         "count": 93,
         "new": 1,
@@ -248686,19 +249002,19 @@
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-18T08:03:14+00:00",
+        "checked": "2026-12-18T08:33:30+00:00",
         "ok": true,
-        "count": 9,
+        "count": 14,
         "errors": 0,
-        "note": "9 documenten gecontroleerd (8 pdf), 840 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "14 documenten gecontroleerd (13 pdf), 840 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 2 pdf zonder tekst deze run."
       },
       "Trefwoorden": {
-        "checked": "2026-12-18T08:03:14+00:00",
+        "checked": "2026-12-18T08:33:30+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-18T08:03:15+00:00",
+        "checked": "2026-12-18T08:33:30+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -248714,7 +249030,7 @@
     },
     "meetings": {
       "170604ef-321c-4dd4-b448-72939e18b362": {
-        "checked": "2026-12-18T08:00:55+00:00",
+        "checked": "2026-12-18T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-20",
@@ -249276,7 +249592,7 @@
         "label": "dinsdag 6 januari 2026"
       },
       "a20aa4f9-d62a-47ac-838c-e215c3c93652": {
-        "checked": "2026-12-18T08:00:55+00:00",
+        "checked": "2026-12-18T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-20",
@@ -249284,7 +249600,7 @@
         "documents": 70
       },
       "76d0f4f5-e1b7-4995-b9f2-74d91963993a": {
-        "checked": "2026-12-18T08:00:55+00:00",
+        "checked": "2026-12-18T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-27",
@@ -249316,7 +249632,7 @@
         "documents": 41
       },
       "bd0b6951-d6cf-4609-9cf9-810712dbd67d": {
-        "checked": "2026-12-18T07:31:09+00:00",
+        "checked": "2026-12-18T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-10",
@@ -249324,7 +249640,7 @@
         "documents": 1
       },
       "d8a8b9b0-d4f7-4b40-bd69-8939700e04b6": {
-        "checked": "2026-12-18T07:31:09+00:00",
+        "checked": "2026-12-18T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-10",
@@ -249348,7 +249664,7 @@
         "documents": 40
       },
       "27f30b34-b856-4ee3-ab56-d1a4c3a9d4f3": {
-        "checked": "2026-12-18T07:31:09+00:00",
+        "checked": "2026-12-18T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-24",
@@ -249356,7 +249672,7 @@
         "documents": 1
       },
       "39bab978-e3d4-406f-86d2-60e143ad5468": {
-        "checked": "2026-12-18T07:31:09+00:00",
+        "checked": "2026-12-18T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-24",
@@ -249380,7 +249696,7 @@
         "documents": 50
       },
       "c608d673-ea57-4583-a971-6e70610c7f19": {
-        "checked": "2026-12-18T07:31:09+00:00",
+        "checked": "2026-12-18T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-08",
@@ -249388,7 +249704,7 @@
         "documents": 1
       },
       "e59ca5bc-d04d-4fd4-90ad-face2152315f": {
-        "checked": "2026-12-18T07:31:09+00:00",
+        "checked": "2026-12-18T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-08",
@@ -249396,7 +249712,7 @@
         "documents": 51
       },
       "2100189b-51e5-497d-a25a-a5fc132d5aab": {
-        "checked": "2026-12-18T07:31:09+00:00",
+        "checked": "2026-12-18T08:30:46+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-15",
@@ -249405,7 +249721,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-18T08:01:03+00:00"
+      "alkmaar": "2026-12-18T08:30:51+00:00"
     },
     "reports": {
       "alkmaar": {
