@@ -3,6 +3,158 @@
     "alkmaar"
   ],
   "items": {
+    "5140bff5b40a3ad20158dde74eacde7a2e8a8ed59a1f1d03d513a37d4d0d2e1b": {
+      "title": "Eurokaartje stopt op 1 januari 2027",
+      "url": "https://www.alkmaar.nl/nieuws/eurokaartje-stopt-op-1-januari-2027/",
+      "source": "Nieuws",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-10-29T14:31:14+00:00",
+      "updated": "2026-12-21T15:02:42+00:00",
+      "last_change": "2026-12-21T15:02:42+00:00",
+      "hash": "",
+      "revisions": 14,
+      "doc_date": "2026-10-29",
+      "doc_date_label": "publicatiedatum",
+      "publication_date": "2026-10-29",
+      "last_seen": "2026-11-19",
+      "published_at": "2026-10-29T16:26+01:00",
+      "published_at_source": "RSS-feed",
+      "excerpt": "Vanaf 1 januari 2027 kunt u in de bus niet meer met het eurokaartje reizen binnen de gemeente Alkmaar. Met dit kaartje kunt u nu nog in de daluren voor € 1 een enkele busrit maken of voor € 2 voor een enkele reis vanuit een dorp binnen de gemeente Alkmaar. Ook het papieren kaartje voor inwoners met een gratis AlkmaarPas stopt op 1 januari 2027. Mensen die nog papieren kaartjes hebben, kunnen deze ",
+      "missing_count": 0,
+      "text_hash": "00c404d5230fa3e61991794615cfe14832ce2c3d2a92d0794e4b50e2e1e7e2e1",
+      "content_checked": "2026-12-21T15:02:42+00:00",
+      "kw_sig": "4f53cda18c2b|00c404d5230fa3e61991794615cfe14832ce2c3d2a92d0794e4b50e2e1e7e2e1|Eurokaartje stopt op 1 januari 2027|Vanaf 1 januari 2027 kunt u in de bus niet meer met het eurokaartje reizen binnen de gemeente Alkmaar. Met dit kaartje kunt u nu nog in de daluren voor € 1 een enkele busrit maken of voor € 2 voor een enkele reis vanuit een dorp binnen de gemeente Alkmaar. Ook het papieren kaartje voor inwoners met een gratis AlkmaarPas stopt op 1 januari 2027. Mensen die nog papieren kaartjes hebben, kunnen deze ",
+      "changes": [
+        {
+          "at": "2026-11-05T15:02:10+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Alkmaar met elkaar: hét platform voor bewonersinitiatieven",
+            "5 november 2026"
+          ],
+          "removed": [
+            "Reageer op plannen voor nieuwe hoogspanningsverbinding",
+            "26 oktober 2026"
+          ]
+        },
+        {
+          "at": "2026-11-17T01:03:42+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 6 verwijderd of vervangen",
+          "added": [
+            "Last van vuurwerk in uw buurt?",
+            "Meld het!",
+            "16 november 2026"
+          ],
+          "removed": [
+            "Alkmaar met elkaar: hét platform voor bewonersinitiatieven",
+            "5 november 2026",
+            "Denk mee over gezondheid in Alkmaar"
+          ]
+        },
+        {
+          "at": "2026-11-18T01:32:48+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Kom in actie en stop geweld tegen vrouwen!",
+            "17 november 2026"
+          ],
+          "removed": [
+            "Alkmaar huldigt sportkampioenen",
+            "13 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-20T02:32:41+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Tentoonstelling Samen Onbeperkt Vooruit op de Paardenmarkt",
+            "19 november 2026"
+          ],
+          "removed": [
+            "Alkmaarse veteranen ontmoeten elkaar tijdens veteranenreceptie",
+            "16 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-21T03:02:45+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "6 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Wilt u niets missen?",
+            "Blijf op de hoogte!",
+            "Schrijf u nu in op onze wekelijks nieuwsbrief."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-11-22T03:32:44+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 3 verwijderd of vervangen",
+          "added": [
+            "Hekelstraat tijdelijk veiligheidsrisicogebied",
+            "21 november 2026"
+          ],
+          "removed": [
+            "Last van vuurwerk in uw buurt?",
+            "Meld het!",
+            "16 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-04T09:02:50+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Groen licht voor bouw 350 woningen in Stompetoren-West",
+            "3 december 2026"
+          ],
+          "removed": [
+            "Kom in actie en stop geweld tegen vrouwen!",
+            "17 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-14T12:32:34+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden",
+            "Dinsdag 15 december 2026 sluiten we iets eerder, namelijk om 15.30 uur.",
+            "Excuses voor het ongemak."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-15T13:02:23+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Aangepaste openingstijden",
+            "Dinsdag 15 december 2026 sluiten we iets eerder, namelijk om 15.30 uur.",
+            "Excuses voor het ongemak."
+          ]
+        },
+        {
+          "at": "2026-12-21T15:02:42+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Actie om katten gratis te castreren of steriliseren krijgt vervolg",
+            "21 december 2026"
+          ],
+          "removed": [
+            "Tentoonstelling Samen Onbeperkt Vooruit op de Paardenmarkt",
+            "19 november 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "994a1dee34440998927379638b03ec3d5e48cb5140a337b2cdd0c86d386abc35": {
       "title": "Alkmaar wilde rond 1800 modern licht, maar de nieuwe straatlantaarns brachten vooral problemen",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeUU3SkpTLURFMWhZeHBEVnZ3YUxJZEFwdmlHT3R5TG01TG9ZdlBndi1na0FocHJsNFRvZ1c4aHp3cWNMRFhQY3JET013emRvc0JBcEFxSXJTRFpDR2wtRkpKTFJfSllWWjhVLWdBamlHNWZFUHBNMEkta2VHcWNIVTFaZ2FaMFhkU3ZIUUtUX2lYQXVQOWVWVnpWN2lqQTJpeG9CRTZDV0VJRkNnMTlaRTVjY2FsMlk5WXRHQllMLUwwQWhLbUl2amdUMTlUSTNzaHNOenZGeFUzNmFPN1B2YWdYR3hDU3RTdXFsbVQ0bw?oc=5",
@@ -648,7 +800,7 @@
       "excerpt": "Vanaf 21 december kunnen inwoners met een laag inkomen en een Alkmaarpas op naam opnieuw gebruikmaken van de mogelijkheid om op naam, gratis hun kat laten castreren of steriliseren. Na een succesvolle eerste editie zet de gemeente de actie voort om ongewenste nestjes en dierenleed te voorkomen. In totaal kunnen 150 katten worden geholpen.",
       "missing_count": 0,
       "text_hash": "be89bbeb5ce403af635ae8adc3f9189be96fbc032a12a45b80d2508df41bdda9",
-      "content_checked": "2026-12-21T08:32:55+00:00",
+      "content_checked": "2026-12-21T15:02:51+00:00",
       "kw_sig": "4f53cda18c2b|be89bbeb5ce403af635ae8adc3f9189be96fbc032a12a45b80d2508df41bdda9|Actie om katten gratis te castreren of steriliseren krijgt vervolg|Vanaf 21 december kunnen inwoners met een laag inkomen en een Alkmaarpas op naam opnieuw gebruikmaken van de mogelijkheid om op naam, gratis hun kat laten castreren of steriliseren. Na een succesvolle eerste editie zet de gemeente de actie voort om ongewenste nestjes en dierenleed te voorkomen. In totaal kunnen 150 katten worden geholpen."
     },
     "6d9991941211ed12129f5f1826f78135696f77f783d5d0ef3b7b2ff4d0d8b661": {
@@ -4349,7 +4501,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 1 Besluitenlijst collegevergadering van 15 december 2026",
       "missing_count": 0,
       "text_hash": "74e523aae0ecfc5b3cd649cd40f92b372a7fad2a87ff7b7f6ce5f1ce798585d3",
-      "content_checked": "2026-12-21T08:33:29+00:00",
+      "content_checked": "2026-12-21T15:02:53+00:00",
       "kw_sig": "4f53cda18c2b|74e523aae0ecfc5b3cd649cd40f92b372a7fad2a87ff7b7f6ce5f1ce798585d3|Besluitenlijst Collegevergadering van 15 december 2026|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 1 Besluitenlijst collegevergadering van 15 december 2026"
     },
     "51c3e496fcf03cd60ad5812e9dfb5f5234895666ec65295a3bc4745cfbe4c94e": {
@@ -4379,7 +4531,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.1 G40 Begroting 2027 (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "e8d4d9749ab794f4d6627179b1c2fb766d34d4ff1a01692f2c2d377e2123fc83",
-      "content_checked": "2026-12-21T08:33:31+00:00",
+      "content_checked": "2026-12-21T15:02:56+00:00",
       "kw_sig": "4f53cda18c2b|e8d4d9749ab794f4d6627179b1c2fb766d34d4ff1a01692f2c2d377e2123fc83|Collegevoorstel Begroting G40 2027|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.1 G40 Begroting 2027 (Anja Schouten)"
     },
     "4896afcf9b6919866932a47a6099a545b19bca340757cb8ffab8b02ed0af7180": {
@@ -4409,7 +4561,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.1 G40 Begroting 2027 (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "006e164588105ab7dad0f690b972dfe93baec8a425f5f9a52c6c78bacb875828",
-      "content_checked": "2026-12-21T08:33:39+00:00",
+      "content_checked": "2026-12-21T15:03:00+00:00",
       "kw_sig": "4f53cda18c2b|006e164588105ab7dad0f690b972dfe93baec8a425f5f9a52c6c78bacb875828|Bijlage 1. Voorstel Algemeen Bestuur Begroting 2027|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.1 G40 Begroting 2027 (Anja Schouten)"
     },
     "dbd8b849ef2e27e2b3e8c98948e20c72f545c461437e75853078d76645888a83": {
@@ -4439,7 +4591,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.1 G40 Begroting 2027 (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "1210af65fae8de9f1dfe949405645b7c606322950ab8c9abaef130029356af48",
-      "content_checked": "2026-12-21T08:33:40+00:00",
+      "content_checked": "2026-12-21T15:03:00+00:00",
       "kw_sig": "4f53cda18c2b|1210af65fae8de9f1dfe949405645b7c606322950ab8c9abaef130029356af48|Bijlage 2. Brief aan AB begroting 2027|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.1 G40 Begroting 2027 (Anja Schouten)"
     },
     "34983a98482583efe33b3d03f13e61bba0b3c155aca480c1f017900a5e2af965": {
@@ -4469,7 +4621,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.1 G40 Begroting 2027 (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "0ddb2144fbe83070990bc89a84900598e1bb9cf3ef41c1ab8d5d0ea8655cd3c7",
-      "content_checked": "2026-12-21T08:33:42+00:00",
+      "content_checked": "2026-12-21T15:03:02+00:00",
       "kw_sig": "4f53cda18c2b|0ddb2144fbe83070990bc89a84900598e1bb9cf3ef41c1ab8d5d0ea8655cd3c7|Bijlage 3. Contributie G40 bij begroting 2027|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.1 G40 Begroting 2027 (Anja Schouten)"
     },
     "b4d9aef21f76e664f3ccf0077313ea6d19c656e833b972c99e3a1ec82cb099ad": {
@@ -4499,7 +4651,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.2 Wijziging beleidsregel Bibob vastgoedtransacties (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "62aaec6df0d8cb421a15b30b6133d144c49c8128932ede08b17abd951f412e91",
-      "content_checked": "2026-12-21T08:33:43+00:00",
+      "content_checked": "2026-12-21T15:03:03+00:00",
       "kw_sig": "4f53cda18c2b|62aaec6df0d8cb421a15b30b6133d144c49c8128932ede08b17abd951f412e91|Collegevoorstel Wijzigen beleidsregel vastgoedtransacties Wet Bibob|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.2 Wijziging beleidsregel Bibob vastgoedtransacties (Anja Schouten)"
     },
     "ec3b9a210b26209b8ee627577d64ded4e4a4abc024c4c0faa6411e7963dc1d60": {
@@ -4529,7 +4681,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.2 Wijziging beleidsregel Bibob vastgoedtransacties (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "f01460fc06fb0d3a35f30bf8c37ddc1808ea7844d5d3147bec35435ca61dd5fc",
-      "content_checked": "2026-12-21T08:33:43+00:00",
+      "content_checked": "2026-12-21T15:03:03+00:00",
       "kw_sig": "4f53cda18c2b|f01460fc06fb0d3a35f30bf8c37ddc1808ea7844d5d3147bec35435ca61dd5fc|Bijlage 1. Beleidsregel tot wijziging beleidsregel van college van B&W gemeente Alkmaar houdende regels omtrent vastgoedtransacties Wet Bibob|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.2 Wijziging beleidsregel Bibob vastgoedtransacties (Anja Schouten)"
     },
     "f3346be0faa49eb94a824f6cd64dd1424cccd33c07f6153f93df638d353477dd": {
@@ -4559,7 +4711,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.3 Omgevingsvergunning uitbreiding woning Westdijk 14A Zuidschermer (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "c93d5e1dbf72c4639cbe8c69651f4df094d4983e55a6a35720825d950a7f0e2f",
-      "content_checked": "2026-12-21T08:33:43+00:00",
+      "content_checked": "2026-12-21T15:03:04+00:00",
       "kw_sig": "4f53cda18c2b|c93d5e1dbf72c4639cbe8c69651f4df094d4983e55a6a35720825d950a7f0e2f|Collegevoorstel Inzake omgevingsvergunning uitbreiding woning Westdijk 14A Zuidschermer|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.3 Omgevingsvergunning uitbreiding woning Westdijk 14A Zuidschermer (Gijsbert van Iterson Scholten)"
     },
     "fa47d449ff41933665b270335977e37d49a461c329941aef18b9de59e56d3727": {
@@ -4589,7 +4741,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.3 Omgevingsvergunning uitbreiding woning Westdijk 14A Zuidschermer (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "file_hash": "b0fdfacdcc98e4ddb1ee6fbf7902c6af791f1f29be6d794df5bca6e139351586",
-      "content_checked": "2026-12-21T08:33:46+00:00",
+      "content_checked": "2026-12-21T15:03:05+00:00",
       "kw_sig": "4f53cda18c2b||Bijlage 1. Bouwtekening 25441-Ootes-B01-G-08-12-2026|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.3 Omgevingsvergunning uitbreiding woning Westdijk 14A Zuidschermer (Gijsbert van Iterson Scholten)"
     },
     "8d7e5523c7f9e3d9f119ea4e8aff999baba756cbc58de792670f283307609b53": {
@@ -4619,7 +4771,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.3 Omgevingsvergunning uitbreiding woning Westdijk 14A Zuidschermer (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "a336e8ae2f9a2452d7c9071cc23775a19779c5b56d5ea89cc4931471db1a9569",
-      "content_checked": "2026-12-21T08:33:47+00:00",
+      "content_checked": "2026-12-21T15:03:06+00:00",
       "kw_sig": "4f53cda18c2b|a336e8ae2f9a2452d7c9071cc23775a19779c5b56d5ea89cc4931471db1a9569|Bijlage 2. Advies Commissie Omgevingskwaliteit d.d. 19 november 2026|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.3 Omgevingsvergunning uitbreiding woning Westdijk 14A Zuidschermer (Gijsbert van Iterson Scholten)"
     },
     "985ddd0abf666d9d02cec433941be27b894660b8f977d9fa83389de0af1dea89": {
@@ -4649,7 +4801,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.4 Beschikbaar stellen decentrale uitkering koloniaal- en slavernijverleden (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "94a16f770c78ddca19e4f938bca579230c6ada19cd734b3f1d9752f42339084b",
-      "content_checked": "2026-12-21T08:33:47+00:00",
+      "content_checked": "2026-12-21T15:03:06+00:00",
       "kw_sig": "4f53cda18c2b|94a16f770c78ddca19e4f938bca579230c6ada19cd734b3f1d9752f42339084b|Collegevoorstel Beschikbaar stellen decentrale uitkering koloniaal- en slavernijverleden|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.4 Beschikbaar stellen decentrale uitkering koloniaal- en slavernijverleden (Gijsbert van Iterson Scholten)"
     },
     "f8c4712b5912f23b1f7e4a4149659014bc1f5e39f05a526e2afba7b11e7fea30": {
@@ -11284,7 +11436,7 @@
       "excerpt": "Wat heeft u als woning- of gebouweigenaar nodig om over te stappen naar duurzaam verwarmen? Welke vragen heeft u hierbij? En hoe kan de gemeente u helpen bij deze overstap? Tijdens de inloopavonden op 18 en 26 november vertellen we u meer over het warmteprogramma en kunt u uw mening geven.",
       "missing_count": 0,
       "text_hash": "e3e09ca2bbdd605ade4b33e1951698dfbde500ab4875c6071476247ba467c1e5",
-      "content_checked": "2026-12-20T14:33:25+00:00",
+      "content_checked": "2026-12-21T15:02:23+00:00",
       "kw_sig": "4f53cda18c2b|e3e09ca2bbdd605ade4b33e1951698dfbde500ab4875c6071476247ba467c1e5|Alkmaar Aardgasvrij 2050: wat vindt u belangrijk?|Wat heeft u als woning- of gebouweigenaar nodig om over te stappen naar duurzaam verwarmen? Welke vragen heeft u hierbij? En hoe kan de gemeente u helpen bij deze overstap? Tijdens de inloopavonden op 18 en 26 november vertellen we u meer over het warmteprogramma en kunt u uw mening geven.",
       "changes": [
         {
@@ -11404,8 +11556,7 @@
           ]
         }
       ],
-      "change_type": "Tekst gewijzigd",
-      "content_error": "HTTPSConnectionPool(host='www.alkmaar.nl', port=443): Max retries exceeded with url: /nieuws/alkmaar-aardgasvrij-2050-wa"
+      "change_type": "Tekst gewijzigd"
     },
     "a17cab6c391f42a838d379b329ebac7e221a6e83ba7860bd190efa1afd776b5b": {
       "title": "Spreidingswet: Alkmaar moet komende twee jaar plek hebben voor 477 asielzoekers",
@@ -15516,158 +15667,6 @@
       "text_hash": "720984af007a9d868b4940105c6ddf9e08a9705a75b2e23f1aae33f2a082ecb4",
       "content_checked": "2026-12-21T12:34:28+00:00",
       "kw_sig": "4f53cda18c2b|720984af007a9d868b4940105c6ddf9e08a9705a75b2e23f1aae33f2a082ecb4|Agenda Collegevergadering van 15 december 2026|B&W Agenda dinsdag 15 december 2026 · agendapunt Agenda collegevergadering van 15 december 2026"
-    },
-    "5140bff5b40a3ad20158dde74eacde7a2e8a8ed59a1f1d03d513a37d4d0d2e1b": {
-      "title": "Eurokaartje stopt op 1 januari 2027",
-      "url": "https://www.alkmaar.nl/nieuws/eurokaartje-stopt-op-1-januari-2027/",
-      "source": "Nieuws",
-      "gemeente": "alkmaar",
-      "first_seen": "2026-10-29T14:31:14+00:00",
-      "updated": "2026-12-15T13:02:23+00:00",
-      "last_change": "2026-12-15T13:02:23+00:00",
-      "hash": "",
-      "revisions": 13,
-      "doc_date": "2026-10-29",
-      "doc_date_label": "publicatiedatum",
-      "publication_date": "2026-10-29",
-      "last_seen": "2026-11-19",
-      "published_at": "2026-10-29T16:26+01:00",
-      "published_at_source": "RSS-feed",
-      "excerpt": "Vanaf 1 januari 2027 kunt u in de bus niet meer met het eurokaartje reizen binnen de gemeente Alkmaar. Met dit kaartje kunt u nu nog in de daluren voor € 1 een enkele busrit maken of voor € 2 voor een enkele reis vanuit een dorp binnen de gemeente Alkmaar. Ook het papieren kaartje voor inwoners met een gratis AlkmaarPas stopt op 1 januari 2027. Mensen die nog papieren kaartjes hebben, kunnen deze ",
-      "missing_count": 0,
-      "text_hash": "a55f7c1b5ceb3ea9ba1cf9e0263cbfcf3ed86f2ac1c070a2a9bf527f0e0722cb",
-      "content_checked": "2026-12-20T14:33:52+00:00",
-      "kw_sig": "4f53cda18c2b|a55f7c1b5ceb3ea9ba1cf9e0263cbfcf3ed86f2ac1c070a2a9bf527f0e0722cb|Eurokaartje stopt op 1 januari 2027|Vanaf 1 januari 2027 kunt u in de bus niet meer met het eurokaartje reizen binnen de gemeente Alkmaar. Met dit kaartje kunt u nu nog in de daluren voor € 1 een enkele busrit maken of voor € 2 voor een enkele reis vanuit een dorp binnen de gemeente Alkmaar. Ook het papieren kaartje voor inwoners met een gratis AlkmaarPas stopt op 1 januari 2027. Mensen die nog papieren kaartjes hebben, kunnen deze ",
-      "changes": [
-        {
-          "at": "2026-11-02T15:31:27+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Denk mee over gezondheid in Alkmaar",
-            "2 november 2026"
-          ],
-          "removed": [
-            "Bergerhoutrotonde vanaf 2 november afgesloten",
-            "21 oktober 2026"
-          ]
-        },
-        {
-          "at": "2026-11-05T15:02:10+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Alkmaar met elkaar: hét platform voor bewonersinitiatieven",
-            "5 november 2026"
-          ],
-          "removed": [
-            "Reageer op plannen voor nieuwe hoogspanningsverbinding",
-            "26 oktober 2026"
-          ]
-        },
-        {
-          "at": "2026-11-17T01:03:42+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 6 verwijderd of vervangen",
-          "added": [
-            "Last van vuurwerk in uw buurt?",
-            "Meld het!",
-            "16 november 2026"
-          ],
-          "removed": [
-            "Alkmaar met elkaar: hét platform voor bewonersinitiatieven",
-            "5 november 2026",
-            "Denk mee over gezondheid in Alkmaar"
-          ]
-        },
-        {
-          "at": "2026-11-18T01:32:48+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Kom in actie en stop geweld tegen vrouwen!",
-            "17 november 2026"
-          ],
-          "removed": [
-            "Alkmaar huldigt sportkampioenen",
-            "13 november 2026"
-          ]
-        },
-        {
-          "at": "2026-11-20T02:32:41+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Tentoonstelling Samen Onbeperkt Vooruit op de Paardenmarkt",
-            "19 november 2026"
-          ],
-          "removed": [
-            "Alkmaarse veteranen ontmoeten elkaar tijdens veteranenreceptie",
-            "16 november 2026"
-          ]
-        },
-        {
-          "at": "2026-11-21T03:02:45+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "6 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Wilt u niets missen?",
-            "Blijf op de hoogte!",
-            "Schrijf u nu in op onze wekelijks nieuwsbrief."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-11-22T03:32:44+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 3 verwijderd of vervangen",
-          "added": [
-            "Hekelstraat tijdelijk veiligheidsrisicogebied",
-            "21 november 2026"
-          ],
-          "removed": [
-            "Last van vuurwerk in uw buurt?",
-            "Meld het!",
-            "16 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-04T09:02:50+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Groen licht voor bouw 350 woningen in Stompetoren-West",
-            "3 december 2026"
-          ],
-          "removed": [
-            "Kom in actie en stop geweld tegen vrouwen!",
-            "17 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-14T12:32:34+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Aangepaste openingstijden",
-            "Dinsdag 15 december 2026 sluiten we iets eerder, namelijk om 15.30 uur.",
-            "Excuses voor het ongemak."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-12-15T13:02:23+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "0 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [],
-          "removed": [
-            "Aangepaste openingstijden",
-            "Dinsdag 15 december 2026 sluiten we iets eerder, namelijk om 15.30 uur.",
-            "Excuses voor het ongemak."
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
     },
     "ddea5e694e15d2e3c5f9002f97519e47338419c1120e383ed0a8e58f632a821c": {
       "title": "Ongeval met letsel op Hertog Aalbrechtweg in Alkmaar",
@@ -22331,7 +22330,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.2.1 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 2",
       "missing_count": 0,
       "text_hash": "d0474094ea14996b81c7e6e159e02744b1255809525b07acca4919b46ebccc95",
-      "content_checked": "2026-12-21T08:33:28+00:00",
+      "content_checked": "2026-12-21T15:02:52+00:00",
       "kw_sig": "4f53cda18c2b|d0474094ea14996b81c7e6e159e02744b1255809525b07acca4919b46ebccc95|Brief aan PS over Monitor en Voortgangsrapportage Circulaire Economie Noord-Holland 2026 en afdoening motie 42-2026|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.2.1 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 2"
     },
     "e60c6dae876c49cfbd97d98dd3ff89534fad98aef8b6cad62cbf6b6047760d82": {
@@ -22361,7 +22360,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.2.1 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 2",
       "missing_count": 0,
       "file_hash": "groot|attachment; filename=\"Monitor en Voortgangsrapportage Circulaire Economie Noord-Holland 2026 en afdoening motie 42-2026.pdf\"; filename*=UTF-8''Monitor%20en%20Voortgangsrapportage%20Circulaire%20Economie%20Noord-Holland%202026%20en%20afdoening%20motie%2042-2026.pdf|2f439ec00a61f7aa411bed8c54596eb41cb6326f2818cec74a811417a7757c1e",
-      "content_checked": "2026-12-21T08:33:30+00:00",
+      "content_checked": "2026-12-21T15:02:54+00:00",
       "kw_sig": "4f53cda18c2b||Monitor en Voortgangsrapportage Circulaire Economie Noord-Holland 2026 en afdoening motie 42-2026|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.2.1 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 2"
     },
     "640acff02920e079ebd1bd6a08a9df85a64a4b9cd3b2bb44269c25d28acb73fa": {
@@ -22391,7 +22390,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.2.2 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 3",
       "missing_count": 0,
       "text_hash": "cd99abe688f8cc5437245a9cd3427ffafd9f24e493ce4fe94677da2a124156c9",
-      "content_checked": "2026-12-21T08:33:36+00:00",
+      "content_checked": "2026-12-21T15:02:58+00:00",
       "kw_sig": "4f53cda18c2b|cd99abe688f8cc5437245a9cd3427ffafd9f24e493ce4fe94677da2a124156c9|Brief aan PS over Behoud ruimte voor werken in Noord-Holland|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.2.2 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 3"
     },
     "428f19cf64d821adab702f55a17fbd8c1f36c76f47f3a2e70ee61b24f3a5a0be": {
@@ -22421,7 +22420,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.2.2 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 3",
       "missing_count": 0,
       "text_hash": "4a691271e9a7fa1156d10446d79558369b573e0a6434261e0817220e2c585ee9",
-      "content_checked": "2026-12-21T08:33:38+00:00",
+      "content_checked": "2026-12-21T15:02:59+00:00",
       "kw_sig": "4f53cda18c2b|4a691271e9a7fa1156d10446d79558369b573e0a6434261e0817220e2c585ee9|Onderzoek Behoud ruimte voor werken in Noord-Holland|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.2.2 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 3"
     },
     "28b0c639fb561b824aa5a95d00df32a561a05b49c60ec029bb8b195d158dc38f": {
@@ -22452,7 +22451,7 @@
       "kw_sig": "4f53cda18c2b|78e6f401fbb27b4c7cc48042554684a2ca2ab71f218e68d79ac11b60ad645009|20261204 VNG Lobbymemo|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.3 VNG Lobbymemo",
       "missing_count": 0,
       "text_hash": "78e6f401fbb27b4c7cc48042554684a2ca2ab71f218e68d79ac11b60ad645009",
-      "content_checked": "2026-12-21T08:33:41+00:00"
+      "content_checked": "2026-12-21T15:03:01+00:00"
     },
     "b15af4de788cdac9c823ea60d5f1ba4ab79f42ff9741504d27afa45387a1b452": {
       "title": "Gewonde bij aanrijding tussen vrachtwagen en auto in Zuidschermer",
@@ -27350,7 +27349,7 @@
       "excerpt": "B&W Agenda dinsdag 8 december 2026 · agendapunt Agenda collegevergadering van 8 december 2026",
       "missing_count": 0,
       "text_hash": "6b1f880939b3b1d8d31fd4a69524362ca4b6da1a350bd9803a7e0922e318c5b2",
-      "content_checked": "2026-12-21T08:33:44+00:00",
+      "content_checked": "2026-12-21T15:03:04+00:00",
       "kw_sig": "4f53cda18c2b|6b1f880939b3b1d8d31fd4a69524362ca4b6da1a350bd9803a7e0922e318c5b2|Agenda Collegevergadering van 8 december 2026|B&W Agenda dinsdag 8 december 2026 · agendapunt Agenda collegevergadering van 8 december 2026"
     },
     "f0782141000a4a22f8e7779315f0c5dfa94b0e6dfb7de53cc757d2066e220f69": {
@@ -88396,7 +88395,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.3 Instellen bestemmingsreserve Gebiedsontwikkeling (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "b1b8e746ca55af47a01201f5c195407bbdc23c8110e67c1331ad0566a320f8c5",
-      "content_checked": "2026-12-20T14:33:23+00:00",
+      "content_checked": "2026-12-21T15:02:19+00:00",
       "kw_sig": "4f53cda18c2b|b1b8e746ca55af47a01201f5c195407bbdc23c8110e67c1331ad0566a320f8c5|GT Instelllen bestemmingsreserve Gebiedsontwikkeling|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.3 Instellen bestemmingsreserve Gebiedsontwikkeling (Gijsbert van Iterson Scholten)"
     },
     "3617b03683c3e31bfff3cb26d039cbfaccbdf2f9dd39b919b2ffe5a3a2f111b7": {
@@ -88426,7 +88425,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "50f8169929d92f39033d34840ab2a146c0eb9e7d6f1b54302131f79af60f90eb",
-      "content_checked": "2026-12-20T14:33:23+00:00",
+      "content_checked": "2026-12-21T15:02:20+00:00",
       "kw_sig": "4f53cda18c2b|50f8169929d92f39033d34840ab2a146c0eb9e7d6f1b54302131f79af60f90eb|Collegevoorstel Uitgebreide Wabo procedure De Rederijker|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)"
     },
     "f869dc0b98d5640b3e7338c4ff89a0687847badf8ce15cee1350e9c89cf62ea8": {
@@ -88456,7 +88455,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "dfa8fbeee9ba8b6064f8ce7492fc8734dfc3bf6136ae16a706dfc780ca5949b3",
-      "content_checked": "2026-12-20T14:33:27+00:00",
+      "content_checked": "2026-12-21T15:02:24+00:00",
       "kw_sig": "4f53cda18c2b|dfa8fbeee9ba8b6064f8ce7492fc8734dfc3bf6136ae16a706dfc780ca5949b3|Ontwerp omgevingsvergunning|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)"
     },
     "24cc7a9b8a9e0d36cf291a76ba875d33eddff674951bc94d8b18a279c657c7a7": {
@@ -88486,7 +88485,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "122a7043abe8796f826da814cae775b254bfa46f5e0758a14cfb006cb5fedd65",
-      "content_checked": "2026-12-20T14:33:28+00:00",
+      "content_checked": "2026-12-21T15:02:24+00:00",
       "kw_sig": "4f53cda18c2b|122a7043abe8796f826da814cae775b254bfa46f5e0758a14cfb006cb5fedd65|Ontwerp vaststelling hogere grenswaarde|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)"
     },
     "d1d139e88fd0ec0b9d4cd36cf09746d8ccce65df666c6fd6eaa810e2699efc6e": {
@@ -88516,7 +88515,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "e86a5f2dc57af0f31bd3f51d3d2cdcb819b97c3f9e28e0c99cfed0ec4d940064",
-      "content_checked": "2026-12-20T14:33:28+00:00",
+      "content_checked": "2026-12-21T15:02:24+00:00",
       "kw_sig": "4f53cda18c2b|e86a5f2dc57af0f31bd3f51d3d2cdcb819b97c3f9e28e0c99cfed0ec4d940064|GT Raadsvoorstel Uitgebreide Wabo procedure De Rederijker|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)",
       "content_error": "401 Client Error: Unauthorized for url: https://alkmaar.bestuurlijkeinformatie.nl/Document/View/1d14d058-f8e8-4652-bd8d-"
     },
@@ -88547,7 +88546,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "1c0ea56614c09e5a7d53c8c1524d4e927dd0b2a277a8d3cce2a400ad707266c0",
-      "content_checked": "2026-12-20T14:33:30+00:00",
+      "content_checked": "2026-12-21T15:02:25+00:00",
       "kw_sig": "4f53cda18c2b|1c0ea56614c09e5a7d53c8c1524d4e927dd0b2a277a8d3cce2a400ad707266c0|Bijlage 1. Aanvraag om een omgevingsvergunning De Rederijker|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)"
     },
     "4f7d315139a5f796575a89f9acf3a191228d85f30e7dd80aa2459d35da695f64": {
@@ -88577,7 +88576,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "9bc4ea59cebf0450952785a1dcb0186f6f08bd3693baa372d54aa452845b926c",
-      "content_checked": "2026-12-20T14:33:33+00:00",
+      "content_checked": "2026-12-21T15:02:27+00:00",
       "kw_sig": "4f53cda18c2b|9bc4ea59cebf0450952785a1dcb0186f6f08bd3693baa372d54aa452845b926c|Bijlage 2. Ruimtelijke onderbouwing|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)"
     },
     "0360890bf84383ce0e414fe28e8ea6a09b5917f4ac890c5e9f1b85434f10c3b4": {
@@ -88607,7 +88606,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "dc7aa2768d808d0d9536d4a26a6d1c2eedd2ec0425adaf8d7e0de66aeea9d989",
-      "content_checked": "2026-12-20T14:33:36+00:00",
+      "content_checked": "2026-12-21T15:02:29+00:00",
       "kw_sig": "4f53cda18c2b|dc7aa2768d808d0d9536d4a26a6d1c2eedd2ec0425adaf8d7e0de66aeea9d989|Bijlage 3. Adviezen Commissie omgevingskwaliteit Alkmaar (geanonimiseerd)|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)"
     },
     "d41cb58a983f2cdcc70254cc24677cc262d3efcc578f0be4749f21eb597c0eb2": {
@@ -88635,9 +88634,9 @@
       "agendapunt": "2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)",
       "last_seen": "2026-12-21",
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)",
-      "missing_count": 1,
+      "missing_count": 0,
       "file_hash": "groot|attachment; filename=\"Participatieverslag De Rederijker.pdf\"; filename*=UTF-8''Participatieverslag%20De%20Rederijker.pdf|cbb934bd0de495191e512605d667198df766f83cda61e275be28c01b636da804",
-      "content_checked": "2026-12-20T14:33:37+00:00",
+      "content_checked": "2026-12-21T15:02:30+00:00",
       "kw_sig": "4f53cda18c2b||Bijlage 4. Participatieverslag|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.4 Uitgebreide Wabo procedure De Rederijker (Gijsbert van Iterson Scholten)"
     },
     "aec994a33ebff5b99aca8e1b81c51b4a70df1d794f0044417ede2d9d87c36c68": {
@@ -88667,7 +88666,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.5 Grondexploitatie Europese School Alkmaar (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "7fb0154805d5a504881d45e071761a75cc4aca498445fe28338a5305a4be927a",
-      "content_checked": "2026-12-20T14:33:38+00:00",
+      "content_checked": "2026-12-21T15:02:31+00:00",
       "kw_sig": "4f53cda18c2b|7fb0154805d5a504881d45e071761a75cc4aca498445fe28338a5305a4be927a|Collegevoorstel Grondexploitatie Europese School DEF|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.5 Grondexploitatie Europese School Alkmaar (Gijsbert van Iterson Scholten)"
     },
     "0f52e923a1913c19f1599e41bf11efdd48611ea48e5568e4b197431df0bc4cd1": {
@@ -88697,7 +88696,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.5 Grondexploitatie Europese School Alkmaar (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "2ad683b593428126964ed4213874fff07236f7a0b0e2b9799538fb015e6d161c",
-      "content_checked": "2026-12-20T14:33:39+00:00",
+      "content_checked": "2026-12-21T15:02:31+00:00",
       "kw_sig": "4f53cda18c2b|2ad683b593428126964ed4213874fff07236f7a0b0e2b9799538fb015e6d161c|GT Raadsvoorstel Grondexploitatie Europese School Alkmaar|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.5 Grondexploitatie Europese School Alkmaar (Gijsbert van Iterson Scholten)"
     },
     "488bf87c3e32e4f44de14e521f920f42aeb20446982e12bfaebccd10eb57b4f5": {
@@ -88727,7 +88726,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.5 Grondexploitatie Europese School Alkmaar (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "e69f511249899f8ab48bfc5a5ee342b3bf3f17b941a4e28e24ed084ec7a4b511",
-      "content_checked": "2026-12-20T14:33:41+00:00",
+      "content_checked": "2026-12-21T15:02:32+00:00",
       "kw_sig": "4f53cda18c2b|e69f511249899f8ab48bfc5a5ee342b3bf3f17b941a4e28e24ed084ec7a4b511|Bijlage 2. Exploitatiegebied Europese School Alkmaar|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.5 Grondexploitatie Europese School Alkmaar (Gijsbert van Iterson Scholten)"
     },
     "36df07874787c19ae0a518309eae11862e62e8e0968ec08038dcadfdbc5836bf": {
@@ -88757,7 +88756,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.6 Begroting Doorstroompunt 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "19b534a1281b234963e87d552481f6baa4d781c7dbbe9b81208acd93b10ee1ef",
-      "content_checked": "2026-12-20T14:33:42+00:00",
+      "content_checked": "2026-12-21T15:02:33+00:00",
       "kw_sig": "4f53cda18c2b|19b534a1281b234963e87d552481f6baa4d781c7dbbe9b81208acd93b10ee1ef|Collegevoorstel Begroting Doorstroompunt 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.6 Begroting Doorstroompunt 2027 (Marco Wiesehahn-Vrijman)"
     },
     "98a12b623a1f6c4df9ca330da656753cec4d49dbbaa4ec28c7acc168a21d4d93": {
@@ -88787,7 +88786,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.6 Begroting Doorstroompunt 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "bdb41f7513fc9be0b670ce6b74e44a1f190574556ef7b096f7347c3612572bd6",
-      "content_checked": "2026-12-20T14:33:43+00:00",
+      "content_checked": "2026-12-21T15:02:33+00:00",
       "kw_sig": "4f53cda18c2b|bdb41f7513fc9be0b670ce6b74e44a1f190574556ef7b096f7347c3612572bd6|Bijlage 1. Begroting Doorstroompunt 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.6 Begroting Doorstroompunt 2027 (Marco Wiesehahn-Vrijman)"
     },
     "b84203ea15593b33b0ba8be03f2ca17212499e4f091c36d812d465dfb394ddee": {
@@ -88817,7 +88816,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "7a617c059590a992afa6df7a0b234000bdd28f25a7aa3a7453356209f0b8d42b",
-      "content_checked": "2026-12-20T14:33:43+00:00",
+      "content_checked": "2026-12-21T15:02:36+00:00",
       "kw_sig": "4f53cda18c2b|7a617c059590a992afa6df7a0b234000bdd28f25a7aa3a7453356209f0b8d42b|Collegevoorstel Belasting- en legesverordeningen 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)"
     },
     "3c5384451de1ff5c46992e971717a8fe59d5447fedcd34bee59672c2368b9749": {
@@ -88847,7 +88846,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "491b2e053b9ba006f9294a6608144cd135366abc0ff1b56684f07b5b086b927e",
-      "content_checked": "2026-12-20T14:33:47+00:00",
+      "content_checked": "2026-12-21T15:02:37+00:00",
       "kw_sig": "4f53cda18c2b|491b2e053b9ba006f9294a6608144cd135366abc0ff1b56684f07b5b086b927e|GT Raadsvoorstel Belasting- en legesverordeningen 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "content_error": "401 Client Error: Unauthorized for url: https://alkmaar.bestuurlijkeinformatie.nl/Document/View/007e88ad-7f63-4417-a911-"
     },
@@ -88878,7 +88877,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "50a20d621cb6865f9075d430e52460b5ef1bd2bd8cecd228f6ba04f7ded90752",
-      "content_checked": "2026-12-20T14:33:48+00:00",
+      "content_checked": "2026-12-21T15:02:37+00:00",
       "kw_sig": "4f53cda18c2b|50a20d621cb6865f9075d430e52460b5ef1bd2bd8cecd228f6ba04f7ded90752|Bijlage 1. Verordening OZB Alkmaar 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "content_error": "401 Client Error: Unauthorized for url: https://alkmaar.bestuurlijkeinformatie.nl/Document/View/f768b5f3-3c45-4e9e-87b4-"
     },
@@ -88909,7 +88908,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "81fb2ad41004e6cb2a3f0cf6e2b3d65d3fd1cc62bafc1583c5c8a561df29217a",
-      "content_checked": "2026-12-20T14:33:48+00:00",
+      "content_checked": "2026-12-21T15:02:37+00:00",
       "kw_sig": "4f53cda18c2b|81fb2ad41004e6cb2a3f0cf6e2b3d65d3fd1cc62bafc1583c5c8a561df29217a|Bijlage 2. Verordening Rioolheffing Alkmaar 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)"
     },
     "09c7897adddc9d0e77433bf6549b0f11a141a5115095b0d617adb57810cdb8c6": {
@@ -88939,7 +88938,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "3de5e58133c9156d0dc29a3a172c95cdacac741fdcdd91a78a66041a00a85660",
-      "content_checked": "2026-12-20T14:33:49+00:00",
+      "content_checked": "2026-12-21T15:02:38+00:00",
       "kw_sig": "4f53cda18c2b|3de5e58133c9156d0dc29a3a172c95cdacac741fdcdd91a78a66041a00a85660|Bijlage 3. Verordening Afvalstoffenheffing Alkmaar 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)"
     },
     "137d1674534149cbff77f8b5c94fdbf1b190bfa43fc682b66c5b049119dec7d2": {
@@ -88969,7 +88968,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "03995d95828e367022cb1eb4736add3c9b7edc9187be164b7f2f4fa17e80ad5d",
-      "content_checked": "2026-12-20T14:33:49+00:00",
+      "content_checked": "2026-12-21T15:02:38+00:00",
       "kw_sig": "4f53cda18c2b|03995d95828e367022cb1eb4736add3c9b7edc9187be164b7f2f4fa17e80ad5d|Bijlage 4. Legesverordening Alkmaar 2027 (3)|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "content_error": "401 Client Error: Unauthorized for url: https://alkmaar.bestuurlijkeinformatie.nl/Document/View/1cb02e93-1954-4bc6-92b3-"
     },
@@ -89000,7 +88999,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "7ee1453ee1f0e8b3a0585a48b440ed34acad4bb333e352f4f18dae0cc4c99019",
-      "content_checked": "2026-12-20T14:33:50+00:00",
+      "content_checked": "2026-12-21T15:02:39+00:00",
       "kw_sig": "4f53cda18c2b|7ee1453ee1f0e8b3a0585a48b440ed34acad4bb333e352f4f18dae0cc4c99019|Bijlage 5. Verordening Precariobelasting Alkmaar 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)"
     },
     "e92224191902695994dbee7b748e4aaceb07755e21323350c7756bd8244592de": {
@@ -89030,7 +89029,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "bdfbdb3cf570b9542f1ea80e96c32cf1aff3e1164ace31f7e896d66de8dfb41f",
-      "content_checked": "2026-12-20T14:33:50+00:00",
+      "content_checked": "2026-12-21T15:02:40+00:00",
       "kw_sig": "4f53cda18c2b|bdfbdb3cf570b9542f1ea80e96c32cf1aff3e1164ace31f7e896d66de8dfb41f|Bijlage 6. Verordening Havengelden Alkmaar 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)"
     },
     "2eda1b1f41d8bb6e8fbdad6233f5087e34cff1dd7cfa7fd0b41f8e6119ffe1dc": {
@@ -89058,7 +89057,7 @@
       "agendapunt": "2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "last_seen": "2026-12-10",
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
-      "content_checked": "2026-12-20T14:33:51+00:00",
+      "content_checked": "2026-12-21T15:02:41+00:00",
       "kw_sig": "4f53cda18c2b|0b8ad05adc376df4b869f7210f7dbca4c24a5f4fc3339e1ccf9b756391d5dc2e|Bijlage 7. Heffingsverordening gemeentelijke begraafplaatsen Alkmaar 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "0b8ad05adc376df4b869f7210f7dbca4c24a5f4fc3339e1ccf9b756391d5dc2e",
@@ -89089,7 +89088,7 @@
       "agendapunt": "2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "last_seen": "2026-12-21",
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
-      "content_checked": "2026-12-20T14:33:51+00:00",
+      "content_checked": "2026-12-21T15:02:41+00:00",
       "kw_sig": "4f53cda18c2b|2b14f619d94e2e8c899353cf750da8505f5d06b38652a1280b23bade26da4e6b|Bijlage 8. verordening Toeristenbelasting Alkmaar 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "2b14f619d94e2e8c899353cf750da8505f5d06b38652a1280b23bade26da4e6b"
@@ -89119,7 +89118,7 @@
       "agendapunt": "2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "last_seen": "2026-12-21",
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
-      "content_checked": "2026-12-20T14:33:53+00:00",
+      "content_checked": "2026-12-21T15:02:48+00:00",
       "kw_sig": "4f53cda18c2b|b3c8a1d2bd6665dff9d60e399ababf469a8f580d09c27ae1457952329ee6ffe2|Bijlage 9. Verordening Forensenbelasting 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "b3c8a1d2bd6665dff9d60e399ababf469a8f580d09c27ae1457952329ee6ffe2"
@@ -89149,7 +89148,7 @@
       "agendapunt": "2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "last_seen": "2026-12-10",
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
-      "content_checked": "2026-12-20T14:33:53+00:00",
+      "content_checked": "2026-12-21T15:02:48+00:00",
       "kw_sig": "4f53cda18c2b|267fd66616ee839b9b876fd4ba976fbd4d13cde7815bef2b988d0cc3b00b6994|Bijlage 10. Besluit kwijtscheldingsregels 2027 Alkmaar|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "267fd66616ee839b9b876fd4ba976fbd4d13cde7815bef2b988d0cc3b00b6994",
@@ -89180,7 +89179,7 @@
       "agendapunt": "2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "last_seen": "2026-12-21",
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
-      "content_checked": "2026-12-20T14:33:54+00:00",
+      "content_checked": "2026-12-21T15:02:49+00:00",
       "kw_sig": "4f53cda18c2b|d9a0ad4f8709dbffbf8cc620a216e5daaad2dc547954ba78198a7c0c01244969|Bijlage 11. Mutatietabel leges- en belastingverordeningen 2027|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.7 Belasting- en legesverordeningen 2027 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "d9a0ad4f8709dbffbf8cc620a216e5daaad2dc547954ba78198a7c0c01244969"
@@ -89210,7 +89209,7 @@
       "agendapunt": "2.8 Verordening tot wijziging van de legesverordening 2026 (Marco Wiesehahn-Vrijman)",
       "last_seen": "2026-12-21",
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.8 Verordening tot wijziging van de legesverordening 2026 (Marco Wiesehahn-Vrijman)",
-      "content_checked": "2026-12-20T14:33:54+00:00",
+      "content_checked": "2026-12-21T15:02:49+00:00",
       "kw_sig": "4f53cda18c2b|86df9ceba7b829986032cb1aa70d610b829e49a9c6eb0363ca5f733562bacd4c|Collegevoorstel Verordening tot wijziging van de legesverordening 2026|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.8 Verordening tot wijziging van de legesverordening 2026 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "86df9ceba7b829986032cb1aa70d610b829e49a9c6eb0363ca5f733562bacd4c"
@@ -89240,7 +89239,7 @@
       "agendapunt": "2.8 Verordening tot wijziging van de legesverordening 2026 (Marco Wiesehahn-Vrijman)",
       "last_seen": "2026-12-21",
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.8 Verordening tot wijziging van de legesverordening 2026 (Marco Wiesehahn-Vrijman)",
-      "content_checked": "2026-12-20T14:33:56+00:00",
+      "content_checked": "2026-12-21T15:02:50+00:00",
       "kw_sig": "4f53cda18c2b|2f2dcfa86f4cf9acb50a6fcd59bc1f1eee70ffe0aaacdf230471e18e172db1b5|GT Raadsvoorstel Verordening tot wijziging leges 2026|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.8 Verordening tot wijziging van de legesverordening 2026 (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "2f2dcfa86f4cf9acb50a6fcd59bc1f1eee70ffe0aaacdf230471e18e172db1b5"
@@ -90099,7 +90098,7 @@
       "excerpt": "B&W Agenda dinsdag 27 oktober 2026 · agendapunt Agenda collegevergadering van 27 oktober 2026",
       "missing_count": 0,
       "text_hash": "a14097f9e78df302c7a8f786194678e6238cb376c746cf69e84c7492df7d9363",
-      "content_checked": "2026-12-20T14:33:24+00:00",
+      "content_checked": "2026-12-21T15:02:22+00:00",
       "kw_sig": "4f53cda18c2b|a14097f9e78df302c7a8f786194678e6238cb376c746cf69e84c7492df7d9363|Agenda Collegevergadering van 27 oktober 2026|B&W Agenda dinsdag 27 oktober 2026 · agendapunt Agenda collegevergadering van 27 oktober 2026",
       "content_error": "401 Client Error: Unauthorized for url: https://alkmaar.bestuurlijkeinformatie.nl/Document/View/94ad9d22-8e6e-4100-b15d-"
     },
@@ -254803,14 +254802,14 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-21T14:30:54+00:00",
+        "checked": "2026-12-21T15:01:04+00:00",
         "ok": true,
         "count": 424,
         "new": 0,
         "note": "Laatste 30 dagen: 424 van 424 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-21T14:31:08+00:00",
+        "checked": "2026-12-21T15:01:16+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -254818,7 +254817,7 @@
         "note": "10 van 16 vergaderingen in venster bijgewerkt; 1124 documenten bekend. Dekking: vergaderingen van 2026-10-22 t/m 2027-02-04 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-21T14:31:09+00:00",
+        "checked": "2026-12-21T15:01:16+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -254826,38 +254825,38 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-21T14:31:10+00:00",
+        "checked": "2026-12-21T15:01:17+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-21T14:32:11+00:00",
+        "checked": "2026-12-21T15:02:18+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-21T14:32:11+00:00",
+        "checked": "2026-12-21T15:02:18+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-21T14:32:12+00:00",
-        "ok": true,
-        "count": 1,
-        "errors": 0,
-        "note": "1 documenten gecontroleerd (1 pdf), 957 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-21T15:03:06+00:00",
+        "ok": false,
+        "count": 43,
+        "errors": 7,
+        "note": "43 documenten gecontroleerd (38 pdf), 957 gevolgd (alle gemeenten), 9 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
       },
       "Trefwoorden": {
-        "checked": "2026-12-21T14:32:12+00:00",
+        "checked": "2026-12-21T15:03:06+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-21T14:32:12+00:00",
+        "checked": "2026-12-21T15:03:06+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -255443,7 +255442,7 @@
         "documents": 70
       },
       "76d0f4f5-e1b7-4995-b9f2-74d91963993a": {
-        "checked": "2026-12-21T14:30:54+00:00",
+        "checked": "2026-12-21T15:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-27",
@@ -255451,7 +255450,7 @@
         "documents": 1
       },
       "f339467e-beb6-47d2-9d1f-e8fd285b0283": {
-        "checked": "2026-12-21T14:30:54+00:00",
+        "checked": "2026-12-21T15:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-27",
@@ -255459,7 +255458,7 @@
         "documents": 69
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2026-12-21T14:30:54+00:00",
+        "checked": "2026-12-21T15:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -255467,7 +255466,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2026-12-21T14:30:54+00:00",
+        "checked": "2026-12-21T15:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -255483,7 +255482,7 @@
         "documents": 1
       },
       "d8a8b9b0-d4f7-4b40-bd69-8939700e04b6": {
-        "checked": "2026-12-21T14:00:59+00:00",
+        "checked": "2026-12-21T15:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-10",
@@ -255507,7 +255506,7 @@
         "documents": 40
       },
       "27f30b34-b856-4ee3-ab56-d1a4c3a9d4f3": {
-        "checked": "2026-12-21T14:00:59+00:00",
+        "checked": "2026-12-21T15:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-24",
@@ -255515,7 +255514,7 @@
         "documents": 1
       },
       "39bab978-e3d4-406f-86d2-60e143ad5468": {
-        "checked": "2026-12-21T14:00:59+00:00",
+        "checked": "2026-12-21T15:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-24",
@@ -255539,7 +255538,7 @@
         "documents": 50
       },
       "c608d673-ea57-4583-a971-6e70610c7f19": {
-        "checked": "2026-12-21T14:00:59+00:00",
+        "checked": "2026-12-21T15:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-08",
@@ -255547,7 +255546,7 @@
         "documents": 1
       },
       "e59ca5bc-d04d-4fd4-90ad-face2152315f": {
-        "checked": "2026-12-21T14:00:59+00:00",
+        "checked": "2026-12-21T15:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-08",
@@ -255555,7 +255554,7 @@
         "documents": 51
       },
       "2100189b-51e5-497d-a25a-a5fc132d5aab": {
-        "checked": "2026-12-21T14:00:59+00:00",
+        "checked": "2026-12-21T15:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-15",
@@ -255572,7 +255571,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-21T14:30:57+00:00"
+      "alkmaar": "2026-12-21T15:01:05+00:00"
     },
     "reports": {
       "alkmaar": {
