@@ -14726,7 +14726,7 @@
       "kw_sig": "4f53cda18c2b|2de403308a7a0e0177508d483994da152e8099151540dd1ddf880239f0ac3bc6|Raadsinformatiebrief Voortgangsbrief Mobiliteit|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 3.7 Raadsinformatiebrief Voortgangsbrief Mobiliteit",
       "missing_count": 0,
       "text_hash": "2de403308a7a0e0177508d483994da152e8099151540dd1ddf880239f0ac3bc6",
-      "content_checked": "2026-12-24T15:04:24+00:00"
+      "content_checked": "2026-12-24T21:32:09+00:00"
     },
     "2af0c0355721a0d279e1ec858687ee5dde0e8928aa28eae581213506dc332822": {
       "title": "Raadsinformatiebrief Stand van zaken raadsbesluit Ontwikkelagenda Cultuur",
@@ -257974,14 +257974,14 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-24T21:27:44+00:00",
+        "checked": "2026-12-24T21:30:53+00:00",
         "ok": true,
         "count": 456,
         "new": 0,
         "note": "Laatste 30 dagen: 456 van 456 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-24T21:28:02+00:00",
+        "checked": "2026-12-24T21:31:04+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -257989,7 +257989,7 @@
         "note": "10 van 16 vergaderingen in venster bijgewerkt; 1125 documenten bekend. Dekking: vergaderingen van 2026-10-25 t/m 2027-02-07 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-24T21:28:02+00:00",
+        "checked": "2026-12-24T21:31:05+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -257997,40 +257997,38 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-24T21:28:03+00:00",
+        "checked": "2026-12-24T21:31:06+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-24T21:29:03+00:00",
+        "checked": "2026-12-24T21:32:06+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-24T21:29:08+00:00",
-        "ok": true,
-        "count": 90,
-        "new": 0,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Alkmaar, De Rijp, Driehuizen, Graft, Grootschermer, Koedijk, Markenbinnen, Noordeinde, Oost-Graftdijk, Oterleek, Oudorp, Schermerhorn, Starnmeer, Stompetoren, Ursem, West-Graftdijk, Zuidschermer. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "checked": "2026-12-24T21:32:08+00:00",
+        "ok": false,
+        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-24T21:30:04+00:00",
+        "checked": "2026-12-24T21:32:09+00:00",
         "ok": true,
-        "count": 50,
+        "count": 1,
         "errors": 0,
-        "note": "50 documenten gecontroleerd (50 pdf), 959 gevolgd (alle gemeenten), 1 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
+        "note": "1 documenten gecontroleerd (1 pdf), 959 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-24T21:30:04+00:00",
+        "checked": "2026-12-24T21:32:09+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-24T21:30:04+00:00",
+        "checked": "2026-12-24T21:32:09+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -258616,7 +258614,7 @@
         "documents": 70
       },
       "76d0f4f5-e1b7-4995-b9f2-74d91963993a": {
-        "checked": "2026-12-24T21:27:44+00:00",
+        "checked": "2026-12-24T21:30:53+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-27",
@@ -258624,7 +258622,7 @@
         "documents": 1
       },
       "f339467e-beb6-47d2-9d1f-e8fd285b0283": {
-        "checked": "2026-12-24T21:27:44+00:00",
+        "checked": "2026-12-24T21:30:53+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-27",
@@ -258632,7 +258630,7 @@
         "documents": 69
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2026-12-24T21:27:44+00:00",
+        "checked": "2026-12-24T21:30:53+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -258640,7 +258638,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2026-12-24T21:27:44+00:00",
+        "checked": "2026-12-24T21:30:53+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -258656,7 +258654,7 @@
         "documents": 1
       },
       "d8a8b9b0-d4f7-4b40-bd69-8939700e04b6": {
-        "checked": "2026-12-24T21:01:12+00:00",
+        "checked": "2026-12-24T21:30:53+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-10",
@@ -258680,7 +258678,7 @@
         "documents": 40
       },
       "27f30b34-b856-4ee3-ab56-d1a4c3a9d4f3": {
-        "checked": "2026-12-24T21:01:12+00:00",
+        "checked": "2026-12-24T21:30:53+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-24",
@@ -258688,7 +258686,7 @@
         "documents": 1
       },
       "39bab978-e3d4-406f-86d2-60e143ad5468": {
-        "checked": "2026-12-24T21:01:12+00:00",
+        "checked": "2026-12-24T21:30:53+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-24",
@@ -258712,7 +258710,7 @@
         "documents": 50
       },
       "c608d673-ea57-4583-a971-6e70610c7f19": {
-        "checked": "2026-12-24T21:01:12+00:00",
+        "checked": "2026-12-24T21:30:53+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-08",
@@ -258720,7 +258718,7 @@
         "documents": 1
       },
       "e59ca5bc-d04d-4fd4-90ad-face2152315f": {
-        "checked": "2026-12-24T21:01:12+00:00",
+        "checked": "2026-12-24T21:30:53+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-08",
@@ -258728,7 +258726,7 @@
         "documents": 51
       },
       "2100189b-51e5-497d-a25a-a5fc132d5aab": {
-        "checked": "2026-12-24T21:01:12+00:00",
+        "checked": "2026-12-24T21:30:53+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-15",
@@ -258773,7 +258771,7 @@
       }
     },
     "media": {
-      "pause_until": "2026-12-24T19:32:07+00:00"
+      "pause_until": "2026-12-24T23:32:06+00:00"
     },
     "keywords": {
       "known": []
