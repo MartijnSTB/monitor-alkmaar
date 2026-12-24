@@ -3,6 +3,502 @@
     "alkmaar"
   ],
   "items": {
+    "b9bcdc9732ac8064b7cdc39f73f9e28eff767fa77670930fbeaa58657545010e": {
+      "title": "UITagenda: Actieve activiteiten op 24 december 2026 in Alkmaar",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81QXQzSVRaQkJQOXRSc2swS1FESEJSWHQ2ZlViUWlFX1RlTXFhOExZazFHS0M2Q29lYnhfOEtEU3paRXpTSkFlMmZldElLNUxPUUpTTzk5a2ZRTE5TNFBTSkJ4MVY4Q1hhVW1ybjVuNHVPenVVWTNwZ0dMZU4?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:32:07+00:00",
+      "updated": "2026-12-24T09:32:07+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "DagjeWeg",
+      "media_match": "kop",
+      "last_seen": "2026-12-24",
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-24T08:48+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||UITagenda: Actieve activiteiten op 24 december 2026 in Alkmaar|"
+    },
+    "ddf70ac850ae88984667e7feedd8e6a55e5e4897abdd99d189c38128ba0453d2": {
+      "title": "Brand in Alkmaar",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1majkyQzh4T2pQVEJwUUN1UnpxWS1KYkR6RlVCdWVsbGs3UjhEMHNMUDFEYXZtQTJtTFlDT1F0Z0FPZUFHT3Q4VE9CLTBEVmhOaUZDVTVCeG9ydXB6TnB5OHFuNTdzS1I2TEU5Wmtn?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:32:07+00:00",
+      "updated": "2026-12-24T09:32:07+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "112Meldkamer.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-24",
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-24T02:53+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Brand in Alkmaar|"
+    },
+    "74b2f5de4cad0b3ee4a4e281c6a51c7f20bf15e2a0410852fbf4b7b60b92c445": {
+      "title": "Omgevingsvergunning ingetrokken: het plaatsen van een container van 14-12-26 t/m 18-12-26, Langestraat 109, 1811 JE Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-602431.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "geo": [
+        52.632169,
+        4.745077
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Langestraat 109 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning ingetrokken: het plaatsen van een container van 14-12-26 t/m 18-12-26, Langestraat 109, 1811 JE Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24"
+    },
+    "f10585a50b3f5d34fc573d36a9d8048d9ba3b9551d5f3bcb54c99b29775954d0": {
+      "title": "Omgevingsvergunning regulier Verleend: het realiseren van de Europese School , op kavel Hertog Aalbrechtweg Gravin Jacobastraat Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-602406.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "omgevingsvergunning",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het realiseren van de Europese School , op kavel Hertog Aalbrechtweg Gravin Jacobastraat Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24"
+    },
+    "2dde4d0859cf6335dd841c3dab327b11f48272f7f67b92783a937f2adde2c2f8": {
+      "title": "Algemene plaatselijke verordening Aangevraagd: Evenementenvergunning, het organiseren van Konings Knalfuif Alkmaar op 26 en 27 april 2027, Paardenmarkt 1 A, 1811 KH Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-603487.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "geo": [
+        52.633866,
+        4.745977
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "evenementenvergunning",
+      "locatie": "Paardenmarkt 1 A te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "het organiseren van Konings Knalfuif Alkmaar",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Algemene plaatselijke verordening Aangevraagd: Evenementenvergunning, het organiseren van Konings Knalfuif Alkmaar op 26 en 27 april 2027, Paardenmarkt 1 A, 1811 KH Alkmaar|het organiseren van Konings Knalfuif Alkmaar"
+    },
+    "ee43babc8d714c72e8442ec901002a49b1391aca39c78b2005fe6ff5eab786c5": {
+      "title": "Omgevingsvergunning regulier Verleend: het uitbreiden van de woning, Oosterweidestraat 48, 1636 XG Schermerhorn",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-602597.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "geo": [
+        52.599955,
+        4.891799
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Oosterweidestraat 48 te Schermerhorn",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het uitbreiden van de woning, Oosterweidestraat 48, 1636 XG Schermerhorn|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24"
+    },
+    "2d9712fb5c1c873d7ad0052ae19bf8f4d130530c5f74f40f49049fdd60669601": {
+      "title": "Omgevingsvergunning regulier Verleend: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Arendsweg 34, 1826 JD Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-603044.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "geo": [
+        52.658941,
+        4.768961
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Arendsweg 34 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het plaatsen van een schaftkeet en mobiel toilet van 8-12-26 t/m 31-12-2030, Arendsweg 34, 1826 JD Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24"
+    },
+    "5c9ac12384f4fcefee0a2eeba0e2afd82a26961b973cbab74facb3eccaaa298e": {
+      "title": "Algemene plaatselijke verordening Aangevraagd: Evenementenvergunning, het organiseren van Koningsplein 2027 op 26 en 27 april 2027, Waagplein 1, 1811 JP Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-603514.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "geo": [
+        52.631135,
+        4.750097
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "evenementenvergunning",
+      "locatie": "Waagplein 1 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "het organiseren van Koningsplein 2027",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Algemene plaatselijke verordening Aangevraagd: Evenementenvergunning, het organiseren van Koningsplein 2027 op 26 en 27 april 2027, Waagplein 1, 1811 JP Alkmaar|het organiseren van Koningsplein 2027"
+    },
+    "95ef90e8330f19221435c485d9f4a5af2fb12e4de788015b4202049a23b4a81c": {
+      "title": "Algemene plaatselijke verordening Verleend: Evenementenvergunning, het organiseren van Spektakelshow De Rijp op 31 december 2026, Sint Jacobsbuurt",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-602681.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "evenementenvergunning",
+      "locatie": "Sint Jacobsbuurt",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "het organiseren van de Eindejaarshow in De Rijp",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Algemene plaatselijke verordening Verleend: Evenementenvergunning, het organiseren van Spektakelshow De Rijp op 31 december 2026, Sint Jacobsbuurt|het organiseren van de Eindejaarshow in De Rijp"
+    },
+    "6d58ebdc2563d3b989e3c705cc1610eb1c48b72f8e11c850f668e206498020ec": {
+      "title": "Algemene plaatselijke verordening Verleend: Evenementenvergunning, het organiseren van Spektakelshow Centrum 31 december 2026, Alkmaar, Ringersplein",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-602688.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "evenementenvergunning",
+      "locatie": "Alkmaar, Ringersplein",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "het organiseren van de Eindejaarshow op het Ringersplein",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Algemene plaatselijke verordening Verleend: Evenementenvergunning, het organiseren van Spektakelshow Centrum 31 december 2026, Alkmaar, Ringersplein|het organiseren van de Eindejaarshow op het Ringersplein"
+    },
+    "4cec5580bb715cb06bbe99466a30888ead5defd35c7a97a351964e07ce11df31": {
+      "title": "Omgevingsvergunning regulier Verleend: het uitstallen van scooters voor de winkel, Kanaalkade 13, 1811 LP Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-602612.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "geo": [
+        52.632407,
+        4.752396
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Kanaalkade 13 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het uitstallen van scooters voor de winkel, Kanaalkade 13, 1811 LP Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24"
+    },
+    "1aaf2b85b5824a172d9181413e6397ed56e760cdd84dcc46267b2e625bd4c5d7": {
+      "title": "Omgevingsvergunning regulier Verleend: het vervangen van de huidige pui met raamkozijnen voor een kozijn met deur, Van de Veldelaan 652, 1816 PS Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-602480.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "geo": [
+        52.632175,
+        4.719429
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Van de Veldelaan 652 te Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het vervangen van de huidige pui met raamkozijnen voor een kozijn met deur, Van de Veldelaan 652, 1816 PS Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24"
+    },
+    "782a9dd2b041ab53338bc695ac471f4aac93eca76c428a89535c2d3d65b9aaf0": {
+      "title": "Omgevingsvergunning verlenging beslistermijn: het herbouwen van een stolp en een schuur, Noordervaart 21, 1841 JA Stompetoren",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-602220.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "geo": [
+        52.6067,
+        4.8462
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Noordervaart 21 te Stompetoren",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning verlenging beslistermijn: het herbouwen van een stolp en een schuur, Noordervaart 21, 1841 JA Stompetoren|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24"
+    },
+    "860a70fade2587f3b415b0ff1bb8fe0d691d86ce9ef6c5ff788e38316f580fec": {
+      "title": "Omgevingsvergunning regulier Verleend: het samenvoegen van twee winkels dmv het slopen van een scheidingsmuur, Langestraat 39, Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-602639.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Langestraat 39, Alkmaar",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het samenvoegen van twee winkels dmv het slopen van een scheidingsmuur, Langestraat 39, Alkmaar|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24"
+    },
+    "d98e05dcf56a2839b4159b0127749b2f7c2448373611c804880a92e7f7144bd0": {
+      "title": "Algemene plaatselijke verordening Verleend: Evenementenvergunning, het organiseren van Spektakelshow Rekerhout op 31 december 2026, op grasveld tussen Thijssepad en Klaver in de Rekerhout",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-602671.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "geo": [
+        52.653978,
+        4.754419
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "evenementenvergunning",
+      "locatie": "op grasveld tussen Thijssepad en Klaver in de Rekerhout",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "het organiseren van de Eindejaarshow in Rekerhout",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Algemene plaatselijke verordening Verleend: Evenementenvergunning, het organiseren van Spektakelshow Rekerhout op 31 december 2026, op grasveld tussen Thijssepad en Klaver in de Rekerhout|het organiseren van de Eindejaarshow in Rekerhout"
+    },
+    "292ae34fb7ef89936d47e69b66c3055e32e5b9685dd22d15bbabd4b2f81c48f6": {
+      "title": "Omgevingsvergunning regulier Verleend: het plaatsen van een container van 05-01-27 t/m 19-01-27, op een parkeerplaats t.h.v. Kievitstraat 2",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-602570.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-24T09:30:51+00:00",
+      "updated": "2026-12-24T09:30:51+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "op een parkeerplaats t.h.v. Kievitstraat 2",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning regulier Verleend: het plaatsen van een container van 05-01-27 t/m 19-01-27, op een parkeerplaats t.h.v. Kievitstraat 2|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-24"
+    },
     "7c2e55d045d3ac6ae8cfbf7f64442e146ecc23209f5c0032e9c141e04a1b2c56": {
       "title": "Dochteronderneming van Incyte krijgt goedkeuring in Japan voor behandeling van graft-versus-hostziekte",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc0l6em5mUk4xeUI1MXppek90UEF5czdTTjU3Q19pRG5ZamdhS1d5SlYyakw2ckZZaUlpbnJDWEVCcXplRzJ5eHhGSjZJbERjOUVHWEtpNXJWLXplbmRqMzUzT0RSMmUzRUFOWHAwR0FNbm45dUdDSndHb3FNczJxLUtCdVo4LUNSQkxsYkg0Z0tZRU5QTERJZldnd3hhWERiclI3Q0hkWnBQQURjbnBDM0I3VGlGbXVUczZCYXp3QXoxa3MyX19NRDhSaENJX3VwTHgzTUJ3N29nemM2WFlqUUt5czQwc01tMEhoSlZGX0o?oc=5",
@@ -34,7 +530,7 @@
       "hash": "",
       "revisions": 1,
       "kind": "media",
-      "media_bron": "www.rodi.nl",
+      "media_bron": "Rodi.nl",
       "media_match": "kop",
       "last_seen": "2026-12-24",
       "doc_date": "2026-12-24",
@@ -54,7 +550,7 @@
       "hash": "",
       "revisions": 1,
       "kind": "media",
-      "media_bron": "www.rodi.nl",
+      "media_bron": "Rodi.nl",
       "media_match": "kop",
       "last_seen": "2026-12-24",
       "doc_date": "2026-12-24",
@@ -4498,7 +4994,7 @@
       "kind": "media",
       "media_bron": "DagjeWeg",
       "media_match": "kop",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "doc_date": "2026-12-23",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-23T00:54+01:00",
@@ -256457,14 +256953,14 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-24T09:01:54+00:00",
+        "checked": "2026-12-24T09:30:51+00:00",
         "ok": true,
-        "count": 432,
-        "new": 0,
-        "note": "Laatste 30 dagen: 432 van 432 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 446,
+        "new": 14,
+        "note": "Laatste 30 dagen: 446 van 446 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-24T09:02:06+00:00",
+        "checked": "2026-12-24T09:31:03+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -256472,7 +256968,7 @@
         "note": "10 van 16 vergaderingen in venster bijgewerkt; 1125 documenten bekend. Dekking: vergaderingen van 2026-10-25 t/m 2027-02-07 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-24T09:02:07+00:00",
+        "checked": "2026-12-24T09:31:04+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -256480,38 +256976,40 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-24T09:03:37+00:00",
-        "ok": false,
-        "error": "HTTPSConnectionPool(host='www.alkmaar.nl', port=443): Max retries exceeded with url: /nieuws/feed (Caused by NewConnectionError(\"HTTPSConnection(host='www.alkmaar.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachabl"
+        "checked": "2026-12-24T09:31:07+00:00",
+        "ok": true,
+        "count": 10,
+        "new": 0,
+        "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-24T09:04:37+00:00",
+        "checked": "2026-12-24T09:32:07+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-24T09:04:41+00:00",
+        "checked": "2026-12-24T09:32:11+00:00",
         "ok": true,
-        "count": 78,
-        "new": 3,
+        "count": 77,
+        "new": 2,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Alkmaar, De Rijp, Driehuizen, Graft, Grootschermer, Koedijk, Markenbinnen, Noordeinde, Oost-Graftdijk, Oterleek, Oudorp, Schermerhorn, Starnmeer, Stompetoren, Ursem, West-Graftdijk, Zuidschermer. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-24T09:04:41+00:00",
+        "checked": "2026-12-24T09:32:25+00:00",
         "ok": true,
         "count": 0,
         "errors": 0,
         "note": "0 documenten gecontroleerd (0 pdf), 959 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-24T09:04:41+00:00",
+        "checked": "2026-12-24T09:32:25+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-24T09:04:41+00:00",
+        "checked": "2026-12-24T09:32:25+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -257097,7 +257595,7 @@
         "documents": 70
       },
       "76d0f4f5-e1b7-4995-b9f2-74d91963993a": {
-        "checked": "2026-12-24T09:01:54+00:00",
+        "checked": "2026-12-24T09:30:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-27",
@@ -257105,7 +257603,7 @@
         "documents": 1
       },
       "f339467e-beb6-47d2-9d1f-e8fd285b0283": {
-        "checked": "2026-12-24T09:01:54+00:00",
+        "checked": "2026-12-24T09:30:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-27",
@@ -257113,7 +257611,7 @@
         "documents": 69
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2026-12-24T09:01:54+00:00",
+        "checked": "2026-12-24T09:30:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -257121,7 +257619,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2026-12-24T09:01:54+00:00",
+        "checked": "2026-12-24T09:30:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -257129,7 +257627,7 @@
         "documents": 41
       },
       "bd0b6951-d6cf-4609-9cf9-810712dbd67d": {
-        "checked": "2026-12-24T08:43:15+00:00",
+        "checked": "2026-12-24T09:30:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-10",
@@ -257145,7 +257643,7 @@
         "documents": 43
       },
       "250bb8c3-b2a9-4eda-b56e-44f612becf26": {
-        "checked": "2026-12-24T08:43:15+00:00",
+        "checked": "2026-12-24T09:30:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-17",
@@ -257153,7 +257651,7 @@
         "documents": 1
       },
       "983827f6-8833-455c-80d9-c880a2263c1b": {
-        "checked": "2026-12-24T08:43:15+00:00",
+        "checked": "2026-12-24T09:30:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-17",
@@ -257177,7 +257675,7 @@
         "documents": 70
       },
       "5d972321-133b-47e6-b996-a042578567e5": {
-        "checked": "2026-12-24T08:43:15+00:00",
+        "checked": "2026-12-24T09:30:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-01",
@@ -257185,7 +257683,7 @@
         "documents": 1
       },
       "ca29ba7d-e204-4036-8f78-fe5b960f2f4e": {
-        "checked": "2026-12-24T08:43:15+00:00",
+        "checked": "2026-12-24T09:30:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-01",
@@ -257217,7 +257715,7 @@
         "documents": 1
       },
       "8b1fddbe-318c-4421-9ddb-d1c8baaa3a16": {
-        "checked": "2026-12-24T08:43:15+00:00",
+        "checked": "2026-12-24T09:30:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-15",
@@ -257226,7 +257724,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-24T09:01:56+00:00"
+      "alkmaar": "2026-12-24T09:30:53+00:00"
     },
     "reports": {
       "alkmaar": {
