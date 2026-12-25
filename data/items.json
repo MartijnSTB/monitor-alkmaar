@@ -3,6 +3,160 @@
     "alkmaar"
   ],
   "items": {
+    "2942846c22540499224c774e32c6b517ac06647499c5ecd21124022495487a13": {
+      "title": "Wat vindt u van evenementen in Alkmaar?",
+      "url": "https://www.alkmaar.nl/nieuws/wat-vindt-u-van-evenementen-in-alkmaar/",
+      "source": "Nieuws",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-10-21T09:55:29+00:00",
+      "updated": "2026-12-25T15:32:18+00:00",
+      "last_change": "2026-12-25T15:32:18+00:00",
+      "hash": "",
+      "revisions": 15,
+      "doc_date": "2026-10-19",
+      "doc_date_label": "publicatiedatum",
+      "publication_date": "2026-10-19",
+      "last_seen": "2026-11-09",
+      "published_at": "2026-10-19T16:30+02:00",
+      "published_at_source": "RSS-feed",
+      "excerpt": "Van grote festivals tot kleine evenementen in de wijk of het dorp. In Alkmaar is van alles te beleven! Maar...",
+      "missing_count": 0,
+      "text_hash": "1ef4d85c6e93ff4820e151eda759e7bdd13704d864749d330ecd3d2e689a7945",
+      "content_checked": "2026-12-25T15:32:18+00:00",
+      "kw_sig": "4f53cda18c2b|1ef4d85c6e93ff4820e151eda759e7bdd13704d864749d330ecd3d2e689a7945|Wat vindt u van evenementen in Alkmaar?|Van grote festivals tot kleine evenementen in de wijk of het dorp. In Alkmaar is van alles te beleven! Maar...",
+      "changes": [
+        {
+          "at": "2026-11-05T23:31:03+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Alkmaar met elkaar: hét platform voor bewonersinitiatieven",
+            "5 november 2026"
+          ],
+          "removed": [
+            "Eurokaartje stopt op 1 januari 2027",
+            "29 oktober 2026"
+          ]
+        },
+        {
+          "at": "2026-11-17T02:04:20+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 6 verwijderd of vervangen",
+          "added": [
+            "Last van vuurwerk in uw buurt?",
+            "Meld het!",
+            "16 november 2026"
+          ],
+          "removed": [
+            "Alkmaar met elkaar: hét platform voor bewonersinitiatieven",
+            "5 november 2026",
+            "Denk mee over gezondheid in Alkmaar"
+          ]
+        },
+        {
+          "at": "2026-11-18T02:32:30+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Kom in actie en stop geweld tegen vrouwen!",
+            "17 november 2026"
+          ],
+          "removed": [
+            "Alkmaar huldigt sportkampioenen",
+            "13 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-20T03:02:19+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Tentoonstelling Samen Onbeperkt Vooruit op de Paardenmarkt",
+            "19 november 2026"
+          ],
+          "removed": [
+            "Alkmaarse veteranen ontmoeten elkaar tijdens veteranenreceptie",
+            "16 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-21T03:32:06+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "6 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Wilt u niets missen?",
+            "Blijf op de hoogte!",
+            "Schrijf u nu in op onze wekelijks nieuwsbrief."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-11-22T03:32:59+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 3 verwijderd of vervangen",
+          "added": [
+            "Hekelstraat tijdelijk veiligheidsrisicogebied",
+            "21 november 2026"
+          ],
+          "removed": [
+            "Last van vuurwerk in uw buurt?",
+            "Meld het!",
+            "16 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-04T09:03:18+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Groen licht voor bouw 350 woningen in Stompetoren-West",
+            "3 december 2026"
+          ],
+          "removed": [
+            "Kom in actie en stop geweld tegen vrouwen!",
+            "17 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-14T13:32:29+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden",
+            "Dinsdag 15 december 2026 sluiten we iets eerder, namelijk om 15.30 uur.",
+            "Excuses voor het ongemak."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-15T14:02:39+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Aangepaste openingstijden",
+            "Dinsdag 15 december 2026 sluiten we iets eerder, namelijk om 15.30 uur.",
+            "Excuses voor het ongemak."
+          ]
+        },
+        {
+          "at": "2026-12-25T15:32:18+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "12 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden tijdens de feestdagen",
+            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
+            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
+          ],
+          "removed": [
+            "Hekelstraat tijdelijk veiligheidsrisicogebied",
+            "21 november 2026",
+            "Tentoonstelling Samen Onbeperkt Vooruit op de Paardenmarkt"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "a80d1f3a5cb8e1a85fa6e782c19d6671fd4e0ee6ce8719dc964647dc0fce635a": {
       "title": "Politie zoekt vrouw na mishandeling in Alkmaar",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb0xwVHBiUHZRT1JnOUxrTXlpRzcybFRVSGk4d244RXFnSjhndGNuSmtLdmtvaF9yN216ejdwcGR1eDNVWlpvRzJJN3lsQ0traHlDLVUyTmpXUWpyOGxqNUNpOWotUFFKaHRpc0RLWmJpSHJMemFkeUl4aC1SWGR5SHBvSlgxWkd0LWtYTXdSLWtMdw?oc=5",
@@ -99,7 +253,7 @@
       "last_seen": "2026-12-25",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-25T02:17+01:00",
+      "published_at": "2026-12-25T12:01+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Alkmaar betaalt opnieuw voor 150 katten|"
     },
@@ -199,7 +353,7 @@
       "last_seen": "2026-12-25",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-25T00:27+01:00",
+      "published_at": "2026-12-25T11:52+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Station Alkmaar Noord: fiets naar Huiswaard|"
     },
@@ -14022,7 +14176,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.15 Wijziging beleidsuitgangspunten Skaeve Huse (Robert te Beest)",
       "missing_count": 0,
       "text_hash": "f01655fd85d367653a4f2069f2be0a2ed4c69414c73568949f6f7b1242478deb",
-      "content_checked": "2026-12-25T09:32:05+00:00",
+      "content_checked": "2026-12-25T15:32:20+00:00",
       "kw_sig": "4f53cda18c2b|f01655fd85d367653a4f2069f2be0a2ed4c69414c73568949f6f7b1242478deb|Bijlage 3. Evaluatiedocument ontwikkeling woonplekken buiten reguliere woonwijken voor mensen met onbegrepen gedrag in de gemeent|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.15 Wijziging beleidsuitgangspunten Skaeve Huse (Robert te Beest)"
     },
     "4677098dd20273c8fb2c56e3df305a200e8930f856f8c45bbdebffb0207e4fce": {
@@ -14052,7 +14206,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.15 Wijziging beleidsuitgangspunten Skaeve Huse (Robert te Beest)",
       "missing_count": 0,
       "text_hash": "4207001a1380a23c62a98f3d75236fece0be0d6ca175dafe5bb585865e4d0b4f",
-      "content_checked": "2026-12-25T09:32:06+00:00",
+      "content_checked": "2026-12-25T15:32:22+00:00",
       "kw_sig": "4f53cda18c2b|4207001a1380a23c62a98f3d75236fece0be0d6ca175dafe5bb585865e4d0b4f|Bijlage 4. Uitvoeringsagenda Woonzorg 2024 2025|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.15 Wijziging beleidsuitgangspunten Skaeve Huse (Robert te Beest)"
     },
     "5d463fcd166336a56cd831b9b609984994ff9123d0a3e37cdadac2b7b49db700": {
@@ -14082,7 +14236,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.15 Wijziging beleidsuitgangspunten Skaeve Huse (Robert te Beest)",
       "missing_count": 0,
       "text_hash": "54da5e35c53ea9cef96798cdfd85345a90d237be34b8d88bea60459ced5e7df2",
-      "content_checked": "2026-12-25T09:32:07+00:00",
+      "content_checked": "2026-12-25T15:32:23+00:00",
       "kw_sig": "4f53cda18c2b|54da5e35c53ea9cef96798cdfd85345a90d237be34b8d88bea60459ced5e7df2|Bijlage 5. Het rapport Maatwerkvoorzieningen onder dak|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.15 Wijziging beleidsuitgangspunten Skaeve Huse (Robert te Beest)"
     },
     "210f3c76f682167aa53ab00a1282dba4b80ba24241c54ce5a945764f545b1dca": {
@@ -14112,7 +14266,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.15 Wijziging beleidsuitgangspunten Skaeve Huse (Robert te Beest)",
       "missing_count": 0,
       "text_hash": "a84bc93adaa14200fe490070bc376be1c2a14367c665d380fb6454371628cbcd",
-      "content_checked": "2026-12-25T09:32:09+00:00",
+      "content_checked": "2026-12-25T15:32:26+00:00",
       "kw_sig": "4f53cda18c2b|a84bc93adaa14200fe490070bc376be1c2a14367c665d380fb6454371628cbcd|Bijlage 6. Aanbevelingen in het rekenkameronderzoek Aanpak personen met verward gedrag in Alkmaar|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.15 Wijziging beleidsuitgangspunten Skaeve Huse (Robert te Beest)"
     },
     "28589a641ffab16a67199a6246326f7c6160ef5e241b9f4c36ccaf751c7eeff1": {
@@ -21875,158 +22029,6 @@
       "published_at": "2026-12-15T15:30+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Advocaat verzoekt om vrijlating verdachte (28) in zaak rond vermeende moordpoging bij GGZ in Hoorn|"
-    },
-    "2942846c22540499224c774e32c6b517ac06647499c5ecd21124022495487a13": {
-      "title": "Wat vindt u van evenementen in Alkmaar?",
-      "url": "https://www.alkmaar.nl/nieuws/wat-vindt-u-van-evenementen-in-alkmaar/",
-      "source": "Nieuws",
-      "gemeente": "alkmaar",
-      "first_seen": "2026-10-21T09:55:29+00:00",
-      "updated": "2026-12-15T14:02:39+00:00",
-      "last_change": "2026-12-15T14:02:39+00:00",
-      "hash": "",
-      "revisions": 14,
-      "doc_date": "2026-10-19",
-      "doc_date_label": "publicatiedatum",
-      "publication_date": "2026-10-19",
-      "last_seen": "2026-11-09",
-      "published_at": "2026-10-19T16:30+02:00",
-      "published_at_source": "RSS-feed",
-      "excerpt": "Van grote festivals tot kleine evenementen in de wijk of het dorp. In Alkmaar is van alles te beleven! Maar...",
-      "missing_count": 0,
-      "text_hash": "7cd963b77965ea3cb465b70b90a46352a48f47868cd0175c5c35f7dad2e5a0dd",
-      "content_checked": "2026-12-18T15:05:19+00:00",
-      "kw_sig": "4f53cda18c2b|7cd963b77965ea3cb465b70b90a46352a48f47868cd0175c5c35f7dad2e5a0dd|Wat vindt u van evenementen in Alkmaar?|Van grote festivals tot kleine evenementen in de wijk of het dorp. In Alkmaar is van alles te beleven! Maar...",
-      "changes": [
-        {
-          "at": "2026-11-02T15:31:20+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Denk mee over gezondheid in Alkmaar",
-            "2 november 2026"
-          ],
-          "removed": [
-            "Reageer op plannen voor nieuwe hoogspanningsverbinding",
-            "26 oktober 2026"
-          ]
-        },
-        {
-          "at": "2026-11-05T23:31:03+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Alkmaar met elkaar: hét platform voor bewonersinitiatieven",
-            "5 november 2026"
-          ],
-          "removed": [
-            "Eurokaartje stopt op 1 januari 2027",
-            "29 oktober 2026"
-          ]
-        },
-        {
-          "at": "2026-11-17T02:04:20+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 6 verwijderd of vervangen",
-          "added": [
-            "Last van vuurwerk in uw buurt?",
-            "Meld het!",
-            "16 november 2026"
-          ],
-          "removed": [
-            "Alkmaar met elkaar: hét platform voor bewonersinitiatieven",
-            "5 november 2026",
-            "Denk mee over gezondheid in Alkmaar"
-          ]
-        },
-        {
-          "at": "2026-11-18T02:32:30+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Kom in actie en stop geweld tegen vrouwen!",
-            "17 november 2026"
-          ],
-          "removed": [
-            "Alkmaar huldigt sportkampioenen",
-            "13 november 2026"
-          ]
-        },
-        {
-          "at": "2026-11-20T03:02:19+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Tentoonstelling Samen Onbeperkt Vooruit op de Paardenmarkt",
-            "19 november 2026"
-          ],
-          "removed": [
-            "Alkmaarse veteranen ontmoeten elkaar tijdens veteranenreceptie",
-            "16 november 2026"
-          ]
-        },
-        {
-          "at": "2026-11-21T03:32:06+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "6 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Wilt u niets missen?",
-            "Blijf op de hoogte!",
-            "Schrijf u nu in op onze wekelijks nieuwsbrief."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-11-22T03:32:59+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 3 verwijderd of vervangen",
-          "added": [
-            "Hekelstraat tijdelijk veiligheidsrisicogebied",
-            "21 november 2026"
-          ],
-          "removed": [
-            "Last van vuurwerk in uw buurt?",
-            "Meld het!",
-            "16 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-04T09:03:18+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Groen licht voor bouw 350 woningen in Stompetoren-West",
-            "3 december 2026"
-          ],
-          "removed": [
-            "Kom in actie en stop geweld tegen vrouwen!",
-            "17 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-14T13:32:29+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Aangepaste openingstijden",
-            "Dinsdag 15 december 2026 sluiten we iets eerder, namelijk om 15.30 uur.",
-            "Excuses voor het ongemak."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-12-15T14:02:39+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "0 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [],
-          "removed": [
-            "Aangepaste openingstijden",
-            "Dinsdag 15 december 2026 sluiten we iets eerder, namelijk om 15.30 uur.",
-            "Excuses voor het ongemak."
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
     },
     "d7c424c61636d53fc06a39602aaa1c638c6a877a1b19863377e72add3bada6dd": {
       "title": "B&W Agenda dinsdag 15 december 2026",
@@ -64905,7 +64907,7 @@
       "excerpt": "B&W Openbare besluiten college maandag 28 september 2026 · agendapunt 2.3 Audiovisuele middelen raadzaal (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "5e46cf5b85997093e9bee48280c6af8baf84ef14d6d2abc827c602f795cd0dd0",
-      "content_checked": "2026-12-18T15:04:17+00:00",
+      "content_checked": "2026-12-25T15:32:17+00:00",
       "kw_sig": "4f53cda18c2b|5e46cf5b85997093e9bee48280c6af8baf84ef14d6d2abc827c602f795cd0dd0|GT Raadsvoorstel Audiovisuele middelen raadzaal|B&W Openbare besluiten college maandag 28 september 2026 · agendapunt 2.3 Audiovisuele middelen raadzaal (Anja Schouten)"
     },
     "6c91c1fdd14a08f854858c9fd434744442f4f83afdafde94cf00aaa61a9b2797": {
@@ -64975,7 +64977,7 @@
       "excerpt": "B&W Openbare besluiten college maandag 28 september 2026 · agendapunt 2.3 Audiovisuele middelen raadzaal (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "c746c6f27edc8c0d7443b1213be78b0679f34aaed6a9bb5ba9d515e45930d61a",
-      "content_checked": "2026-12-18T15:03:53+00:00",
+      "content_checked": "2026-12-25T15:32:16+00:00",
       "kw_sig": "4f53cda18c2b|c746c6f27edc8c0d7443b1213be78b0679f34aaed6a9bb5ba9d515e45930d61a|GT Raadsvoorstel Audiovisuele middelen raadzaal|B&W Openbare besluiten college maandag 28 september 2026 · agendapunt 2.3 Audiovisuele middelen raadzaal (Anja Schouten)",
       "content_error": "401 Client Error: Unauthorized for url: https://alkmaar.bestuurlijkeinformatie.nl/Document/View/21249bd1-2ae9-48ca-9865-"
     },
@@ -94777,7 +94779,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.3 Instellen bestemmingsreserve Gebiedsontwikkeling (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "10c8d4e27c89b7f7c5e4bc09c72810e441695fb66d554750b656416c054f31a4",
-      "content_checked": "2026-12-24T15:04:06+00:00",
+      "content_checked": "2026-12-25T15:32:19+00:00",
       "kw_sig": "4f53cda18c2b|10c8d4e27c89b7f7c5e4bc09c72810e441695fb66d554750b656416c054f31a4|Collegevoorstel Instellen bestemmingsreserve Gebiedsontwikkeling|B&W Openbare besluiten college dinsdag 27 oktober 2026 · agendapunt 2.3 Instellen bestemmingsreserve Gebiedsontwikkeling (Gijsbert van Iterson Scholten)"
     },
     "52fd2ce98184e107d9b1dff6e82a9bebfc38dfaff06734adf1d53a12e8dab14d": {
@@ -257813,14 +257815,14 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-25T15:01:00+00:00",
+        "checked": "2026-12-25T15:30:54+00:00",
         "ok": true,
         "count": 445,
         "new": 0,
         "note": "Laatste 30 dagen: 445 van 445 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-25T15:01:18+00:00",
+        "checked": "2026-12-25T15:31:09+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -257828,7 +257830,7 @@
         "note": "10 van 16 vergaderingen in venster bijgewerkt; 1125 documenten bekend. Dekking: vergaderingen van 2026-10-26 t/m 2027-02-08 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-25T15:01:19+00:00",
+        "checked": "2026-12-25T15:31:10+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -257836,40 +257838,40 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-25T15:01:20+00:00",
+        "checked": "2026-12-25T15:31:11+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-25T15:02:20+00:00",
+        "checked": "2026-12-25T15:32:11+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-25T15:02:24+00:00",
+        "checked": "2026-12-25T15:32:15+00:00",
         "ok": true,
-        "count": 84,
+        "count": 81,
         "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Alkmaar, De Rijp, Driehuizen, Graft, Grootschermer, Koedijk, Markenbinnen, Noordeinde, Oost-Graftdijk, Oterleek, Oudorp, Schermerhorn, Starnmeer, Stompetoren, Ursem, West-Graftdijk, Zuidschermer. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-25T15:02:42+00:00",
+        "checked": "2026-12-25T15:32:26+00:00",
         "ok": false,
-        "count": 13,
+        "count": 7,
         "errors": 1,
-        "note": "13 documenten gecontroleerd (12 pdf), 959 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "7 documenten gecontroleerd (6 pdf), 959 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-25T15:02:42+00:00",
+        "checked": "2026-12-25T15:32:26+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-25T15:02:42+00:00",
+        "checked": "2026-12-25T15:32:26+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -258455,7 +258457,7 @@
         "documents": 70
       },
       "76d0f4f5-e1b7-4995-b9f2-74d91963993a": {
-        "checked": "2026-12-25T15:01:00+00:00",
+        "checked": "2026-12-25T15:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-10-27",
@@ -258463,7 +258465,7 @@
         "documents": 1
       },
       "f339467e-beb6-47d2-9d1f-e8fd285b0283": {
-        "checked": "2026-12-25T15:01:00+00:00",
+        "checked": "2026-12-25T15:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-10-27",
@@ -258471,7 +258473,7 @@
         "documents": 69
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2026-12-25T15:01:00+00:00",
+        "checked": "2026-12-25T15:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -258479,7 +258481,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2026-12-25T15:01:00+00:00",
+        "checked": "2026-12-25T15:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -258495,7 +258497,7 @@
         "documents": 1
       },
       "d8a8b9b0-d4f7-4b40-bd69-8939700e04b6": {
-        "checked": "2026-12-25T14:30:51+00:00",
+        "checked": "2026-12-25T15:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-10",
@@ -258519,7 +258521,7 @@
         "documents": 40
       },
       "27f30b34-b856-4ee3-ab56-d1a4c3a9d4f3": {
-        "checked": "2026-12-25T14:30:51+00:00",
+        "checked": "2026-12-25T15:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-24",
@@ -258527,7 +258529,7 @@
         "documents": 1
       },
       "39bab978-e3d4-406f-86d2-60e143ad5468": {
-        "checked": "2026-12-25T14:30:51+00:00",
+        "checked": "2026-12-25T15:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-24",
@@ -258551,7 +258553,7 @@
         "documents": 50
       },
       "c608d673-ea57-4583-a971-6e70610c7f19": {
-        "checked": "2026-12-25T14:30:51+00:00",
+        "checked": "2026-12-25T15:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-08",
@@ -258559,7 +258561,7 @@
         "documents": 1
       },
       "e59ca5bc-d04d-4fd4-90ad-face2152315f": {
-        "checked": "2026-12-25T14:30:51+00:00",
+        "checked": "2026-12-25T15:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-08",
@@ -258567,7 +258569,7 @@
         "documents": 51
       },
       "2100189b-51e5-497d-a25a-a5fc132d5aab": {
-        "checked": "2026-12-25T14:30:51+00:00",
+        "checked": "2026-12-25T15:30:54+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-15",
@@ -258584,7 +258586,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-25T15:01:02+00:00"
+      "alkmaar": "2026-12-25T15:30:56+00:00"
     },
     "reports": {
       "alkmaar": {
