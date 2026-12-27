@@ -3,6 +3,26 @@
     "alkmaar"
   ],
   "items": {
+    "1358c56f6b464c676ddd7895e0053298d004af075bb8e78af772a548623cd934": {
+      "title": "Ongeval met letsel op Laat in Alkmaar",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbEdsRmVlWU1ONGlWZzF2N1NiYlFlTVBTejRkSWRBSE0xZHlPd056QVFtaXJ3V0lKaHdpZEZDeDVOZFV5U1huWHB6cTZ5dmZaQlRZMTBHckowOGsyOW4yM0RxYUpTZWo4cEJQWG8zaGZuUXdTWXppVXRJSGVwZkVQQ1dqaG9yVlBCRG5lVA?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-27T14:33:11+00:00",
+      "updated": "2026-12-27T14:33:11+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "AD.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-27",
+      "doc_date": "2026-12-27",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-27T15:15+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Ongeval met letsel op Laat in Alkmaar|"
+    },
     "11f44c8ce65a7fd7f2ab727274406037872a30af18a99cea2f71d93a6de4d45d": {
       "title": "Stroomstoring in Koedijk opgelost",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLVRKS1JqaWN1bjh3SElFUVgyeGgwQ0RmY2dNV0ZaX0NJaGRGYjhRajR5SG5LODZweXF1RzNpZktpS0I2eEVKMlU0R2ZabllxdVQ5ZUxEd3lBUXAybGRGb21kNjdqclluWTZ1N2NXci1PcE1scHNJMXROWDRqcHV3dg?oc=5",
@@ -39,7 +59,7 @@
       "last_seen": "2026-12-27",
       "doc_date": "2026-12-27",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-27T11:18+01:00",
+      "published_at": "2026-12-27T11:19+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Politie houdt bestuurder aan na dollemansrit bij station Alkmaar|"
     },
@@ -6645,7 +6665,7 @@
       "excerpt": "Een buurtfeest, samen sporten, iets organiseren om buurtgenoten te leren kennen of een plek in de buurt fijner maken. Heeft...",
       "missing_count": 0,
       "text_hash": "391a884651d157da464206695d8311ef270c6c7ce14b7475ca65e664bafa79b6",
-      "content_checked": "2026-12-26T14:32:26+00:00",
+      "content_checked": "2026-12-27T14:33:27+00:00",
       "kw_sig": "4f53cda18c2b|391a884651d157da464206695d8311ef270c6c7ce14b7475ca65e664bafa79b6|Alkmaar met elkaar: hét platform voor bewonersinitiatieven|Een buurtfeest, samen sporten, iets organiseren om buurtgenoten te leren kennen of een plek in de buurt fijner maken. Heeft...",
       "changes": [
         {
@@ -15861,7 +15881,7 @@
       "kw_sig": "4f53cda18c2b|b80b04390b072edf42220566d6e23477ecf0abf77666ec4279d607e464e0d4f5|GT Beantwoording raadsvragen van BAS over Aanvullende vragen Extra kosten inschrijving|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 3.1 Beantwoording raadsvragen van BAS over Aanvullende vragen Extra kosten inschrijving bij huurwoningen (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "b80b04390b072edf42220566d6e23477ecf0abf77666ec4279d607e464e0d4f5",
-      "content_checked": "2026-12-27T08:03:22+00:00"
+      "content_checked": "2026-12-27T14:33:36+00:00"
     },
     "8d35d86f86054e92e5112826fc6e34788dce6194e0c8fc9149868d0d48e51628": {
       "title": "Art42 - Aanvullende vragen BAS Extra inschrijfkosten",
@@ -15891,7 +15911,7 @@
       "kw_sig": "4f53cda18c2b|7edf2cebcb2372ba3b0eb7211d7be3d695e31243487272379b2ad42621d8602a|Art42 - Aanvullende vragen BAS Extra inschrijfkosten|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 3.1 Beantwoording raadsvragen van BAS over Aanvullende vragen Extra kosten inschrijving bij huurwoningen (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "7edf2cebcb2372ba3b0eb7211d7be3d695e31243487272379b2ad42621d8602a",
-      "content_checked": "2026-12-27T08:03:22+00:00"
+      "content_checked": "2026-12-27T14:33:36+00:00"
     },
     "7ebd5039cbfd03b1d01af9c67bb1086ab44a0865f3db0ffa4e1e3cb2bba5338d": {
       "title": "Beantwoording raadsvragen BAS - Extra inschrijfkosten",
@@ -15921,7 +15941,7 @@
       "kw_sig": "4f53cda18c2b|edf29fc8c1b5a3d958f346c2fae30c309dc3ca3b7c5c03a3c3426f69ee608cb3|Beantwoording raadsvragen BAS - Extra inschrijfkosten|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 3.1 Beantwoording raadsvragen van BAS over Aanvullende vragen Extra kosten inschrijving bij huurwoningen (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "edf29fc8c1b5a3d958f346c2fae30c309dc3ca3b7c5c03a3c3426f69ee608cb3",
-      "content_checked": "2026-12-27T08:03:23+00:00"
+      "content_checked": "2026-12-27T14:33:37+00:00"
     },
     "54269ff8c647841a76519d656c29ffcba4c1a2a3cf8e61b99d07a3a7db337ac0": {
       "title": "Art42 - Vragen BAS Extra inschrijfkosten",
@@ -15951,7 +15971,7 @@
       "kw_sig": "4f53cda18c2b|c51121b613629d7c3d0026a2c0dd85ac86da1f4eda07cee44cc86631fa93a9f3|Art42 - Vragen BAS Extra inschrijfkosten|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 3.1 Beantwoording raadsvragen van BAS over Aanvullende vragen Extra kosten inschrijving bij huurwoningen (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "c51121b613629d7c3d0026a2c0dd85ac86da1f4eda07cee44cc86631fa93a9f3",
-      "content_checked": "2026-12-27T08:03:24+00:00"
+      "content_checked": "2026-12-27T14:33:38+00:00"
     },
     "1f4fe36474e1f61f8c7d4a23c80a76d45903f674d0cb97d83342299a85553994": {
       "title": "GT Beantwoording raadsvragen VVD over Aanvullende vragen steekincident AZC",
@@ -15981,7 +16001,7 @@
       "kw_sig": "4f53cda18c2b|40a55532bb4b473104a81a2655f1b84835da6934ea9073f92d12068f7b3beb50|GT Beantwoording raadsvragen VVD over Aanvullende vragen steekincident AZC|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 3.2 Beantwoording raadsvragen van VVD over Aanvullende vragen steekincident AZC (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "40a55532bb4b473104a81a2655f1b84835da6934ea9073f92d12068f7b3beb50",
-      "content_checked": "2026-12-27T08:03:24+00:00"
+      "content_checked": "2026-12-27T14:33:38+00:00"
     },
     "985f86b7c72a985b0d6be614da3e82ed85bbfc60e7dd9531def8ba96381f8112": {
       "title": "Art. 42 - VVD - Aanvullende vragen Steekincident AZC Alkmaar",
@@ -16011,7 +16031,7 @@
       "kw_sig": "4f53cda18c2b|1de9807e2e55525785af0132419f985b8b4572b29e07131ecfd497b1a9101128|Art. 42 - VVD - Aanvullende vragen Steekincident AZC Alkmaar|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 3.2 Beantwoording raadsvragen van VVD over Aanvullende vragen steekincident AZC (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "1de9807e2e55525785af0132419f985b8b4572b29e07131ecfd497b1a9101128",
-      "content_checked": "2026-12-27T08:03:24+00:00"
+      "content_checked": "2026-12-27T14:33:38+00:00"
     },
     "962ac6b85e64ef753f6eb7a8ac7b156836efb6eae7955a0122c933b2d8c830db": {
       "title": "GT Beantwoording raadsvragen van CDA over CDA Alkmaar bezorgd over gevolg stijgende warmtetarieven",
@@ -16041,7 +16061,7 @@
       "kw_sig": "4f53cda18c2b|aeff1c6413476d9f5188081c30a528ff4edf506f735063dc11ec735a290db80b|GT Beantwoording raadsvragen van CDA over CDA Alkmaar bezorgd over gevolg stijgende warmtetarieven|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 3.3 Beantwoording raadsvragen van CDA over CDA Alkmaar bezorgd over gevolg stijgende warmtetarieven voor warmtenet HVC",
       "missing_count": 0,
       "text_hash": "aeff1c6413476d9f5188081c30a528ff4edf506f735063dc11ec735a290db80b",
-      "content_checked": "2026-12-27T08:03:25+00:00"
+      "content_checked": "2026-12-27T14:33:39+00:00"
     },
     "63d9126cc06e0d9ec2648538ed0ff3cc6a399ddf37c0be93acd0386553c38155": {
       "title": "Art. 42 - CDA - CDA Alkmaar bezorgd over gevolg stijgende warmtetarieven voor warmtenet HVC Bewoners hebben geen keuze maar beta",
@@ -75363,7 +75383,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 10 november 2026 · agendapunt 4.12 Raadsinformatiebrief Toezegging raad inzake emissieloze gemeenten",
       "missing_count": 0,
       "text_hash": "780cfd3e520e877dcdf51c197f5101954b850bc189614f01deec9d23ed1b309e",
-      "content_checked": "2026-12-26T14:32:20+00:00",
+      "content_checked": "2026-12-27T14:33:21+00:00",
       "kw_sig": "4f53cda18c2b|780cfd3e520e877dcdf51c197f5101954b850bc189614f01deec9d23ed1b309e|Raadsinformatiebrief Toezegging raad inzake emissieloze gemeenten|B&W Openbare besluiten college dinsdag 10 november 2026 · agendapunt 4.12 Raadsinformatiebrief Toezegging raad inzake emissieloze gemeenten"
     },
     "8fa4237a1e2a7a9a130577b8b205b230787fae51dee53131117de835aea70114": {
@@ -75393,7 +75413,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 10 november 2026 · agendapunt 4.13 Raadsinformatiebrief Reactie op brief Blenheim Advocaten - Vereniging Werkgroep Erfpacht Alkmaar",
       "missing_count": 0,
       "text_hash": "fc0f36a4ebe5910f672afc4c5e1fe0a224f5cbc5c22ae89b71617bf621dfd418",
-      "content_checked": "2026-12-26T14:32:21+00:00",
+      "content_checked": "2026-12-27T14:33:21+00:00",
       "kw_sig": "4f53cda18c2b|fc0f36a4ebe5910f672afc4c5e1fe0a224f5cbc5c22ae89b71617bf621dfd418|Raadsinformatiebrief Reactie op brief Blenheim Advocaten - Vereniging Werkgroep Erfpacht|B&W Openbare besluiten college dinsdag 10 november 2026 · agendapunt 4.13 Raadsinformatiebrief Reactie op brief Blenheim Advocaten - Vereniging Werkgroep Erfpacht Alkmaar"
     },
     "f46ad8a7080c17f551df13cbf4f7b2338595536f902482d163070d70bb4615f0": {
@@ -75423,7 +75443,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 10 november 2026 · agendapunt 4.13 Raadsinformatiebrief Reactie op brief Blenheim Advocaten - Vereniging Werkgroep Erfpacht Alkmaar",
       "missing_count": 0,
       "text_hash": "bab482bcba1d5c2556fc93f82ef579df3551f054a7cef1202309bb0844d18895",
-      "content_checked": "2026-12-26T14:32:22+00:00",
+      "content_checked": "2026-12-27T14:33:22+00:00",
       "kw_sig": "4f53cda18c2b|bab482bcba1d5c2556fc93f82ef579df3551f054a7cef1202309bb0844d18895|Bijlage 1. GT Collegebrief reactie op Blenheim|B&W Openbare besluiten college dinsdag 10 november 2026 · agendapunt 4.13 Raadsinformatiebrief Reactie op brief Blenheim Advocaten - Vereniging Werkgroep Erfpacht Alkmaar"
     },
     "712c0a2d48ae6b32dad63523a1f4d69169a8c06a25ce68bb6d4478491ca7b6e3": {
@@ -75453,7 +75473,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 10 november 2026 · agendapunt 5.1 Besluitenlijst Gedeputeerde Staten Noord-Holland van 3 november 2026",
       "missing_count": 0,
       "text_hash": "70d16cc6d46e507f9a5837033f59f343458bcff07322d8362a89f3b55750a92c",
-      "content_checked": "2026-12-26T14:32:23+00:00",
+      "content_checked": "2026-12-27T14:33:23+00:00",
       "kw_sig": "4f53cda18c2b|70d16cc6d46e507f9a5837033f59f343458bcff07322d8362a89f3b55750a92c|GS Besluitenlijst 2026-11-03 OBV|B&W Openbare besluiten college dinsdag 10 november 2026 · agendapunt 5.1 Besluitenlijst Gedeputeerde Staten Noord-Holland van 3 november 2026"
     },
     "329b752001ab078416d0ad8fc5ab3993e31c51ed0075bcb896649c80d530f845": {
@@ -75483,7 +75503,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 10 november 2026 · agendapunt 5.2 VNG Lobbymemo",
       "missing_count": 0,
       "text_hash": "2320f69ebc2b481033a7f2c46c1d0c1ae16047ff4b2bc34d72f10400f4f064a4",
-      "content_checked": "2026-12-26T14:32:25+00:00",
+      "content_checked": "2026-12-27T14:33:26+00:00",
       "kw_sig": "4f53cda18c2b|2320f69ebc2b481033a7f2c46c1d0c1ae16047ff4b2bc34d72f10400f4f064a4|20261106 VNG Lobbymemo|B&W Openbare besluiten college dinsdag 10 november 2026 · agendapunt 5.2 VNG Lobbymemo"
     },
     "93560c81ffb3d242cfe084f8f0aea5cafb0a9b54b679f4ae8d4905f33977ebec": {
@@ -84000,7 +84020,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.6 Voorstel afdoening motie Tijdelijke invulling boerderij Sluiseiland",
       "missing_count": 0,
       "text_hash": "641c883a88932ab80b8c45c89822ab50888ef1fa25188c89351beba15d1fd47a",
-      "content_checked": "2026-12-26T14:32:28+00:00",
+      "content_checked": "2026-12-27T14:33:28+00:00",
       "kw_sig": "4f53cda18c2b|641c883a88932ab80b8c45c89822ab50888ef1fa25188c89351beba15d1fd47a|GT Voorstel afdoening Motie 20-M-1 Tijdelijke maatschappelijke invulling stolpboerderij|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.6 Voorstel afdoening motie Tijdelijke invulling boerderij Sluiseiland"
     },
     "7f5f503fa0d106e339b5e16bfd62e9fa8ab057b3b9064dcadf3be09e19168252": {
@@ -84030,7 +84050,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.6 Voorstel afdoening motie Tijdelijke invulling boerderij Sluiseiland",
       "missing_count": 0,
       "file_hash": "4e1c9d814b5a687fd9ee0d3a4f905a282958cfa6b6891265adb707ca743185ab",
-      "content_checked": "2026-12-26T14:32:28+00:00",
+      "content_checked": "2026-12-27T14:33:28+00:00",
       "kw_sig": "4f53cda18c2b||Motie tijdelijke maatschappelijke invulling stolpboerderij Sluiseiland - aangenomen|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 3.6 Voorstel afdoening motie Tijdelijke invulling boerderij Sluiseiland"
     },
     "65110bdda2cadd552ca8bc9bde3d3fe5427b3bdb24ae60aad94fd44db2f00902": {
@@ -84060,7 +84080,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 4.1 Raadsinformatiebrief Raadsbijeenkomsten 28 en 29 oktober tussentijdse evaluatie (vervolg)",
       "missing_count": 0,
       "text_hash": "70a7bb2afc9b0499e544a0a09a8e8f3d618b1748cb5eb96b7af70c810b6e7624",
-      "content_checked": "2026-12-26T14:32:29+00:00",
+      "content_checked": "2026-12-27T14:33:29+00:00",
       "kw_sig": "4f53cda18c2b|70a7bb2afc9b0499e544a0a09a8e8f3d618b1748cb5eb96b7af70c810b6e7624|Raadsinformatiebrief Vervolg Raadsbijeenk 28en29 okt tussentijdse evaluatie GAB (vervolg)|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 4.1 Raadsinformatiebrief Raadsbijeenkomsten 28 en 29 oktober tussentijdse evaluatie (vervolg)"
     },
     "572816d7e5c3b78ff534836b252696a7c19611803950cefbe3586377993c7bbc": {
@@ -84090,7 +84110,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 4.2 Raadsinformatiebrief Toezegging Munnikenweg",
       "missing_count": 0,
       "text_hash": "163f9ad1965a9f1e0dc11aba7a6b06b70f4e598da145741f2815817a81f0170b",
-      "content_checked": "2026-12-26T14:32:30+00:00",
+      "content_checked": "2026-12-27T14:33:30+00:00",
       "kw_sig": "4f53cda18c2b|163f9ad1965a9f1e0dc11aba7a6b06b70f4e598da145741f2815817a81f0170b|Raadsinformatiebrief Toezegging Munnikenweg|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 4.2 Raadsinformatiebrief Toezegging Munnikenweg"
     },
     "d48a8cbc3a6139fbd8951568cf84917b5f37080a2314c1459fb6e71698bf7f50": {
@@ -84120,7 +84140,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 4.3 Raadsinformatiebrief HVC Brief aan aandeelhouders - Update geothermieproject Alton",
       "missing_count": 0,
       "text_hash": "d73d82795896f853c7d25d600eb7a60e47f0f60f8d44660a3a591e89a7a8b35e",
-      "content_checked": "2026-12-26T14:32:31+00:00",
+      "content_checked": "2026-12-27T14:33:30+00:00",
       "kw_sig": "4f53cda18c2b|d73d82795896f853c7d25d600eb7a60e47f0f60f8d44660a3a591e89a7a8b35e|Raadsinformatiebrief HVC_Brief aan aandeelhouders_Update_Alton_project|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 4.3 Raadsinformatiebrief HVC Brief aan aandeelhouders - Update geothermieproject Alton"
     },
     "88276c746a84fb961416250396af5b5ad7185ca960f35774c18ddd1a4324c43b": {
@@ -84150,7 +84170,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 4.3 Raadsinformatiebrief HVC Brief aan aandeelhouders - Update geothermieproject Alton",
       "missing_count": 0,
       "text_hash": "8c383dbc716b30f5f228381697aed147bad8fa48df48f5272fa9fa2f77327885",
-      "content_checked": "2026-12-26T14:32:33+00:00",
+      "content_checked": "2026-12-27T14:33:31+00:00",
       "kw_sig": "4f53cda18c2b|8c383dbc716b30f5f228381697aed147bad8fa48df48f5272fa9fa2f77327885|Bijlage 1. Update voortgang realisatie geothermie Alton|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 4.3 Raadsinformatiebrief HVC Brief aan aandeelhouders - Update geothermieproject Alton"
     },
     "8de5444bb39f34f675185f599bdce5a53407cf51fc7f9c0da62783825c50c0f7": {
@@ -84180,7 +84200,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 4.4 Raadsinformatiebrief Bewonersbrief meeting point ivm AZ-Juventus",
       "missing_count": 0,
       "text_hash": "a65987f170522186038a6bb7675280e6bcb90d6e363961812e99ba1a557aedd4",
-      "content_checked": "2026-12-26T14:32:33+00:00",
+      "content_checked": "2026-12-27T14:33:31+00:00",
       "kw_sig": "4f53cda18c2b|a65987f170522186038a6bb7675280e6bcb90d6e363961812e99ba1a557aedd4|Raadsinformatiebrief Bewonersbrief meeting point ivm AZ-Juventus|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 4.4 Raadsinformatiebrief Bewonersbrief meeting point ivm AZ-Juventus"
     },
     "828436571ac4415d88b26c0b6f0926e42cc799d9f7a4da787135adacbce54552": {
@@ -84210,7 +84230,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 4.4 Raadsinformatiebrief Bewonersbrief meeting point ivm AZ-Juventus",
       "missing_count": 0,
       "text_hash": "b7be9d8a7b25001a80a6fbb2f362b4ce8aed09403798b2eb0bd8651255da09fb",
-      "content_checked": "2026-12-26T14:32:34+00:00",
+      "content_checked": "2026-12-27T14:33:32+00:00",
       "kw_sig": "4f53cda18c2b|b7be9d8a7b25001a80a6fbb2f362b4ce8aed09403798b2eb0bd8651255da09fb|Bijlage 1. Bewonersbrief AZ - Juventus|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 4.4 Raadsinformatiebrief Bewonersbrief meeting point ivm AZ-Juventus"
     },
     "cc2fd25eacd4430cc7db8b080ce4c5bf173c8c27a8d530c7f72741e635fb6bc9": {
@@ -84240,7 +84260,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 5.1 Besluitenlijst Gedeputeerde Staten Noord-Holland van 27 oktober 2026",
       "missing_count": 0,
       "text_hash": "420a8f4f75dd03697d96ef14c2fb5f2301f820f5352d6f4cdbedafa54d6b7b64",
-      "content_checked": "2026-12-26T14:32:36+00:00",
+      "content_checked": "2026-12-27T14:33:33+00:00",
       "kw_sig": "4f53cda18c2b|420a8f4f75dd03697d96ef14c2fb5f2301f820f5352d6f4cdbedafa54d6b7b64|GS Besluitenlijst 26-10-27 OBV|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 5.1 Besluitenlijst Gedeputeerde Staten Noord-Holland van 27 oktober 2026"
     },
     "dc78f4276c760802e0d1ccb9bce75244f38fccd24e2a7e344ebad08dcd706f80": {
@@ -84270,7 +84290,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 5.2.1 Besluit 10: Stand van zaken mogelijke toekomstscenario's voor RAUM",
       "missing_count": 0,
       "text_hash": "ebda9b765a9e902daf78707f88f7dbaedebd1cde6ef91078ad90e80277db8fae",
-      "content_checked": "2026-12-26T14:32:38+00:00",
+      "content_checked": "2026-12-27T14:33:34+00:00",
       "kw_sig": "4f53cda18c2b|ebda9b765a9e902daf78707f88f7dbaedebd1cde6ef91078ad90e80277db8fae|Brief aan PS over Voortgang toekomstscenario Recreatieschap Alkmaarder- en Uitgeestermeer (RAUM) (ER)|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 5.2.1 Besluit 10: Stand van zaken mogelijke toekomstscenario's voor RAUM"
     },
     "511de41e1d169aa9493281d084863f06347658e082aee7e723231dc18fadc27a": {
@@ -84300,7 +84320,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 5.2.2 Besluit 12: Rapport Ruimte voor recreatie",
       "missing_count": 0,
       "text_hash": "de7dd4a17b2c85b09824f3500cbf47bf63b9bccead2af8e47e4d932cc963a9ca",
-      "content_checked": "2026-12-26T14:32:39+00:00",
+      "content_checked": "2026-12-27T14:33:35+00:00",
       "kw_sig": "4f53cda18c2b|de7dd4a17b2c85b09824f3500cbf47bf63b9bccead2af8e47e4d932cc963a9ca|Brief aan PS over Rapport Ruimte voor Recreatie Noord-Holland|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 5.2.2 Besluit 12: Rapport Ruimte voor recreatie"
     },
     "63483b3690ce1210dd09716c67e535e454cdb1025492fcb32da523acb4d10c3b": {
@@ -229056,7 +229076,7 @@
       "excerpt": "B&W Openbare besluiten college woensdag 7 oktober 2026 · agendapunt 1 Besluitenlijst collegevergadering van 7 oktober 2026.",
       "missing_count": 0,
       "text_hash": "5c87ca30b64ca0fff4d03c7f5a507452327dada27bbe8d599142ec0df2cd964a",
-      "content_checked": "2026-12-20T14:33:10+00:00",
+      "content_checked": "2026-12-27T14:33:16+00:00",
       "kw_sig": "4f53cda18c2b|5c87ca30b64ca0fff4d03c7f5a507452327dada27bbe8d599142ec0df2cd964a|Digitaal Parafenbesluit van 7 oktober 2026|B&W Openbare besluiten college woensdag 7 oktober 2026 · agendapunt 1 Besluitenlijst collegevergadering van 7 oktober 2026."
     },
     "e4db05396a76e56398b2e7558029df587205983ee1d0a4b614263d9cf473ad67": {
@@ -229086,7 +229106,7 @@
       "excerpt": "B&W Openbare besluiten college woensdag 7 oktober 2026 · agendapunt 1 Reactie op rapport Colliers inzake grondwaarde erfpacht (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "b60f47e9f505fb370021cd0524c81ffef12118230b37289d6a09ef1660c4cf57",
-      "content_checked": "2026-12-20T14:33:11+00:00",
+      "content_checked": "2026-12-27T14:33:17+00:00",
       "kw_sig": "4f53cda18c2b|b60f47e9f505fb370021cd0524c81ffef12118230b37289d6a09ef1660c4cf57|Collegevoorstel reactie op rapport Colliers inzake grondwaarden erfpacht|B&W Openbare besluiten college woensdag 7 oktober 2026 · agendapunt 1 Reactie op rapport Colliers inzake grondwaarde erfpacht (Tineke Bouchier)"
     },
     "d7b9cde6b0a6b6b37642ecfc6597938c190811cda82c7113b117bd4fb00cffc2": {
@@ -229116,7 +229136,7 @@
       "excerpt": "B&W Openbare besluiten college woensdag 7 oktober 2026 · agendapunt 1 Reactie op rapport Colliers inzake grondwaarde erfpacht (Tineke Bouchier)",
       "missing_count": 0,
       "file_hash": "groot|attachment; filename=\"Bijlage 1. Advies Colliers Valuations.pdf\"; filename*=UTF-8''Bijlage%201.%20Advies%20Colliers%20Valuations.pdf|3b77a25c17ff8f9de12ce3cf46f908840dca1ab07b8d028bfeb8d986c0f478c8",
-      "content_checked": "2026-12-20T14:33:13+00:00",
+      "content_checked": "2026-12-27T14:33:19+00:00",
       "kw_sig": "4f53cda18c2b||Bijlage 1. Advies Colliers Valuations|B&W Openbare besluiten college woensdag 7 oktober 2026 · agendapunt 1 Reactie op rapport Colliers inzake grondwaarde erfpacht (Tineke Bouchier)"
     },
     "e2c3808d5f64e87dcaf7a92e17a8c0d8a0c20bbc2624ef73a0bda08da23ba56d": {
@@ -229146,7 +229166,7 @@
       "excerpt": "B&W Openbare besluiten college woensdag 7 oktober 2026 · agendapunt 1 Reactie op rapport Colliers inzake grondwaarde erfpacht (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "f77010ce1cdb4c718f8a5fcfc3c434903777125274cf0bdb486b53bab04990b3",
-      "content_checked": "2026-12-20T14:33:14+00:00",
+      "content_checked": "2026-12-27T14:33:20+00:00",
       "kw_sig": "4f53cda18c2b|f77010ce1cdb4c718f8a5fcfc3c434903777125274cf0bdb486b53bab04990b3|Bijlage 2. Uitleg residuele grondwaarde|B&W Openbare besluiten college woensdag 7 oktober 2026 · agendapunt 1 Reactie op rapport Colliers inzake grondwaarde erfpacht (Tineke Bouchier)"
     },
     "4b1921408884d7501ad0cefef78dd3aeb3e72f9c77cbceaeb88cab0fec502540": {
@@ -256583,14 +256603,12 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-27T14:01:00+00:00",
-        "ok": true,
-        "count": 424,
-        "new": 0,
-        "note": "Laatste 30 dagen: 424 van 424 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "checked": "2026-12-27T14:31:51+00:00",
+        "ok": false,
+        "error": "504 Server Error: Gateway Time-out for url: https://repository.overheid.nl/sru?operation=searchRetrieve&version=2.0&query=c.product-area%3D%3D%22officielepublicaties%22+AND+dt.creator%3D%3D%22Alkmaar%22+AND+dt.available%3E%3D2026-11-27&maximumRecords"
       },
       "Raadsstukken": {
-        "checked": "2026-12-27T14:01:13+00:00",
+        "checked": "2026-12-27T14:32:09+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -256598,7 +256616,7 @@
         "note": "10 van 14 vergaderingen in venster bijgewerkt; 1125 documenten bekend. Dekking: vergaderingen van 2026-10-28 t/m 2027-02-10 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-27T14:01:14+00:00",
+        "checked": "2026-12-27T14:32:10+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -256606,40 +256624,40 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-27T14:01:15+00:00",
+        "checked": "2026-12-27T14:32:11+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-27T14:02:15+00:00",
+        "checked": "2026-12-27T14:33:11+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-27T14:02:18+00:00",
+        "checked": "2026-12-27T14:33:15+00:00",
         "ok": true,
-        "count": 28,
-        "new": 0,
+        "count": 32,
+        "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Alkmaar, De Rijp, Driehuizen, Graft, Grootschermer, Koedijk, Markenbinnen, Noordeinde, Oost-Graftdijk, Oterleek, Oudorp, Schermerhorn, Starnmeer, Stompetoren, Ursem, West-Graftdijk, Zuidschermer. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-27T14:02:40+00:00",
+        "checked": "2026-12-27T14:33:39+00:00",
         "ok": true,
-        "count": 26,
+        "count": 28,
         "errors": 0,
-        "note": "26 documenten gecontroleerd (26 pdf), 959 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
+        "note": "28 documenten gecontroleerd (26 pdf), 959 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
       },
       "Trefwoorden": {
-        "checked": "2026-12-27T14:02:40+00:00",
+        "checked": "2026-12-27T14:33:39+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-27T14:02:40+00:00",
+        "checked": "2026-12-27T14:33:39+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -257241,7 +257259,7 @@
         "documents": 69
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2026-12-27T14:01:00+00:00",
+        "checked": "2026-12-27T14:31:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -257249,7 +257267,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2026-12-27T14:01:00+00:00",
+        "checked": "2026-12-27T14:31:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -257257,7 +257275,7 @@
         "documents": 41
       },
       "bd0b6951-d6cf-4609-9cf9-810712dbd67d": {
-        "checked": "2026-12-27T14:01:00+00:00",
+        "checked": "2026-12-27T14:31:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-10",
@@ -257265,7 +257283,7 @@
         "documents": 1
       },
       "d8a8b9b0-d4f7-4b40-bd69-8939700e04b6": {
-        "checked": "2026-12-27T14:01:00+00:00",
+        "checked": "2026-12-27T14:31:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-10",
@@ -257273,7 +257291,7 @@
         "documents": 43
       },
       "250bb8c3-b2a9-4eda-b56e-44f612becf26": {
-        "checked": "2026-12-27T14:01:00+00:00",
+        "checked": "2026-12-27T14:31:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-17",
@@ -257281,7 +257299,7 @@
         "documents": 1
       },
       "983827f6-8833-455c-80d9-c880a2263c1b": {
-        "checked": "2026-12-27T14:01:00+00:00",
+        "checked": "2026-12-27T14:31:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-17",
@@ -257289,7 +257307,7 @@
         "documents": 40
       },
       "27f30b34-b856-4ee3-ab56-d1a4c3a9d4f3": {
-        "checked": "2026-12-27T13:30:52+00:00",
+        "checked": "2026-12-27T14:31:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-24",
@@ -257305,7 +257323,7 @@
         "documents": 70
       },
       "5d972321-133b-47e6-b996-a042578567e5": {
-        "checked": "2026-12-27T13:30:52+00:00",
+        "checked": "2026-12-27T14:31:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-01",
@@ -257313,7 +257331,7 @@
         "documents": 1
       },
       "ca29ba7d-e204-4036-8f78-fe5b960f2f4e": {
-        "checked": "2026-12-27T13:30:52+00:00",
+        "checked": "2026-12-27T14:31:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-01",
@@ -257345,7 +257363,7 @@
         "documents": 1
       },
       "8b1fddbe-318c-4421-9ddb-d1c8baaa3a16": {
-        "checked": "2026-12-27T13:30:52+00:00",
+        "checked": "2026-12-27T14:31:51+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-15",
@@ -257354,7 +257372,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-27T14:01:01+00:00"
+      "alkmaar": "2026-12-27T14:31:54+00:00"
     },
     "reports": {
       "alkmaar": {
