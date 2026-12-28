@@ -59,7 +59,7 @@
       "last_seen": "2026-12-28",
       "doc_date": "2026-12-27",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-27T17:00+01:00",
+      "published_at": "2026-12-27T08:00+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Beginnende automobilist (19) onder invloed veroorzaakt chaos bij station Alkmaar|"
     },
@@ -4838,7 +4838,7 @@
       "excerpt": "Ook in de Alkmaarse dorpen is de behoefte aan extra woningen groot. Nieuwe woningen zorgen ervoor dat de dorpen leefbaar...",
       "missing_count": 0,
       "text_hash": "daf206c0b18b4d90ee9bec71f2393bdd9c33d7e3e8054e3fbba5ccf9746663d2",
-      "content_checked": "2026-12-27T02:02:19+00:00",
+      "content_checked": "2026-12-28T02:37:09+00:00",
       "kw_sig": "4f53cda18c2b|daf206c0b18b4d90ee9bec71f2393bdd9c33d7e3e8054e3fbba5ccf9746663d2|Groen licht voor bouw 350 woningen in Stompetoren-West|Ook in de Alkmaarse dorpen is de behoefte aan extra woningen groot. Nieuwe woningen zorgen ervoor dat de dorpen leefbaar...",
       "changes": [
         {
@@ -4901,7 +4901,8 @@
           "removed": []
         }
       ],
-      "change_type": "Tekst gewijzigd"
+      "change_type": "Tekst gewijzigd",
+      "content_error": "HTTPSConnectionPool(host='www.alkmaar.nl', port=443): Max retries exceeded with url: /nieuws/groen-licht-voor-bouw-350-w"
     },
     "fe174749da226517a3663810a0b0bc8d5ba0517a8ce9f346cab8ff6293abcd12": {
       "title": "Bewoners maken samen hun voortuinen groener",
@@ -4922,7 +4923,7 @@
       "excerpt": "Tegels eruit, planten erin! Deze herfst organiseren gemeente Alkmaar en Woonwaard buurtplantdagen in Overdie-Oost, De Hoef en Daalmeer-Zuidwest. Samen met...",
       "missing_count": 0,
       "text_hash": "e47898465f0bbfa2c054a67ac2e6d5a1001d84dcda5b002243146a48e4215a77",
-      "content_checked": "2026-12-27T02:02:18+00:00",
+      "content_checked": "2026-12-28T02:35:39+00:00",
       "kw_sig": "4f53cda18c2b|e47898465f0bbfa2c054a67ac2e6d5a1001d84dcda5b002243146a48e4215a77|Bewoners maken samen hun voortuinen groener|Tegels eruit, planten erin! Deze herfst organiseren gemeente Alkmaar en Woonwaard buurtplantdagen in Overdie-Oost, De Hoef en Daalmeer-Zuidwest. Samen met...",
       "changes": [
         {
@@ -4973,7 +4974,8 @@
           "removed": []
         }
       ],
-      "change_type": "Tekst gewijzigd"
+      "change_type": "Tekst gewijzigd",
+      "content_error": "HTTPSConnectionPool(host='www.alkmaar.nl', port=443): Max retries exceeded with url: /nieuws/bewoners-maken-samen-hun-vo"
     },
     "ebe475fa11fb0e014974f56e0ae19a73d3ece16db678ddb775e5bb04edf08942": {
       "title": "Last van vuurwerk in uw buurt? Meld het!",
@@ -15461,7 +15463,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.15 Wijziging beleidsuitgangspunten Skaeve Huse (Robert te Beest)",
       "missing_count": 0,
       "text_hash": "0fcdcc1d0a851bb5cc6ae91c944c3c38c18c2328a93eb359dd430e51b4bdbdac",
-      "content_checked": "2026-12-27T20:03:09+00:00",
+      "content_checked": "2026-12-28T02:37:14+00:00",
       "kw_sig": "4f53cda18c2b|0fcdcc1d0a851bb5cc6ae91c944c3c38c18c2328a93eb359dd430e51b4bdbdac|Bijlage 2. Brief Skaeve Huse voor colleges NHN|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.15 Wijziging beleidsuitgangspunten Skaeve Huse (Robert te Beest)"
     },
     "ec3c04446cfac3163c723ac272aef7fc57d10a9af1502ce5feaedf277591f733": {
@@ -15882,7 +15884,7 @@
       "kw_sig": "4f53cda18c2b|6522ffdcc2b6d0a0ce3b126df1eb9a90f08b8e122d1733cea464fda549f07dd4|Bijlage 1. Voorbeeldberekeningen|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.18 Aanvullende besluitvorming uitgangspunten erfpacht (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "6522ffdcc2b6d0a0ce3b126df1eb9a90f08b8e122d1733cea464fda549f07dd4",
-      "content_checked": "2026-12-27T20:03:08+00:00"
+      "content_checked": "2026-12-28T02:37:13+00:00"
     },
     "000e47961368ec7d67fe72401c275884815dd113ae66744cc49a2325e3d5bf9f": {
       "title": "Raadsinformatiebrief Aanvullende bsluitvorming uitgangspunten erfpacht",
@@ -15912,7 +15914,7 @@
       "kw_sig": "4f53cda18c2b|f01903f3420346efe7409c3e7ceef4fb3802993a49441956c0699c8749500f94|Raadsinformatiebrief Aanvullende bsluitvorming uitgangspunten erfpacht|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.18 Aanvullende besluitvorming uitgangspunten erfpacht (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "f01903f3420346efe7409c3e7ceef4fb3802993a49441956c0699c8749500f94",
-      "content_checked": "2026-12-27T20:03:10+00:00"
+      "content_checked": "2026-12-28T02:37:15+00:00"
     },
     "818b9b1662520099f147011295e11e3c18e35656ffe8bcb3bece2cdc2427a587": {
       "title": "2026-12 Voorbeeld Informatiebrief tijdelijke erfpacht",
@@ -15942,7 +15944,7 @@
       "kw_sig": "4f53cda18c2b|402d31df18c3bb28847befa252fbd6f1cc3063201c143dbe6d7268ab3b509c44|2026-12 Voorbeeld Informatiebrief tijdelijke erfpacht|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.18 Aanvullende besluitvorming uitgangspunten erfpacht (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "402d31df18c3bb28847befa252fbd6f1cc3063201c143dbe6d7268ab3b509c44",
-      "content_checked": "2026-12-27T20:03:11+00:00"
+      "content_checked": "2026-12-28T02:37:15+00:00"
     },
     "874d0a81766875b9a531445234d77d1cbd77f29d87e29f56b09493671f0155fb": {
       "title": "Collegevoorstel Actualisatie financiële verordening controleprotocol accountant normenkader",
@@ -15972,7 +15974,7 @@
       "kw_sig": "4f53cda18c2b|1bedeed16647310bf87b83fc284fb6e8aa9c9c4ae3d90888d235b60b466a0deb|Collegevoorstel Actualisatie financiële verordening controleprotocol accountant normenkader|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.19 Actualisatie financiële verordening ex artikel 212 Gemeentewet (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "1bedeed16647310bf87b83fc284fb6e8aa9c9c4ae3d90888d235b60b466a0deb",
-      "content_checked": "2026-12-27T20:03:12+00:00"
+      "content_checked": "2026-12-28T02:37:16+00:00"
     },
     "5c0fae9aa503dc52b28736129fa4d7941e8a822bacc648f936cca3b442eda396": {
       "title": "GT Raadsvoorstel Actualisatie Financiële verordening",
@@ -16002,7 +16004,7 @@
       "kw_sig": "4f53cda18c2b|8bcdd3e98f8a485cf4382c5ec3f64bfcf0de86a455d167065b33ca7cadd27bc4|GT Raadsvoorstel Actualisatie Financiële verordening|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.19 Actualisatie financiële verordening ex artikel 212 Gemeentewet (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "8bcdd3e98f8a485cf4382c5ec3f64bfcf0de86a455d167065b33ca7cadd27bc4",
-      "content_checked": "2026-12-27T20:03:13+00:00"
+      "content_checked": "2026-12-28T02:37:17+00:00"
     },
     "1d1a3ea90382fa7b18b6a76ee5f720797f0e865b70b9e61cccde8544641ff7e9": {
       "title": "Bijlage 1. Raadsbesluit financiële verordening gemeente Alkmaar 2026",
@@ -16032,7 +16034,7 @@
       "kw_sig": "4f53cda18c2b|a9ebf198d91feb5c64a2c9595f6e7f805c921a6f3074c3100ae8789d4f065b79|Bijlage 1. Raadsbesluit financiële verordening gemeente Alkmaar 2026|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.19 Actualisatie financiële verordening ex artikel 212 Gemeentewet (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "a9ebf198d91feb5c64a2c9595f6e7f805c921a6f3074c3100ae8789d4f065b79",
-      "content_checked": "2026-12-27T20:03:14+00:00"
+      "content_checked": "2026-12-28T02:37:18+00:00"
     },
     "b28367563c766c6a3288d1359b0d5aea96081a546b3d6edc1606af9bad6bc741": {
       "title": "Bijlage 2. Raadsbesluit Controleprotocol 2026 gemeente Alkmaar",
@@ -16062,7 +16064,7 @@
       "kw_sig": "4f53cda18c2b|388b6cef20a480c0199c7ed4a6f5a43515c52c0b18d121cafd703bc6d0c06112|Bijlage 2. Raadsbesluit Controleprotocol 2026 gemeente Alkmaar|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.19 Actualisatie financiële verordening ex artikel 212 Gemeentewet (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "388b6cef20a480c0199c7ed4a6f5a43515c52c0b18d121cafd703bc6d0c06112",
-      "content_checked": "2026-12-27T20:03:16+00:00"
+      "content_checked": "2026-12-28T02:37:18+00:00"
     },
     "9a849535d04a7591c92e3d7235423eb6d31cc6ea92ff065577e3df46695ead35": {
       "title": "Bijlage 3. Raadsbesluit normenkader 2026",
@@ -16092,7 +16094,7 @@
       "kw_sig": "4f53cda18c2b|8f893f652d83f652104a42b3a713787308328d411b9185614e42f05c89e44bde|Bijlage 3. Raadsbesluit normenkader 2026|B&W Openbare besluiten college dinsdag 15 december 2026 · agendapunt 2.19 Actualisatie financiële verordening ex artikel 212 Gemeentewet (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "8f893f652d83f652104a42b3a713787308328d411b9185614e42f05c89e44bde",
-      "content_checked": "2026-12-27T20:03:17+00:00"
+      "content_checked": "2026-12-28T02:37:19+00:00"
     },
     "5478147db704a465b8e1ef9068c5170a09d2e1ccfb0766a9d51b4375861643bb": {
       "title": "GT Beantwoording raadsvragen van BAS over Aanvullende vragen Extra kosten inschrijving",
@@ -41978,7 +41980,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 1 december 2026 · agendapunt 2.1 Definitieve vaststelling subsidieregeling Lokale Politieke Partijen (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "f032d8e3b109094a4734f81a44532da26e08a9496f066a025bba3fbe007cd103",
-      "content_checked": "2026-12-27T02:02:16+00:00",
+      "content_checked": "2026-12-28T02:34:07+00:00",
       "kw_sig": "4f53cda18c2b|f032d8e3b109094a4734f81a44532da26e08a9496f066a025bba3fbe007cd103|Collegevoorstel subsidieregeling lokale politieke partijen definitef vaststellen|B&W Openbare besluiten college dinsdag 1 december 2026 · agendapunt 2.1 Definitieve vaststelling subsidieregeling Lokale Politieke Partijen (Anja Schouten)"
     },
     "88eb5a7cbd78b4aa0d0817d4c134dfb27ca4481f8772ab617e831b39a47526fe": {
@@ -42008,7 +42010,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 1 december 2026 · agendapunt 2.1 Definitieve vaststelling subsidieregeling Lokale Politieke Partijen (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "9c1d70f6217ceb76f1b4d39728951a8702bc6d6f9899bd74546f6e1c422efd0b",
-      "content_checked": "2026-12-27T02:02:17+00:00",
+      "content_checked": "2026-12-28T02:34:09+00:00",
       "kw_sig": "4f53cda18c2b|9c1d70f6217ceb76f1b4d39728951a8702bc6d6f9899bd74546f6e1c422efd0b|Bijlage 1. Subsidieregeling-decentrale-politieke-partijen|B&W Openbare besluiten college dinsdag 1 december 2026 · agendapunt 2.1 Definitieve vaststelling subsidieregeling Lokale Politieke Partijen (Anja Schouten)"
     },
     "78de3a64dec7e430b14b2caac7033900a44730b4f8c5085e0386358dbc727cf7": {
@@ -42038,7 +42040,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 1 december 2026 · agendapunt 2.1 Definitieve vaststelling subsidieregeling Lokale Politieke Partijen (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "5f7c847ffebb50dde613199a8c317436ef5885717cc978642c9652be5f7d662e",
-      "content_checked": "2026-12-27T02:02:19+00:00",
+      "content_checked": "2026-12-28T02:37:10+00:00",
       "kw_sig": "4f53cda18c2b|5f7c847ffebb50dde613199a8c317436ef5885717cc978642c9652be5f7d662e|Bijlage 2. Collegebesluit wensen en bedenkingen (vastgesteld 6 oktober)|B&W Openbare besluiten college dinsdag 1 december 2026 · agendapunt 2.1 Definitieve vaststelling subsidieregeling Lokale Politieke Partijen (Anja Schouten)"
     },
     "6981cedfb6feb3f6472198aedab3490e84b4ccad1d3fa9707ac6cc3c6318174f": {
@@ -42068,7 +42070,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 1 december 2026 · agendapunt 2.1 Definitieve vaststelling subsidieregeling Lokale Politieke Partijen (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "11d55531323a2e2612ae68c5003e4b7461e38ecbf9e2f672e33fb36175026990",
-      "content_checked": "2026-12-27T02:02:20+00:00",
+      "content_checked": "2026-12-28T02:37:12+00:00",
       "kw_sig": "4f53cda18c2b|11d55531323a2e2612ae68c5003e4b7461e38ecbf9e2f672e33fb36175026990|Bijlage 3. Het definitieve raadsbesluit over de wensen en bedenkingen ten aanzien van de subsidieregeling - aangenomen|B&W Openbare besluiten college dinsdag 1 december 2026 · agendapunt 2.1 Definitieve vaststelling subsidieregeling Lokale Politieke Partijen (Anja Schouten)"
     },
     "285013b2541ee5121879602b2175eb61431f5e64ae2078fcd7390b5b3656fe70": {
@@ -255862,14 +255864,14 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-28T02:00:58+00:00",
+        "checked": "2026-12-28T02:31:12+00:00",
         "ok": true,
         "count": 398,
         "new": 0,
         "note": "Laatste 30 dagen: 398 van 398 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-28T02:01:13+00:00",
+        "checked": "2026-12-28T02:31:31+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -255877,7 +255879,7 @@
         "note": "10 van 14 vergaderingen in venster bijgewerkt; 1125 documenten bekend. Dekking: vergaderingen van 2026-10-29 t/m 2027-02-11 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-28T02:01:14+00:00",
+        "checked": "2026-12-28T02:31:31+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -255885,38 +255887,38 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-28T02:01:15+00:00",
-        "ok": true,
-        "count": 10,
-        "new": 0,
-        "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
+        "checked": "2026-12-28T02:33:02+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.alkmaar.nl', port=443): Max retries exceeded with url: /nieuws/feed (Caused by NewConnectionError(\"HTTPSConnection(host='www.alkmaar.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachabl"
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-28T02:02:15+00:00",
+        "checked": "2026-12-28T02:34:02+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-28T02:02:15+00:00",
+        "checked": "2026-12-28T02:34:06+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 30,
+        "new": 0,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Alkmaar, De Rijp, Driehuizen, Graft, Grootschermer, Koedijk, Markenbinnen, Noordeinde, Oost-Graftdijk, Oterleek, Oudorp, Schermerhorn, Starnmeer, Stompetoren, Ursem, West-Graftdijk, Zuidschermer. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-28T02:02:22+00:00",
+        "checked": "2026-12-28T02:37:19+00:00",
         "ok": false,
-        "count": 6,
-        "errors": 1,
-        "note": "6 documenten gecontroleerd (4 pdf), 959 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "count": 13,
+        "errors": 2,
+        "note": "13 documenten gecontroleerd (13 pdf), 959 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-28T02:02:22+00:00",
+        "checked": "2026-12-28T02:37:19+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-28T02:02:22+00:00",
+        "checked": "2026-12-28T02:37:19+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -256518,7 +256520,7 @@
         "documents": 69
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2026-12-28T02:00:58+00:00",
+        "checked": "2026-12-28T02:31:12+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -256526,7 +256528,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2026-12-28T02:00:58+00:00",
+        "checked": "2026-12-28T02:31:12+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -256534,7 +256536,7 @@
         "documents": 41
       },
       "bd0b6951-d6cf-4609-9cf9-810712dbd67d": {
-        "checked": "2026-12-28T02:00:58+00:00",
+        "checked": "2026-12-28T02:31:12+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-10",
@@ -256542,7 +256544,7 @@
         "documents": 1
       },
       "d8a8b9b0-d4f7-4b40-bd69-8939700e04b6": {
-        "checked": "2026-12-28T02:00:58+00:00",
+        "checked": "2026-12-28T02:31:12+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-10",
@@ -256550,7 +256552,7 @@
         "documents": 43
       },
       "250bb8c3-b2a9-4eda-b56e-44f612becf26": {
-        "checked": "2026-12-28T02:00:58+00:00",
+        "checked": "2026-12-28T02:31:12+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-17",
@@ -256558,7 +256560,7 @@
         "documents": 1
       },
       "983827f6-8833-455c-80d9-c880a2263c1b": {
-        "checked": "2026-12-28T02:00:58+00:00",
+        "checked": "2026-12-28T02:31:12+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-17",
@@ -256574,7 +256576,7 @@
         "documents": 1
       },
       "39bab978-e3d4-406f-86d2-60e143ad5468": {
-        "checked": "2026-12-28T01:37:59+00:00",
+        "checked": "2026-12-28T02:31:12+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-24",
@@ -256598,7 +256600,7 @@
         "documents": 50
       },
       "c608d673-ea57-4583-a971-6e70610c7f19": {
-        "checked": "2026-12-28T01:37:59+00:00",
+        "checked": "2026-12-28T02:31:12+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-08",
@@ -256606,7 +256608,7 @@
         "documents": 1
       },
       "e59ca5bc-d04d-4fd4-90ad-face2152315f": {
-        "checked": "2026-12-28T01:37:59+00:00",
+        "checked": "2026-12-28T02:31:12+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-08",
@@ -256614,7 +256616,7 @@
         "documents": 51
       },
       "2100189b-51e5-497d-a25a-a5fc132d5aab": {
-        "checked": "2026-12-28T01:37:59+00:00",
+        "checked": "2026-12-28T02:31:12+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-15",
@@ -256631,7 +256633,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-28T02:01:00+00:00"
+      "alkmaar": "2026-12-28T02:31:15+00:00"
     },
     "reports": {
       "alkmaar": {
