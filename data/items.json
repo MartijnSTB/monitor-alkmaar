@@ -3,6 +3,154 @@
     "alkmaar"
   ],
   "items": {
+    "1024596ea128035859cf7edd05ae76d47f15106852ae44ee3584490846417197": {
+      "title": "Actie om katten gratis te castreren of steriliseren krijgt vervolg",
+      "url": "https://www.alkmaar.nl/nieuws/actie-om-katten-gratis-te-castreren-of-steriliseren-krijgt-vervolg/",
+      "source": "Nieuws",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-21T08:31:27+00:00",
+      "updated": "2026-12-30T16:02:21+00:00",
+      "last_change": "2026-12-30T16:02:21+00:00",
+      "hash": "",
+      "revisions": 5,
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-30",
+      "published_at": "2026-12-21T10:18+01:00",
+      "published_at_source": "RSS-feed",
+      "excerpt": "Vanaf 21 december kunnen inwoners met een laag inkomen en een Alkmaarpas op naam opnieuw gebruikmaken van de mogelijkheid om op naam, gratis hun kat laten castreren of steriliseren. Na een succesvolle eerste editie zet de gemeente de actie voort om ongewenste nestjes en dierenleed te voorkomen. In totaal kunnen 150 katten worden geholpen.",
+      "missing_count": 0,
+      "text_hash": "0eefaa0f4bbb3896b774d8a49b8614ee6495cb25016e7fdfa7bc1df6ef822720",
+      "content_checked": "2026-12-30T16:02:21+00:00",
+      "kw_sig": "4f53cda18c2b|0eefaa0f4bbb3896b774d8a49b8614ee6495cb25016e7fdfa7bc1df6ef822720|Actie om katten gratis te castreren of steriliseren krijgt vervolg|Vanaf 21 december kunnen inwoners met een laag inkomen en een Alkmaarpas op naam opnieuw gebruikmaken van de mogelijkheid om op naam, gratis hun kat laten castreren of steriliseren. Na een succesvolle eerste editie zet de gemeente de actie voort om ongewenste nestjes en dierenleed te voorkomen. In totaal kunnen 150 katten worden geholpen.",
+      "changes": [
+        {
+          "at": "2026-12-22T10:32:46+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Feestdagen: aangepaste openingstijden en afvalinzameling",
+            "22 december 2026"
+          ],
+          "removed": [
+            "Tentoonstelling Samen Onbeperkt Vooruit op de Paardenmarkt",
+            "19 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-23T11:33:20+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "8 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden tijdens de feestdagen",
+            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
+            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-29T14:32:42+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "8 zin(nen) toegevoegd of aangepast, 9 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden en mogelijke vertraging bij betalingen",
+            "Op donderdag 31 december sluiten wij om 16.00 uur.",
+            "Op vrijdag 1 januari is het Stadskantoor gesloten."
+          ],
+          "removed": [
+            "Aangepaste openingstijden tijdens de feestdagen",
+            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
+            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
+          ]
+        },
+        {
+          "at": "2026-12-30T16:02:21+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Het is niet bekend wanneer de storing is opgelost."
+          ],
+          "removed": [
+            "Het is nog niet bekend wanneer de storing is opgelost."
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "eb5d694f2a4aa77986fdfa3cf37a9c5cc753ee1033be4117d3613a1ed3925054": {
+      "title": "Feestdagen: aangepaste openingstijden en afvalinzameling",
+      "url": "https://www.alkmaar.nl/nieuws/feestdagen-aangepaste-openingstijden-en-afvalinzameling/",
+      "source": "Nieuws",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-22T09:31:28+00:00",
+      "updated": "2026-12-30T16:02:20+00:00",
+      "last_change": "2026-12-30T16:02:20+00:00",
+      "hash": "",
+      "revisions": 5,
+      "doc_date": "2026-12-22",
+      "doc_date_label": "publicatiedatum",
+      "publication_date": "2026-12-22",
+      "last_seen": "2026-12-30",
+      "published_at": "2026-12-22T11:18+01:00",
+      "published_at_source": "RSS-feed",
+      "excerpt": "Tijdens de feestdagen gelden andere openingstijden voor het Stadskantoor en Stadswerk072. Ook haalt HVC op sommige dagen het afval op...",
+      "missing_count": 0,
+      "text_hash": "61a57a2c9dd0fe587d3756feb7bee3e8364ca2906787898d984c9a865d40767f",
+      "content_checked": "2026-12-30T16:02:20+00:00",
+      "kw_sig": "4f53cda18c2b|61a57a2c9dd0fe587d3756feb7bee3e8364ca2906787898d984c9a865d40767f|Feestdagen: aangepaste openingstijden en afvalinzameling|Tijdens de feestdagen gelden andere openingstijden voor het Stadskantoor en Stadswerk072. Ook haalt HVC op sommige dagen het afval op...",
+      "changes": [
+        {
+          "at": "2026-12-22T15:33:39+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Openingstijden Stadskantoor en Stadswerk072"
+          ],
+          "removed": [
+            "Openingstijden gemeentehuis en Stadswerk072"
+          ]
+        },
+        {
+          "at": "2026-12-23T16:32:28+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "8 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden tijdens de feestdagen",
+            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
+            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-29T14:32:41+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "8 zin(nen) toegevoegd of aangepast, 9 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden en mogelijke vertraging bij betalingen",
+            "Op donderdag 31 december sluiten wij om 16.00 uur.",
+            "Op vrijdag 1 januari is het Stadskantoor gesloten."
+          ],
+          "removed": [
+            "Aangepaste openingstijden tijdens de feestdagen",
+            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
+            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
+          ]
+        },
+        {
+          "at": "2026-12-30T16:02:20+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Het is niet bekend wanneer de storing is opgelost."
+          ],
+          "removed": [
+            "Het is nog niet bekend wanneer de storing is opgelost."
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "7ba13bcf769ed3530cdb74af5e0642fef00863e4ea601577522346104f231e6b": {
       "title": "Een jaar om niet te vergeten: Alkmaar vierde, verloor, vocht en vond elkaar in 2026",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUThmaE9HMVZKdnl6Q1lIbWNzVTh3MDJTcHoyRjQtSkxWWEJ5dDl5M2NucFhPaEV4d0NnN1B1YnBTT0JiQ1YwNDlEWlRUNkJ3QUJvOC1wdHJKdUlPS0t0ZDdPR0plWHZWM0Vsb2xLMFJiODlUSENIeDZocTltMkZmUHlnWTRjeldYWjdrVmxJelpCZ2xPdElHeWdRUGVYMGRiNVAzZnN3LWN2V1pwZ3BRc09PSjh2bmxrdlJWdGxUb0hfQUlaUFdSVzFyZy1DWU1ZQWhZUEdaYWZTYm9k?oc=5",
@@ -3335,132 +3483,6 @@
             "Op vrijdag 1 januari is het Stadskantoor gesloten."
           ],
           "removed": []
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "1024596ea128035859cf7edd05ae76d47f15106852ae44ee3584490846417197": {
-      "title": "Actie om katten gratis te castreren of steriliseren krijgt vervolg",
-      "url": "https://www.alkmaar.nl/nieuws/actie-om-katten-gratis-te-castreren-of-steriliseren-krijgt-vervolg/",
-      "source": "Nieuws",
-      "gemeente": "alkmaar",
-      "first_seen": "2026-12-21T08:31:27+00:00",
-      "updated": "2026-12-29T14:32:42+00:00",
-      "last_change": "2026-12-29T14:32:42+00:00",
-      "hash": "",
-      "revisions": 4,
-      "doc_date": "2026-12-21",
-      "doc_date_label": "publicatiedatum",
-      "publication_date": "2026-12-21",
-      "last_seen": "2026-12-30",
-      "published_at": "2026-12-21T10:18+01:00",
-      "published_at_source": "RSS-feed",
-      "excerpt": "Vanaf 21 december kunnen inwoners met een laag inkomen en een Alkmaarpas op naam opnieuw gebruikmaken van de mogelijkheid om op naam, gratis hun kat laten castreren of steriliseren. Na een succesvolle eerste editie zet de gemeente de actie voort om ongewenste nestjes en dierenleed te voorkomen. In totaal kunnen 150 katten worden geholpen.",
-      "missing_count": 0,
-      "text_hash": "bdaddc923553be2354d0b6a0251b0b3480f9476caf8ca02cb9414d3a81e97b6b",
-      "content_checked": "2026-12-30T09:32:18+00:00",
-      "kw_sig": "4f53cda18c2b|bdaddc923553be2354d0b6a0251b0b3480f9476caf8ca02cb9414d3a81e97b6b|Actie om katten gratis te castreren of steriliseren krijgt vervolg|Vanaf 21 december kunnen inwoners met een laag inkomen en een Alkmaarpas op naam opnieuw gebruikmaken van de mogelijkheid om op naam, gratis hun kat laten castreren of steriliseren. Na een succesvolle eerste editie zet de gemeente de actie voort om ongewenste nestjes en dierenleed te voorkomen. In totaal kunnen 150 katten worden geholpen.",
-      "changes": [
-        {
-          "at": "2026-12-22T10:32:46+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Feestdagen: aangepaste openingstijden en afvalinzameling",
-            "22 december 2026"
-          ],
-          "removed": [
-            "Tentoonstelling Samen Onbeperkt Vooruit op de Paardenmarkt",
-            "19 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-23T11:33:20+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "8 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Aangepaste openingstijden tijdens de feestdagen",
-            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
-            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-12-29T14:32:42+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "8 zin(nen) toegevoegd of aangepast, 9 verwijderd of vervangen",
-          "added": [
-            "Aangepaste openingstijden en mogelijke vertraging bij betalingen",
-            "Op donderdag 31 december sluiten wij om 16.00 uur.",
-            "Op vrijdag 1 januari is het Stadskantoor gesloten."
-          ],
-          "removed": [
-            "Aangepaste openingstijden tijdens de feestdagen",
-            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
-            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "eb5d694f2a4aa77986fdfa3cf37a9c5cc753ee1033be4117d3613a1ed3925054": {
-      "title": "Feestdagen: aangepaste openingstijden en afvalinzameling",
-      "url": "https://www.alkmaar.nl/nieuws/feestdagen-aangepaste-openingstijden-en-afvalinzameling/",
-      "source": "Nieuws",
-      "gemeente": "alkmaar",
-      "first_seen": "2026-12-22T09:31:28+00:00",
-      "updated": "2026-12-29T14:32:41+00:00",
-      "last_change": "2026-12-29T14:32:41+00:00",
-      "hash": "",
-      "revisions": 4,
-      "doc_date": "2026-12-22",
-      "doc_date_label": "publicatiedatum",
-      "publication_date": "2026-12-22",
-      "last_seen": "2026-12-30",
-      "published_at": "2026-12-22T11:18+01:00",
-      "published_at_source": "RSS-feed",
-      "excerpt": "Tijdens de feestdagen gelden andere openingstijden voor het Stadskantoor en Stadswerk072. Ook haalt HVC op sommige dagen het afval op...",
-      "missing_count": 0,
-      "text_hash": "4291452620cd2265a4f116c346c28bfd81a5971fd6998e9b1beab04c86c22559",
-      "content_checked": "2026-12-30T09:32:17+00:00",
-      "kw_sig": "4f53cda18c2b|4291452620cd2265a4f116c346c28bfd81a5971fd6998e9b1beab04c86c22559|Feestdagen: aangepaste openingstijden en afvalinzameling|Tijdens de feestdagen gelden andere openingstijden voor het Stadskantoor en Stadswerk072. Ook haalt HVC op sommige dagen het afval op...",
-      "changes": [
-        {
-          "at": "2026-12-22T15:33:39+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
-          "added": [
-            "Openingstijden Stadskantoor en Stadswerk072"
-          ],
-          "removed": [
-            "Openingstijden gemeentehuis en Stadswerk072"
-          ]
-        },
-        {
-          "at": "2026-12-23T16:32:28+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "8 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Aangepaste openingstijden tijdens de feestdagen",
-            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
-            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-12-29T14:32:41+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "8 zin(nen) toegevoegd of aangepast, 9 verwijderd of vervangen",
-          "added": [
-            "Aangepaste openingstijden en mogelijke vertraging bij betalingen",
-            "Op donderdag 31 december sluiten wij om 16.00 uur.",
-            "Op vrijdag 1 januari is het Stadskantoor gesloten."
-          ],
-          "removed": [
-            "Aangepaste openingstijden tijdens de feestdagen",
-            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
-            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
-          ]
         }
       ],
       "change_type": "Tekst gewijzigd"
@@ -256468,14 +256490,14 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-30T15:30:53+00:00",
+        "checked": "2026-12-30T16:01:01+00:00",
         "ok": true,
         "count": 428,
         "new": 0,
         "note": "Laatste 30 dagen: 428 van 428 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-30T15:31:05+00:00",
+        "checked": "2026-12-30T16:01:18+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -256483,7 +256505,7 @@
         "note": "10 van 14 vergaderingen in venster bijgewerkt; 1125 documenten bekend. Dekking: vergaderingen van 2026-10-31 t/m 2027-02-13 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-30T15:31:06+00:00",
+        "checked": "2026-12-30T16:01:18+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -256491,38 +256513,38 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-30T15:31:07+00:00",
+        "checked": "2026-12-30T16:01:19+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-30T15:32:07+00:00",
+        "checked": "2026-12-30T16:02:19+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-30T15:32:07+00:00",
+        "checked": "2026-12-30T16:02:19+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-30T15:32:16+00:00",
+        "checked": "2026-12-30T16:02:21+00:00",
         "ok": true,
-        "count": 11,
+        "count": 2,
         "errors": 0,
-        "note": "11 documenten gecontroleerd (11 pdf), 960 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
+        "note": "2 documenten gecontroleerd (0 pdf), 960 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-30T15:32:16+00:00",
+        "checked": "2026-12-30T16:02:21+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-30T15:32:16+00:00",
+        "checked": "2026-12-30T16:02:21+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -257124,7 +257146,7 @@
         "documents": 69
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2026-12-30T15:30:53+00:00",
+        "checked": "2026-12-30T16:01:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -257132,7 +257154,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2026-12-30T15:30:53+00:00",
+        "checked": "2026-12-30T16:01:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -257140,7 +257162,7 @@
         "documents": 41
       },
       "bd0b6951-d6cf-4609-9cf9-810712dbd67d": {
-        "checked": "2026-12-30T15:30:53+00:00",
+        "checked": "2026-12-30T16:01:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-10",
@@ -257148,7 +257170,7 @@
         "documents": 1
       },
       "d8a8b9b0-d4f7-4b40-bd69-8939700e04b6": {
-        "checked": "2026-12-30T15:30:53+00:00",
+        "checked": "2026-12-30T16:01:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-10",
@@ -257156,7 +257178,7 @@
         "documents": 43
       },
       "250bb8c3-b2a9-4eda-b56e-44f612becf26": {
-        "checked": "2026-12-30T15:30:53+00:00",
+        "checked": "2026-12-30T16:01:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-17",
@@ -257164,7 +257186,7 @@
         "documents": 1
       },
       "983827f6-8833-455c-80d9-c880a2263c1b": {
-        "checked": "2026-12-30T15:30:53+00:00",
+        "checked": "2026-12-30T16:01:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-17",
@@ -257172,7 +257194,7 @@
         "documents": 40
       },
       "27f30b34-b856-4ee3-ab56-d1a4c3a9d4f3": {
-        "checked": "2026-12-30T15:01:02+00:00",
+        "checked": "2026-12-30T16:01:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-24",
@@ -257188,7 +257210,7 @@
         "documents": 70
       },
       "5d972321-133b-47e6-b996-a042578567e5": {
-        "checked": "2026-12-30T15:01:02+00:00",
+        "checked": "2026-12-30T16:01:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-01",
@@ -257196,7 +257218,7 @@
         "documents": 1
       },
       "ca29ba7d-e204-4036-8f78-fe5b960f2f4e": {
-        "checked": "2026-12-30T15:01:02+00:00",
+        "checked": "2026-12-30T16:01:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-01",
@@ -257228,7 +257250,7 @@
         "documents": 1
       },
       "8b1fddbe-318c-4421-9ddb-d1c8baaa3a16": {
-        "checked": "2026-12-30T15:01:02+00:00",
+        "checked": "2026-12-30T16:01:01+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-15",
@@ -257237,7 +257259,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-30T15:30:54+00:00"
+      "alkmaar": "2026-12-30T16:01:03+00:00"
     },
     "reports": {
       "alkmaar": {
