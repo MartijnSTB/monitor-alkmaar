@@ -3,6 +3,26 @@
     "alkmaar"
   ],
   "items": {
+    "da5902d339875187289afe5358e92107e38eef15f972ced91267f32b74f4e528": {
+      "title": "🔴 Veel rook in ouderenflat Wormerveer door vuurwerk • Hortus Alkmaar krijgt museumstatus",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORGp3SmZvWFBiaHdhN1dleUxSSXFTYUVkUE1zNjBiUTBtY2RaQWpxdlhNc0N4R1VKelFpNWJOQ2dDbDUxbVZONHJYVy1tWVVsaUhtSDQtanhtUVVjbkJwR1J6ajlVU21VOWNBbHNzOTlUcG52ckxGMWpRTFYxdDVCRF9NQjVEbUhicWZWbHRmaUd4VE5QckJyekNzOE9BLXdMRkxza08zNHBBLWRJ?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-30T09:02:25+00:00",
+      "updated": "2026-12-30T09:02:25+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "NH Nieuws",
+      "media_match": "kop",
+      "last_seen": "2026-12-30",
+      "doc_date": "2026-12-29",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-29T13:17+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||🔴 Veel rook in ouderenflat Wormerveer door vuurwerk • Hortus Alkmaar krijgt museumstatus|"
+    },
     "a463ce81da62fcdfbd3d9c702161ee9d7409a67f054c7df900f2b621bb0ded46": {
       "title": "Alkmaar huldigt sportkampioenen",
       "url": "https://www.alkmaar.nl/nieuws/alkmaar-huldigt-sportkampioenen/",
@@ -86790,7 +86810,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 2.2 Bezwaarprocedure windturbine Oostmijzerdijk 6 (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "ada4da30dd189e900c31a24d45323aa19fecfde0cdc6e63c7c62a92518e7205c",
-      "content_checked": "2026-12-29T09:02:29+00:00",
+      "content_checked": "2026-12-30T09:02:32+00:00",
       "kw_sig": "4f53cda18c2b|ada4da30dd189e900c31a24d45323aa19fecfde0cdc6e63c7c62a92518e7205c|Bijlage 1. advies commissie bezwaarschriften 12072024 (Geanonimiseerd)|B&W Openbare besluiten college dinsdag 3 november 2026 · agendapunt 2.2 Bezwaarprocedure windturbine Oostmijzerdijk 6 (Gijsbert van Iterson Scholten)"
     },
     "fbb096bbe1950ab8ffc90957374cb752808e69dcca5f9ab52bfddb6ebbdbea52": {
@@ -256194,14 +256214,14 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-30T08:34:01+00:00",
+        "checked": "2026-12-30T09:01:04+00:00",
         "ok": true,
         "count": 428,
         "new": 0,
         "note": "Laatste 30 dagen: 428 van 428 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-30T08:34:17+00:00",
+        "checked": "2026-12-30T09:01:23+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -256209,7 +256229,7 @@
         "note": "10 van 14 vergaderingen in venster bijgewerkt; 1125 documenten bekend. Dekking: vergaderingen van 2026-10-31 t/m 2027-02-13 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-30T08:34:18+00:00",
+        "checked": "2026-12-30T09:01:23+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -256217,40 +256237,40 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-30T08:34:19+00:00",
+        "checked": "2026-12-30T09:01:25+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2026-12-30T08:35:19+00:00",
+        "checked": "2026-12-30T09:02:25+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2026-12-30T08:35:23+00:00",
+        "checked": "2026-12-30T09:02:29+00:00",
         "ok": true,
-        "count": 80,
-        "new": 0,
+        "count": 79,
+        "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Alkmaar, De Rijp, Driehuizen, Graft, Grootschermer, Koedijk, Markenbinnen, Noordeinde, Oost-Graftdijk, Oterleek, Oudorp, Schermerhorn, Starnmeer, Stompetoren, Ursem, West-Graftdijk, Zuidschermer. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-30T08:35:55+00:00",
+        "checked": "2026-12-30T09:02:32+00:00",
         "ok": true,
-        "count": 19,
+        "count": 1,
         "errors": 0,
-        "note": "19 documenten gecontroleerd (13 pdf), 960 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (1 pdf), 960 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-30T08:35:55+00:00",
+        "checked": "2026-12-30T09:02:32+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-30T08:35:55+00:00",
+        "checked": "2026-12-30T09:02:32+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -256852,7 +256872,7 @@
         "documents": 69
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2026-12-30T08:34:01+00:00",
+        "checked": "2026-12-30T09:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -256860,7 +256880,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2026-12-30T08:34:01+00:00",
+        "checked": "2026-12-30T09:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -256868,7 +256888,7 @@
         "documents": 41
       },
       "bd0b6951-d6cf-4609-9cf9-810712dbd67d": {
-        "checked": "2026-12-30T08:34:01+00:00",
+        "checked": "2026-12-30T09:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-10",
@@ -256876,7 +256896,7 @@
         "documents": 1
       },
       "d8a8b9b0-d4f7-4b40-bd69-8939700e04b6": {
-        "checked": "2026-12-30T08:34:01+00:00",
+        "checked": "2026-12-30T09:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-10",
@@ -256884,7 +256904,7 @@
         "documents": 43
       },
       "250bb8c3-b2a9-4eda-b56e-44f612becf26": {
-        "checked": "2026-12-30T08:34:01+00:00",
+        "checked": "2026-12-30T09:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-17",
@@ -256892,7 +256912,7 @@
         "documents": 1
       },
       "983827f6-8833-455c-80d9-c880a2263c1b": {
-        "checked": "2026-12-30T08:34:01+00:00",
+        "checked": "2026-12-30T09:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-17",
@@ -256900,7 +256920,7 @@
         "documents": 40
       },
       "27f30b34-b856-4ee3-ab56-d1a4c3a9d4f3": {
-        "checked": "2026-12-30T08:30:52+00:00",
+        "checked": "2026-12-30T09:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-24",
@@ -256916,7 +256936,7 @@
         "documents": 70
       },
       "5d972321-133b-47e6-b996-a042578567e5": {
-        "checked": "2026-12-30T08:30:52+00:00",
+        "checked": "2026-12-30T09:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-01",
@@ -256924,7 +256944,7 @@
         "documents": 1
       },
       "ca29ba7d-e204-4036-8f78-fe5b960f2f4e": {
-        "checked": "2026-12-30T08:30:52+00:00",
+        "checked": "2026-12-30T09:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-01",
@@ -256956,7 +256976,7 @@
         "documents": 1
       },
       "8b1fddbe-318c-4421-9ddb-d1c8baaa3a16": {
-        "checked": "2026-12-30T08:30:52+00:00",
+        "checked": "2026-12-30T09:01:04+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-15",
@@ -256965,7 +256985,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2026-12-30T08:30:54+00:00"
+      "alkmaar": "2026-12-30T09:01:06+00:00"
     },
     "reports": {
       "alkmaar": {
