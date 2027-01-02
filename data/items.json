@@ -1611,7 +1611,7 @@
       "excerpt": "Vanaf 21 december kunnen inwoners met een laag inkomen en een Alkmaarpas op naam opnieuw gebruikmaken van de mogelijkheid om op naam, gratis hun kat laten castreren of steriliseren. Na een succesvolle eerste editie zet de gemeente de actie voort om ongewenste nestjes en dierenleed te voorkomen. In totaal kunnen 150 katten worden geholpen.",
       "missing_count": 0,
       "text_hash": "200e9b7dc9961fca4336e670ec32b8ca74ea282c82a15d9832d31f63b22d03c0",
-      "content_checked": "2027-01-02T08:02:29+00:00",
+      "content_checked": "2027-01-02T15:02:22+00:00",
       "kw_sig": "4f53cda18c2b|200e9b7dc9961fca4336e670ec32b8ca74ea282c82a15d9832d31f63b22d03c0|Actie om katten gratis te castreren of steriliseren krijgt vervolg|Vanaf 21 december kunnen inwoners met een laag inkomen en een Alkmaarpas op naam opnieuw gebruikmaken van de mogelijkheid om op naam, gratis hun kat laten castreren of steriliseren. Na een succesvolle eerste editie zet de gemeente de actie voort om ongewenste nestjes en dierenleed te voorkomen. In totaal kunnen 150 katten worden geholpen.",
       "changes": [
         {
@@ -1710,7 +1710,7 @@
       "excerpt": "Tijdens de feestdagen gelden andere openingstijden voor het Stadskantoor en Stadswerk072. Ook haalt HVC op sommige dagen het afval op...",
       "missing_count": 0,
       "text_hash": "5cacf48b2bf35eab83c14170cb5707d878b40d65fd682552f88d0964b9b9d7df",
-      "content_checked": "2027-01-02T08:02:28+00:00",
+      "content_checked": "2027-01-02T15:02:21+00:00",
       "kw_sig": "4f53cda18c2b|5cacf48b2bf35eab83c14170cb5707d878b40d65fd682552f88d0964b9b9d7df|Feestdagen: aangepaste openingstijden en afvalinzameling|Tijdens de feestdagen gelden andere openingstijden voor het Stadskantoor en Stadswerk072. Ook haalt HVC op sommige dagen het afval op...",
       "changes": [
         {
@@ -1923,7 +1923,7 @@
       "excerpt": "Van 4 tot en met 19 januari 2027 haalt HVC de kerstbomen op in de gemeente Alkmaar. HVC komt twee...",
       "missing_count": 0,
       "text_hash": "be901fa76ff90464bc2031746ab30c483c288e9e552ebb9587258cec257d7f0a",
-      "content_checked": "2027-01-02T08:36:41+00:00",
+      "content_checked": "2027-01-02T15:02:23+00:00",
       "kw_sig": "4f53cda18c2b|be901fa76ff90464bc2031746ab30c483c288e9e552ebb9587258cec257d7f0a|Wanneer wordt uw kerstboom opgehaald?|Van 4 tot en met 19 januari 2027 haalt HVC de kerstbomen op in de gemeente Alkmaar. HVC komt twee...",
       "changes": [
         {
@@ -1977,8 +1977,7 @@
           ]
         }
       ],
-      "change_type": "Tekst gewijzigd",
-      "content_error": "HTTPSConnectionPool(host='www.alkmaar.nl', port=443): Max retries exceeded with url: /nieuws/wanneer-wordt-uw-kerstboom-"
+      "change_type": "Tekst gewijzigd"
     },
     "78643580154801dc637f8b4e0b48354b3e2f0dd7f2dd7a25a80e5a125d6e4a2d": {
       "title": "Eindejaarsshow Alkmaar met een dag vertraging alsnog van start gegaan",
@@ -103930,7 +103929,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 20 oktober 2026 · agendapunt 2.7 Scholenfusie Stedelijk Dalton College Alkmaar en OSG Willem Blaeu (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "23c037ffea0c897a2237f6228e7a36686922fd81712134e48d711130dabb6b63",
-      "content_checked": "2026-12-26T14:32:16+00:00",
+      "content_checked": "2027-01-02T15:02:17+00:00",
       "kw_sig": "4f53cda18c2b|23c037ffea0c897a2237f6228e7a36686922fd81712134e48d711130dabb6b63|Bijlage 1b. Brief SOVON aan gemeenteraad 1-10-2026 fusie|B&W Openbare besluiten college dinsdag 20 oktober 2026 · agendapunt 2.7 Scholenfusie Stedelijk Dalton College Alkmaar en OSG Willem Blaeu (Marco Wiesehahn-Vrijman)"
     },
     "60aa8fe255726c992d995c372d2be731bc0d2a62a26c6c021988e27a15da8abb": {
@@ -103960,7 +103959,7 @@
       "excerpt": "B&W Openbare besluiten college dinsdag 20 oktober 2026 · agendapunt 2.7 Scholenfusie Stedelijk Dalton College Alkmaar en OSG Willem Blaeu (Marco Wiesehahn-Vrijman)",
       "missing_count": 0,
       "text_hash": "ffe3e0e0c176e8cba9ea041e8d9672c1a7ea9de5a0e665d28b724cde3b139de3",
-      "content_checked": "2026-12-26T14:32:19+00:00",
+      "content_checked": "2027-01-02T15:02:20+00:00",
       "kw_sig": "4f53cda18c2b|ffe3e0e0c176e8cba9ea041e8d9672c1a7ea9de5a0e665d28b724cde3b139de3|Bijlage 2. FER - Stedelijk Dalton College Alkmaar en OSG Willem Blaeu|B&W Openbare besluiten college dinsdag 20 oktober 2026 · agendapunt 2.7 Scholenfusie Stedelijk Dalton College Alkmaar en OSG Willem Blaeu (Marco Wiesehahn-Vrijman)"
     },
     "671811b6688de04dbb9b640c364a183205c8bb7077ed59bdb83d2d21b903acdd": {
@@ -257128,14 +257127,14 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-02T14:30:48+00:00",
+        "checked": "2027-01-02T15:00:56+00:00",
         "ok": true,
         "count": 379,
         "new": 0,
         "note": "Laatste 30 dagen: 379 van 379 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2027-01-02T14:31:06+00:00",
+        "checked": "2027-01-02T15:01:13+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -257143,7 +257142,7 @@
         "note": "10 van 14 vergaderingen in venster bijgewerkt; 1125 documenten bekend. Dekking: vergaderingen van 2026-11-03 t/m 2027-02-16 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2027-01-02T14:31:07+00:00",
+        "checked": "2027-01-02T15:01:14+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -257151,38 +257150,38 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2027-01-02T14:31:08+00:00",
+        "checked": "2027-01-02T15:01:15+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2027-01-02T14:32:08+00:00",
+        "checked": "2027-01-02T15:02:15+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2027-01-02T14:32:08+00:00",
+        "checked": "2027-01-02T15:02:15+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2027-01-02T14:32:56+00:00",
-        "ok": false,
-        "count": 48,
-        "errors": 2,
-        "note": "48 documenten gecontroleerd (44 pdf), 961 gevolgd (alle gemeenten), 2 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
+        "checked": "2027-01-02T15:02:23+00:00",
+        "ok": true,
+        "count": 5,
+        "errors": 0,
+        "note": "5 documenten gecontroleerd (2 pdf), 961 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2027-01-02T14:32:56+00:00",
+        "checked": "2027-01-02T15:02:23+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2027-01-02T14:32:56+00:00",
+        "checked": "2027-01-02T15:02:23+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -257784,7 +257783,7 @@
         "documents": 69
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2027-01-02T14:30:48+00:00",
+        "checked": "2027-01-02T15:00:56+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -257792,7 +257791,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2027-01-02T14:30:48+00:00",
+        "checked": "2027-01-02T15:00:56+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -257800,7 +257799,7 @@
         "documents": 41
       },
       "bd0b6951-d6cf-4609-9cf9-810712dbd67d": {
-        "checked": "2027-01-02T14:30:48+00:00",
+        "checked": "2027-01-02T15:00:56+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-10",
@@ -257808,7 +257807,7 @@
         "documents": 1
       },
       "d8a8b9b0-d4f7-4b40-bd69-8939700e04b6": {
-        "checked": "2027-01-02T14:30:48+00:00",
+        "checked": "2027-01-02T15:00:56+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-10",
@@ -257816,7 +257815,7 @@
         "documents": 43
       },
       "250bb8c3-b2a9-4eda-b56e-44f612becf26": {
-        "checked": "2027-01-02T14:30:48+00:00",
+        "checked": "2027-01-02T15:00:56+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-17",
@@ -257824,7 +257823,7 @@
         "documents": 1
       },
       "983827f6-8833-455c-80d9-c880a2263c1b": {
-        "checked": "2027-01-02T14:30:48+00:00",
+        "checked": "2027-01-02T15:00:56+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-17",
@@ -257832,7 +257831,7 @@
         "documents": 40
       },
       "27f30b34-b856-4ee3-ab56-d1a4c3a9d4f3": {
-        "checked": "2027-01-02T14:00:58+00:00",
+        "checked": "2027-01-02T15:00:56+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-24",
@@ -257848,7 +257847,7 @@
         "documents": 70
       },
       "5d972321-133b-47e6-b996-a042578567e5": {
-        "checked": "2027-01-02T14:00:58+00:00",
+        "checked": "2027-01-02T15:00:56+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-01",
@@ -257856,7 +257855,7 @@
         "documents": 1
       },
       "ca29ba7d-e204-4036-8f78-fe5b960f2f4e": {
-        "checked": "2027-01-02T14:00:58+00:00",
+        "checked": "2027-01-02T15:00:56+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-01",
@@ -257888,7 +257887,7 @@
         "documents": 1
       },
       "8b1fddbe-318c-4421-9ddb-d1c8baaa3a16": {
-        "checked": "2027-01-02T14:00:58+00:00",
+        "checked": "2027-01-02T15:00:56+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-15",
@@ -257897,7 +257896,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2027-01-02T14:30:52+00:00"
+      "alkmaar": "2027-01-02T15:00:59+00:00"
     },
     "reports": {
       "alkmaar": {
