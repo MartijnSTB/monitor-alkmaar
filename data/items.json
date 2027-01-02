@@ -3,6 +3,222 @@
     "alkmaar"
   ],
   "items": {
+    "1024596ea128035859cf7edd05ae76d47f15106852ae44ee3584490846417197": {
+      "title": "Actie om katten gratis te castreren of steriliseren krijgt vervolg",
+      "url": "https://www.alkmaar.nl/nieuws/actie-om-katten-gratis-te-castreren-of-steriliseren-krijgt-vervolg/",
+      "source": "Nieuws",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-21T08:31:27+00:00",
+      "updated": "2027-01-02T00:32:43+00:00",
+      "last_change": "2027-01-02T00:32:43+00:00",
+      "hash": "",
+      "revisions": 7,
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum",
+      "publication_date": "2026-12-21",
+      "last_seen": "2027-01-02",
+      "published_at": "2026-12-21T10:18+01:00",
+      "published_at_source": "RSS-feed",
+      "excerpt": "Vanaf 21 december kunnen inwoners met een laag inkomen en een Alkmaarpas op naam opnieuw gebruikmaken van de mogelijkheid om op naam, gratis hun kat laten castreren of steriliseren. Na een succesvolle eerste editie zet de gemeente de actie voort om ongewenste nestjes en dierenleed te voorkomen. In totaal kunnen 150 katten worden geholpen.",
+      "missing_count": 0,
+      "text_hash": "200e9b7dc9961fca4336e670ec32b8ca74ea282c82a15d9832d31f63b22d03c0",
+      "content_checked": "2027-01-02T00:32:43+00:00",
+      "kw_sig": "4f53cda18c2b|200e9b7dc9961fca4336e670ec32b8ca74ea282c82a15d9832d31f63b22d03c0|Actie om katten gratis te castreren of steriliseren krijgt vervolg|Vanaf 21 december kunnen inwoners met een laag inkomen en een Alkmaarpas op naam opnieuw gebruikmaken van de mogelijkheid om op naam, gratis hun kat laten castreren of steriliseren. Na een succesvolle eerste editie zet de gemeente de actie voort om ongewenste nestjes en dierenleed te voorkomen. In totaal kunnen 150 katten worden geholpen.",
+      "changes": [
+        {
+          "at": "2026-12-22T10:32:46+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Feestdagen: aangepaste openingstijden en afvalinzameling",
+            "22 december 2026"
+          ],
+          "removed": [
+            "Tentoonstelling Samen Onbeperkt Vooruit op de Paardenmarkt",
+            "19 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-23T11:33:20+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "8 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden tijdens de feestdagen",
+            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
+            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-29T14:32:42+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "8 zin(nen) toegevoegd of aangepast, 9 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden en mogelijke vertraging bij betalingen",
+            "Op donderdag 31 december sluiten wij om 16.00 uur.",
+            "Op vrijdag 1 januari is het Stadskantoor gesloten."
+          ],
+          "removed": [
+            "Aangepaste openingstijden tijdens de feestdagen",
+            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
+            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
+          ]
+        },
+        {
+          "at": "2026-12-30T16:02:21+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Het is niet bekend wanneer de storing is opgelost."
+          ],
+          "removed": [
+            "Het is nog niet bekend wanneer de storing is opgelost."
+          ]
+        },
+        {
+          "at": "2026-12-31T23:02:19+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Eindejaarsshows in centrum Alkmaar verplaatst naar 1 januari",
+            "31 december 2026"
+          ],
+          "removed": [
+            "Groen licht voor bouw 350 woningen in Stompetoren-West",
+            "3 december 2026"
+          ]
+        },
+        {
+          "at": "2027-01-02T00:32:43+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Aangepaste openingstijden en mogelijke vertraging bij betalingen",
+            "Op donderdag 31 december sluiten wij om 16.00 uur.",
+            "Op vrijdag 1 januari is het Stadskantoor gesloten."
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "eb5d694f2a4aa77986fdfa3cf37a9c5cc753ee1033be4117d3613a1ed3925054": {
+      "title": "Feestdagen: aangepaste openingstijden en afvalinzameling",
+      "url": "https://www.alkmaar.nl/nieuws/feestdagen-aangepaste-openingstijden-en-afvalinzameling/",
+      "source": "Nieuws",
+      "gemeente": "alkmaar",
+      "first_seen": "2026-12-22T09:31:28+00:00",
+      "updated": "2027-01-02T00:32:42+00:00",
+      "last_change": "2027-01-02T00:32:42+00:00",
+      "hash": "",
+      "revisions": 7,
+      "doc_date": "2026-12-22",
+      "doc_date_label": "publicatiedatum",
+      "publication_date": "2026-12-22",
+      "last_seen": "2027-01-02",
+      "published_at": "2026-12-22T11:18+01:00",
+      "published_at_source": "RSS-feed",
+      "excerpt": "Tijdens de feestdagen gelden andere openingstijden voor het Stadskantoor en Stadswerk072. Ook haalt HVC op sommige dagen het afval op...",
+      "missing_count": 0,
+      "text_hash": "5cacf48b2bf35eab83c14170cb5707d878b40d65fd682552f88d0964b9b9d7df",
+      "content_checked": "2027-01-02T00:32:42+00:00",
+      "kw_sig": "4f53cda18c2b|5cacf48b2bf35eab83c14170cb5707d878b40d65fd682552f88d0964b9b9d7df|Feestdagen: aangepaste openingstijden en afvalinzameling|Tijdens de feestdagen gelden andere openingstijden voor het Stadskantoor en Stadswerk072. Ook haalt HVC op sommige dagen het afval op...",
+      "changes": [
+        {
+          "at": "2026-12-22T15:33:39+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Openingstijden Stadskantoor en Stadswerk072"
+          ],
+          "removed": [
+            "Openingstijden gemeentehuis en Stadswerk072"
+          ]
+        },
+        {
+          "at": "2026-12-23T16:32:28+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "8 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden tijdens de feestdagen",
+            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
+            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-29T14:32:41+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "8 zin(nen) toegevoegd of aangepast, 9 verwijderd of vervangen",
+          "added": [
+            "Aangepaste openingstijden en mogelijke vertraging bij betalingen",
+            "Op donderdag 31 december sluiten wij om 16.00 uur.",
+            "Op vrijdag 1 januari is het Stadskantoor gesloten."
+          ],
+          "removed": [
+            "Aangepaste openingstijden tijdens de feestdagen",
+            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
+            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
+          ]
+        },
+        {
+          "at": "2026-12-30T16:02:20+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Het is niet bekend wanneer de storing is opgelost."
+          ],
+          "removed": [
+            "Het is nog niet bekend wanneer de storing is opgelost."
+          ]
+        },
+        {
+          "at": "2026-12-31T23:02:18+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Eindejaarsshows in centrum Alkmaar verplaatst naar 1 januari",
+            "31 december 2026"
+          ],
+          "removed": [
+            "Groen licht voor bouw 350 woningen in Stompetoren-West",
+            "3 december 2026"
+          ]
+        },
+        {
+          "at": "2027-01-02T00:32:42+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Aangepaste openingstijden en mogelijke vertraging bij betalingen",
+            "Op donderdag 31 december sluiten wij om 16.00 uur.",
+            "Op vrijdag 1 januari is het Stadskantoor gesloten."
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "a50e056a8fd7eb2171b85a70832e58b6f38927647e2b8f410fb34c7fca34cdfb": {
+      "title": "Alkmaar 2026: rustiger jaarwisseling met minder vuurwerk en minder overlast",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQVo5Z0ZQN29DRFhTeXRwdVBzY1A4dlgxc2kyODI3dVM1bnNySVc1NTc2Ym5WZzJhVVN0WnlKZ3lVd29oc042RjFwd2Z2VGdkNU1rVDBITGRhWEJyVzlHMVo4MVBLcElYcWtKZ3NyN3JBSU53ajIyaGNGNmtteXZ1QlN5X0xBazcwZEUzT25xa1JyTWpFRW9KS0tjTXNmZGc?oc=5",
+      "source": "In de media",
+      "gemeente": "alkmaar",
+      "first_seen": "2027-01-02T00:32:37+00:00",
+      "updated": "2027-01-02T00:32:37+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Head Topics",
+      "media_match": "kop",
+      "last_seen": "2027-01-02",
+      "doc_date": "2027-01-01",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2027-01-01T23:09+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Alkmaar 2026: rustiger jaarwisseling met minder vuurwerk en minder overlast|"
+    },
     "c814400d693fe0020edeab5288074c5ed6fe49179a4a1315e785587db31a92a8": {
       "title": "UITagenda: Activiteiten op 31 december 2027 in Alkmaar - Pagina 3",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iQUl6aGVQTDNDa0dydnVfRFBuZlpvNDNtemlWSThYU0pVeFJCUEFmQ0g1V0d5aFNJTkxidW5Ucnloc3AycGlpYmNmTXFVa2p4MkRuVG94UG1iVUpjbFR1ZW5SeDlBSmw2bDNCRnYzdy1RUQ?oc=5",
@@ -56,7 +272,7 @@
       "doc_date": "2026-12-31",
       "doc_date_label": "publicatiedatum",
       "publication_date": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "published_at": "2026-12-31T15:46+01:00",
       "published_at_source": "RSS-feed",
       "excerpt": "De eindejaarsshows aan de Noorderkade in Alkmaar gaan vanavond (31 december) niet door. Door de verwachte harde wind kunnen de...",
@@ -112,7 +328,7 @@
       "doc_date": "2026-12-29",
       "doc_date_label": "publicatiedatum",
       "publication_date": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "published_at": "2026-12-29T10:41+01:00",
       "published_at_source": "RSS-feed",
       "excerpt": "Van 4 tot en met 19 januari 2027 haalt HVC de kerstbomen op in de gemeente Alkmaar. HVC komt twee...",
@@ -2298,7 +2514,7 @@
       "doc_date": "2026-12-03",
       "doc_date_label": "publicatiedatum",
       "publication_date": "2026-12-03",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "published_at": "2026-12-03T10:36+01:00",
       "published_at_source": "RSS-feed",
       "excerpt": "Ook in de Alkmaarse dorpen is de behoefte aan extra woningen groot. Nieuwe woningen zorgen ervoor dat de dorpen leefbaar...",
@@ -2559,7 +2775,7 @@
       "doc_date": "2026-11-19",
       "doc_date_label": "publicatiedatum",
       "publication_date": "2026-11-19",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "published_at": "2026-11-19T12:40+01:00",
       "published_at_source": "RSS-feed",
       "excerpt": "Hoe is het om te leven met een beperking? En welke uitdagingen kom je tegen in het dagelijks leven? Op...",
@@ -2855,182 +3071,6 @@
       "published_at": "2026-12-31T15:46+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Eindejaarsshows Alkmaar verplaatst naar nieuwjaarsdag vanwege onstuimig weer|"
-    },
-    "1024596ea128035859cf7edd05ae76d47f15106852ae44ee3584490846417197": {
-      "title": "Actie om katten gratis te castreren of steriliseren krijgt vervolg",
-      "url": "https://www.alkmaar.nl/nieuws/actie-om-katten-gratis-te-castreren-of-steriliseren-krijgt-vervolg/",
-      "source": "Nieuws",
-      "gemeente": "alkmaar",
-      "first_seen": "2026-12-21T08:31:27+00:00",
-      "updated": "2026-12-31T23:02:19+00:00",
-      "last_change": "2026-12-31T23:02:19+00:00",
-      "hash": "",
-      "revisions": 6,
-      "doc_date": "2026-12-21",
-      "doc_date_label": "publicatiedatum",
-      "publication_date": "2026-12-21",
-      "last_seen": "2027-01-01",
-      "published_at": "2026-12-21T10:18+01:00",
-      "published_at_source": "RSS-feed",
-      "excerpt": "Vanaf 21 december kunnen inwoners met een laag inkomen en een Alkmaarpas op naam opnieuw gebruikmaken van de mogelijkheid om op naam, gratis hun kat laten castreren of steriliseren. Na een succesvolle eerste editie zet de gemeente de actie voort om ongewenste nestjes en dierenleed te voorkomen. In totaal kunnen 150 katten worden geholpen.",
-      "missing_count": 0,
-      "text_hash": "f2930323e532818a0743bb8c8ce853b4213a64b234b9d7afecc324c679bc87f2",
-      "content_checked": "2027-01-01T17:36:03+00:00",
-      "kw_sig": "4f53cda18c2b|f2930323e532818a0743bb8c8ce853b4213a64b234b9d7afecc324c679bc87f2|Actie om katten gratis te castreren of steriliseren krijgt vervolg|Vanaf 21 december kunnen inwoners met een laag inkomen en een Alkmaarpas op naam opnieuw gebruikmaken van de mogelijkheid om op naam, gratis hun kat laten castreren of steriliseren. Na een succesvolle eerste editie zet de gemeente de actie voort om ongewenste nestjes en dierenleed te voorkomen. In totaal kunnen 150 katten worden geholpen.",
-      "changes": [
-        {
-          "at": "2026-12-22T10:32:46+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Feestdagen: aangepaste openingstijden en afvalinzameling",
-            "22 december 2026"
-          ],
-          "removed": [
-            "Tentoonstelling Samen Onbeperkt Vooruit op de Paardenmarkt",
-            "19 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-23T11:33:20+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "8 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Aangepaste openingstijden tijdens de feestdagen",
-            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
-            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-12-29T14:32:42+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "8 zin(nen) toegevoegd of aangepast, 9 verwijderd of vervangen",
-          "added": [
-            "Aangepaste openingstijden en mogelijke vertraging bij betalingen",
-            "Op donderdag 31 december sluiten wij om 16.00 uur.",
-            "Op vrijdag 1 januari is het Stadskantoor gesloten."
-          ],
-          "removed": [
-            "Aangepaste openingstijden tijdens de feestdagen",
-            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
-            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
-          ]
-        },
-        {
-          "at": "2026-12-30T16:02:21+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
-          "added": [
-            "Het is niet bekend wanneer de storing is opgelost."
-          ],
-          "removed": [
-            "Het is nog niet bekend wanneer de storing is opgelost."
-          ]
-        },
-        {
-          "at": "2026-12-31T23:02:19+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Eindejaarsshows in centrum Alkmaar verplaatst naar 1 januari",
-            "31 december 2026"
-          ],
-          "removed": [
-            "Groen licht voor bouw 350 woningen in Stompetoren-West",
-            "3 december 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd",
-      "content_error": "HTTPSConnectionPool(host='www.alkmaar.nl', port=443): Max retries exceeded with url: /nieuws/actie-om-katten-gratis-te-c"
-    },
-    "eb5d694f2a4aa77986fdfa3cf37a9c5cc753ee1033be4117d3613a1ed3925054": {
-      "title": "Feestdagen: aangepaste openingstijden en afvalinzameling",
-      "url": "https://www.alkmaar.nl/nieuws/feestdagen-aangepaste-openingstijden-en-afvalinzameling/",
-      "source": "Nieuws",
-      "gemeente": "alkmaar",
-      "first_seen": "2026-12-22T09:31:28+00:00",
-      "updated": "2026-12-31T23:02:18+00:00",
-      "last_change": "2026-12-31T23:02:18+00:00",
-      "hash": "",
-      "revisions": 6,
-      "doc_date": "2026-12-22",
-      "doc_date_label": "publicatiedatum",
-      "publication_date": "2026-12-22",
-      "last_seen": "2027-01-01",
-      "published_at": "2026-12-22T11:18+01:00",
-      "published_at_source": "RSS-feed",
-      "excerpt": "Tijdens de feestdagen gelden andere openingstijden voor het Stadskantoor en Stadswerk072. Ook haalt HVC op sommige dagen het afval op...",
-      "missing_count": 0,
-      "text_hash": "30cf75d679b86880e95a0d43c2048f9276048fd11b2610d1be8fef66e228c5fd",
-      "content_checked": "2027-01-01T17:34:32+00:00",
-      "kw_sig": "4f53cda18c2b|30cf75d679b86880e95a0d43c2048f9276048fd11b2610d1be8fef66e228c5fd|Feestdagen: aangepaste openingstijden en afvalinzameling|Tijdens de feestdagen gelden andere openingstijden voor het Stadskantoor en Stadswerk072. Ook haalt HVC op sommige dagen het afval op...",
-      "changes": [
-        {
-          "at": "2026-12-22T15:33:39+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
-          "added": [
-            "Openingstijden Stadskantoor en Stadswerk072"
-          ],
-          "removed": [
-            "Openingstijden gemeentehuis en Stadswerk072"
-          ]
-        },
-        {
-          "at": "2026-12-23T16:32:28+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "8 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Aangepaste openingstijden tijdens de feestdagen",
-            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
-            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-12-29T14:32:41+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "8 zin(nen) toegevoegd of aangepast, 9 verwijderd of vervangen",
-          "added": [
-            "Aangepaste openingstijden en mogelijke vertraging bij betalingen",
-            "Op donderdag 31 december sluiten wij om 16.00 uur.",
-            "Op vrijdag 1 januari is het Stadskantoor gesloten."
-          ],
-          "removed": [
-            "Aangepaste openingstijden tijdens de feestdagen",
-            "Rond de feestdagen hebben wij andere openingstijden dan normaal.",
-            "Op 24 december 2026 en 31 december 2026 sluiten wij om 16.00 uur."
-          ]
-        },
-        {
-          "at": "2026-12-30T16:02:20+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
-          "added": [
-            "Het is niet bekend wanneer de storing is opgelost."
-          ],
-          "removed": [
-            "Het is nog niet bekend wanneer de storing is opgelost."
-          ]
-        },
-        {
-          "at": "2026-12-31T23:02:18+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Eindejaarsshows in centrum Alkmaar verplaatst naar 1 januari",
-            "31 december 2026"
-          ],
-          "removed": [
-            "Groen licht voor bouw 350 woningen in Stompetoren-West",
-            "3 december 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd",
-      "content_error": "HTTPSConnectionPool(host='www.alkmaar.nl', port=443): Max retries exceeded with url: /nieuws/feestdagen-aangepaste-openi"
     },
     "c7c5c16674bb3b91683ebe1b559a0bd708ef65d2a9838d5493e91b3b04aa8e48": {
       "title": "De eindejaarsschow van Alkmaar komt niet op oudjaarsdag. Spektakel met vuurwerk en lasers wordt een dag verplaatst vanwege wind",
@@ -4286,7 +4326,7 @@
       "doc_date": "2026-11-21",
       "doc_date_label": "publicatiedatum",
       "publication_date": "2026-11-21",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "published_at": "2026-11-21T11:00+01:00",
       "published_at_source": "RSS-feed",
       "excerpt": "Burgemeester Anja Schouten wijst de Hekelstraat tijdelijk aan als veiligheidsrisicogebied. Dit gebeurt vanwege meerdere ernstige incidenten met vuurwapens. De maatregel...",
@@ -4593,7 +4633,7 @@
       "doc_date": "2026-11-19",
       "doc_date_label": "publicatiedatum",
       "publication_date": "2026-11-19",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "published_at": "2026-11-19T16:54+01:00",
       "published_at_source": "RSS-feed",
       "excerpt": "De 44 gemeenten in Noord-Holland en de provincie hebben op 18 november het Energiebesparingsakkoord 2027–2030 ondertekend. Ook wethouder Odile Rasch tekende het akkoord namens gemeente Alkmaar. De 44 gemeenten willen samen zorgen dat bedrijven en instellingen zich aan de energiebesparingsplicht houden. Dat is een wettelijke plicht om energie te besparen. De provincie geeft daarom € 4 miljoen extra",
@@ -4785,7 +4825,7 @@
       "doc_date": "2026-11-20",
       "doc_date_label": "publicatiedatum",
       "publication_date": "2026-11-20",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "published_at": "2026-11-20T15:15+01:00",
       "published_at_source": "RSS-feed",
       "excerpt": "Tegels eruit, planten erin! Deze herfst organiseren gemeente Alkmaar en Woonwaard buurtplantdagen in Overdie-Oost, De Hoef en Daalmeer-Zuidwest. Samen met...",
@@ -4872,7 +4912,7 @@
       "doc_date": "2026-11-30",
       "doc_date_label": "publicatiedatum",
       "publication_date": "2026-11-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "published_at": "2026-11-30T17:23+01:00",
       "published_at_source": "RSS-feed",
       "excerpt": "De leerlingen van de St. Matthiasschool in Overdie reageerden blij toen zij hoorden dat hun schoolplein een flinke opknapbeurt krijgt....",
@@ -30670,7 +30710,7 @@
       "kind": "vergadering",
       "doc_date": "2026-12-15",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "kw_sig": "4f53cda18c2b||B&W Agenda dinsdag 15 december 2026|"
     },
     "df87b9a9d929fde4ee51d139a31d6a962ff4cc4645d8c582a7e94fed13c18261": {
@@ -30696,7 +30736,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Agenda dinsdag 15 december 2026",
       "agendapunt": "Agenda collegevergadering van 15 december 2026",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Agenda dinsdag 15 december 2026 · agendapunt Agenda collegevergadering van 15 december 2026",
       "missing_count": 0,
       "text_hash": "720984af007a9d868b4940105c6ddf9e08a9705a75b2e23f1aae33f2a082ecb4",
@@ -35669,7 +35709,7 @@
       "kind": "vergadering",
       "doc_date": "2026-12-08",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "kw_sig": "4f53cda18c2b||B&W Openbare besluiten college dinsdag 8 december 2026|"
     },
     "9e3d83dcdf552fc4841786fbc29a74933a441fff9b9acde71280017ee443480c": {
@@ -35695,7 +35735,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "1 Besluitenlijst collegevergadering van 8 december 2026",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 1 Besluitenlijst collegevergadering van 8 december 2026",
       "missing_count": 0,
       "text_hash": "4300ecb6462cab091d90b8d70647a7b2d27748d73e954a646552560a190ae5de",
@@ -35725,7 +35765,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.1 Focusagenda Regio Alkmaar (Anja Schouten)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.1 Focusagenda Regio Alkmaar (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "c16bc7ed1b399ac2ad60f2b171afeb7889541e3316094f8a005ba2628465251e",
@@ -35755,7 +35795,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.1 Focusagenda Regio Alkmaar (Anja Schouten)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.1 Focusagenda Regio Alkmaar (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "f5913822f544304b9c6fe1b1df2643f37c7798a7ac268a657427459ee232dbd9",
@@ -35785,7 +35825,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.1 Focusagenda Regio Alkmaar (Anja Schouten)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.1 Focusagenda Regio Alkmaar (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "8af8d7033b2f52d4d94839c5d9c09cce55d9c9c54c02e5aa0db372c38110d083",
@@ -35815,7 +35855,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.1 Focusagenda Regio Alkmaar (Anja Schouten)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.1 Focusagenda Regio Alkmaar (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "f68f94df5ab5eea54ca7ef9396ef80dd5d9451e819e14b31da63f28b167ad341",
@@ -35845,7 +35885,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.2 Ontwerp aanvullend aanwijzingsbesluit losloopgebied voor honden in de gemeente Alkmaar, wijk Huiswaard n.a.v. Wijk aan zet (Odile Rasch)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.2 Ontwerp aanvullend aanwijzingsbesluit losloopgebied voor honden in de gemeente Alkmaar, wijk Huiswaard n.a.v. Wijk aan zet (Odile Rasch)",
       "missing_count": 0,
       "text_hash": "47ecbbe62b471ba64158113f406bccec5b1a1a82213b9caa32a4c32aed31d0db",
@@ -35875,7 +35915,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.2 Ontwerp aanvullend aanwijzingsbesluit losloopgebied voor honden in de gemeente Alkmaar, wijk Huiswaard n.a.v. Wijk aan zet (Odile Rasch)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.2 Ontwerp aanvullend aanwijzingsbesluit losloopgebied voor honden in de gemeente Alkmaar, wijk Huiswaard n.a.v. Wijk aan zet (Odile Rasch)",
       "missing_count": 0,
       "text_hash": "bbd9e604e7c56d669db7ad92e8caaa6efcfd39d10cf99c09ba8b4108e1980877",
@@ -35905,7 +35945,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.3 Regionale Agenda Mobiliteit Regio Alkmaar (Marius Wiegman)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.3 Regionale Agenda Mobiliteit Regio Alkmaar (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "56bbfa1cd6f146e6a3be78af00b67c43b88ac3e0cdfe2207c228461ee406134a",
@@ -35935,7 +35975,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.3 Regionale Agenda Mobiliteit Regio Alkmaar (Marius Wiegman)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.3 Regionale Agenda Mobiliteit Regio Alkmaar (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "c89f954d514adf8214fa32d5e6f87177d818ca955499d57f83ea223248f44b80",
@@ -35965,7 +36005,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.3 Regionale Agenda Mobiliteit Regio Alkmaar (Marius Wiegman)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.3 Regionale Agenda Mobiliteit Regio Alkmaar (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "5e8e862f7de41404e05028251897d390d5867db9fdd32535faca8e5cf9c92a46",
@@ -35995,7 +36035,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.4 Tweede voortgangsrapportage toekomst sportcentrum Hoornse Vaart (Marius Wiegman)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.4 Tweede voortgangsrapportage toekomst sportcentrum Hoornse Vaart (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "acce57aadae27aedbbd7c8e2fb4dd885c32fd250b9cb012c86c0cf9571d4f8a4",
@@ -36025,7 +36065,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.4 Tweede voortgangsrapportage toekomst sportcentrum Hoornse Vaart (Marius Wiegman)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.4 Tweede voortgangsrapportage toekomst sportcentrum Hoornse Vaart (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "c8398910dc36a05d7d94cd562a26ffa6d99c3e682ea4772bc58e4061d6e0d894",
@@ -36055,7 +36095,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.4 Tweede voortgangsrapportage toekomst sportcentrum Hoornse Vaart (Marius Wiegman)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.4 Tweede voortgangsrapportage toekomst sportcentrum Hoornse Vaart (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "49cc76edc1bf7df8f547edccf30fbe7d118988765f5f072cbe28c7cf1505c8d8",
@@ -36085,7 +36125,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "a804e8f9e209a6e7711817f3b1eb1dae538bf3c21acaa3b71160ffa9c74d543c",
@@ -36115,7 +36155,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "39c46d3dd6f807b90d8a1373ff30bbd66e997853e20d280b545e5d7db5a06c66",
@@ -36145,7 +36185,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "9eb162597281a596ff081cb53e1ed17672b5ab43808f60000a2c8f31160c8a87",
@@ -36175,7 +36215,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "ae2dc04018be920c0caaed34c857e9ba6e6a56332777ccf79819bf8933b0f442",
@@ -36205,7 +36245,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "58a9a399f5b708cacc6f6907ec933fe9694e53763e7eb403652af65d140950bf",
@@ -36235,7 +36275,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "c75dbc193c9b3f4f4135701df906c210063d0f569ea83d141f15570780fb3994",
@@ -36265,7 +36305,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.5 Impuls armoedebeleid 2027 (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "fcd3ca0bf332bb4cd66ea00245b10c8085ca42e2e606084365a70485e45dabb5",
@@ -36295,7 +36335,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.6 Indienstname Jeugdexperts gemeentelijke toegang (Tineke Bouchier)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.6 Indienstname Jeugdexperts gemeentelijke toegang (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "191ee6ab10d079ef1faf1f63ae969d0ad131a5ba7f98ac83210e173765078d09",
@@ -36325,7 +36365,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.6 Indienstname Jeugdexperts gemeentelijke toegang (Tineke Bouchier)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.6 Indienstname Jeugdexperts gemeentelijke toegang (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "36a3603a0f80bb91440fb6feeaf3ba2ead1b7ccac1399d5d68b4fc7d1ab9e5dd",
@@ -36355,7 +36395,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "2.6 Indienstname Jeugdexperts gemeentelijke toegang (Tineke Bouchier)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 2.6 Indienstname Jeugdexperts gemeentelijke toegang (Tineke Bouchier)",
       "missing_count": 0,
       "text_hash": "f8fd89a50752a6b4f61ecfd3ced92565dee00349c312a6b76e813f13e6dcb49b",
@@ -36385,7 +36425,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.1 Beantwoording raadsvragen van PRO over Wie wil slapen moet soms wildslapen (Anja Schouten)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.1 Beantwoording raadsvragen van PRO over Wie wil slapen moet soms wildslapen (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "79a3ecf18c11835feb6c5213fe8cf96d08038cb99709abd5eaa408f4d7ed9f05",
@@ -36415,7 +36455,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.1 Beantwoording raadsvragen van PRO over Wie wil slapen moet soms wildslapen (Anja Schouten)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.1 Beantwoording raadsvragen van PRO over Wie wil slapen moet soms wildslapen (Anja Schouten)",
       "missing_count": 0,
       "text_hash": "dad2599f3f5619db511f1a282e70b74a80b6dc51060ce0555331d0af4dc70f95",
@@ -36445,7 +36485,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.2 Beantwoording raadsvragen van PRO over Herhuisvesting van Alkmaarse kinderen en hun ouders (Gijsbert van Iterson Scholten)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.2 Beantwoording raadsvragen van PRO over Herhuisvesting van Alkmaarse kinderen en hun ouders (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "1c353cd4e84b04a891edd1139726f674e7c14649d7b95a68557a133c3d19ad37",
@@ -36475,7 +36515,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.2 Beantwoording raadsvragen van PRO over Herhuisvesting van Alkmaarse kinderen en hun ouders (Gijsbert van Iterson Scholten)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.2 Beantwoording raadsvragen van PRO over Herhuisvesting van Alkmaarse kinderen en hun ouders (Gijsbert van Iterson Scholten)",
       "missing_count": 0,
       "text_hash": "ffe1bb19b692d10417c79789abf99ba4654098243acc1c4a3ccdae924716caa9",
@@ -36505,7 +36545,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.3 Beantwoording raadsvragen van VVD over Ondergrondse containers Vroonermeer-Noord (Odile Rasch)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.3 Beantwoording raadsvragen van VVD over Ondergrondse containers Vroonermeer-Noord (Odile Rasch)",
       "missing_count": 0,
       "text_hash": "56a31c86fc053379f3d4956883efced15049f136f44dd1341a336c94ca0126cc",
@@ -36535,7 +36575,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.3 Beantwoording raadsvragen van VVD over Ondergrondse containers Vroonermeer-Noord (Odile Rasch)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.3 Beantwoording raadsvragen van VVD over Ondergrondse containers Vroonermeer-Noord (Odile Rasch)",
       "missing_count": 0,
       "text_hash": "5363688eded00310cc745652ca1832257b847b0d5082c4675e9c8142343d3335",
@@ -36565,7 +36605,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.4 Beantwoording raadsvragen van PRO over Financiering grote dorpsinitiatieven (Marius Wiegman)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.4 Beantwoording raadsvragen van PRO over Financiering grote dorpsinitiatieven (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "103ebd30b39acf1426359e1bf3651d7373c8dfb6c99808259544ecc0845e64e2",
@@ -36595,7 +36635,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.4 Beantwoording raadsvragen van PRO over Financiering grote dorpsinitiatieven (Marius Wiegman)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.4 Beantwoording raadsvragen van PRO over Financiering grote dorpsinitiatieven (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "d294c2f2139a348dcda5ef2c4ad9338f1b79df903cddb8e476d5e1c153110a8b",
@@ -36625,7 +36665,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.5 Beantwoording raadsvragen van BAS over Laat het Sinterklaasfeest met rust (Marius Wiegman)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.5 Beantwoording raadsvragen van BAS over Laat het Sinterklaasfeest met rust (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "041f97e799f12ee6db2bf987da8647c839efb7595883f5dbd16762137d9c4022",
@@ -36655,7 +36695,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.5 Beantwoording raadsvragen van BAS over Laat het Sinterklaasfeest met rust (Marius Wiegman)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.5 Beantwoording raadsvragen van BAS over Laat het Sinterklaasfeest met rust (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "2658f88faaa1e84536bc881a992901a6d6c7bdd67a45bc72065f4be082944e66",
@@ -36685,7 +36725,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.6 Beantwoording raadsvragen van OPA over Rotgeschrokken over detailhandel bij AZ (Marius Wiegman)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.6 Beantwoording raadsvragen van OPA over Rotgeschrokken over detailhandel bij AZ (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "89dd9719cbc13123cc0ea79aabd0c324f75444367c2fa7672e1647e87a86509c",
@@ -36715,7 +36755,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.6 Beantwoording raadsvragen van OPA over Rotgeschrokken over detailhandel bij AZ (Marius Wiegman)",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.6 Beantwoording raadsvragen van OPA over Rotgeschrokken over detailhandel bij AZ (Marius Wiegman)",
       "missing_count": 0,
       "text_hash": "709a71c443f47d02a646af7791145c75b6d5a2ce7e79b14f86cafbef6160d499",
@@ -36745,7 +36785,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.7 Raadsinformatiebrief Nieuwjaarsreceptie Alkmaar 2027",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.7 Raadsinformatiebrief Nieuwjaarsreceptie Alkmaar 2027",
       "missing_count": 0,
       "text_hash": "ed01750f2d134244b0b3a8e3d71f66d7308816e00c03efaf971cfec11d79a514",
@@ -36775,7 +36815,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.8 Raadsinformatiebrief Afronding inkooptraject Wmo Begeleiding, Beschermd wonen en Beschermd thuis",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.8 Raadsinformatiebrief Afronding inkooptraject Wmo Begeleiding, Beschermd wonen en Beschermd thuis",
       "missing_count": 0,
       "text_hash": "960838d27afd1eac5cbd73cf209059f25c7e109b4141f205d3cdd458e4a82e25",
@@ -36805,7 +36845,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.9 Raadsinformatiebrief Bereikbaarheid en verkeersmaatregelen uitvoeringsfase Stationsgebied Alkmaar Noord 2026–2030",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.9 Raadsinformatiebrief Bereikbaarheid en verkeersmaatregelen uitvoeringsfase Stationsgebied Alkmaar Noord 2026–2030",
       "missing_count": 0,
       "text_hash": "77ba94a33c541d7e13c41ac6438bf1a9f840faae1d08f14f177b2c2abb88f2ff",
@@ -36835,7 +36875,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.10 Raadsinformatiebrief Alkmaarse Markten vanaf 2027",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.10 Raadsinformatiebrief Alkmaarse Markten vanaf 2027",
       "missing_count": 0,
       "text_hash": "d4d1de94072559c5a203efcef7d2b73b3de25e8b4c3abb6222bee015efc33e76",
@@ -36865,7 +36905,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "3.11 Raadsinformatiebrief Stand van zaken overleg Lichtjesavond",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 3.11 Raadsinformatiebrief Stand van zaken overleg Lichtjesavond",
       "missing_count": 0,
       "text_hash": "f180230e9d6c4d03b692891fd2ee6309bfdb027d34c882a1c3bafbffd03e00fb",
@@ -36895,7 +36935,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "4.1 Raadsinformatiebrief Bewonersbrief meetingpoint AZ-SK Sturm Graz",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 4.1 Raadsinformatiebrief Bewonersbrief meetingpoint AZ-SK Sturm Graz",
       "missing_count": 0,
       "text_hash": "8a02cbd23932008f052fe7307dc52716d90f9a9ed90103f7c8096b18d8f32844",
@@ -36925,7 +36965,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "4.1 Raadsinformatiebrief Bewonersbrief meetingpoint AZ-SK Sturm Graz",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 4.1 Raadsinformatiebrief Bewonersbrief meetingpoint AZ-SK Sturm Graz",
       "missing_count": 0,
       "text_hash": "65935e26fa876ea05f4cb388a751b343c4382d41c624ed6dc2df8264979ad18c",
@@ -36955,7 +36995,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "4.2 Raadsinformatiebrief Langer groen licht vanaf N9",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 4.2 Raadsinformatiebrief Langer groen licht vanaf N9",
       "missing_count": 0,
       "text_hash": "180c85125e2e12b7ea1e640366281e37526a59b17616d290207f536b4dceac81",
@@ -36985,7 +37025,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "4.3 Raadsinformatiebrief Memo n.a.v. commissie Bestuur en Middelen 1 december 2026",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 4.3 Raadsinformatiebrief Memo n.a.v. commissie Bestuur en Middelen 1 december 2026",
       "missing_count": 0,
       "text_hash": "ff73c6c06785376455b661c76f3b1e06c152a5b8ac1869d6e1b877651e6afad4",
@@ -37015,7 +37055,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "4.4 Raadsinformatiebrief Vergroening Overdie",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 4.4 Raadsinformatiebrief Vergroening Overdie",
       "missing_count": 0,
       "text_hash": "ee8eca7c80b0bd89b311617998d2508c92ae8957b68e33432d70b48e756feab2",
@@ -37045,7 +37085,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "5.1 Besluitenlijst Gedeputeerde Staten Noord-Holland van 1 december 2026",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.1 Besluitenlijst Gedeputeerde Staten Noord-Holland van 1 december 2026",
       "missing_count": 0,
       "text_hash": "f4bcf247983fb02cbf9aa716f556be6a2f972d9928095e8ba82502f81dbdace8",
@@ -37075,7 +37115,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "5.2.1 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 2",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.2.1 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 2",
       "missing_count": 0,
       "text_hash": "d0474094ea14996b81c7e6e159e02744b1255809525b07acca4919b46ebccc95",
@@ -37105,7 +37145,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "5.2.1 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 2",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.2.1 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 2",
       "missing_count": 0,
       "file_hash": "groot|attachment; filename=\"Monitor en Voortgangsrapportage Circulaire Economie Noord-Holland 2026 en afdoening motie 42-2026.pdf\"; filename*=UTF-8''Monitor%20en%20Voortgangsrapportage%20Circulaire%20Economie%20Noord-Holland%202026%20en%20afdoening%20motie%2042-2026.pdf|2f439ec00a61f7aa411bed8c54596eb41cb6326f2818cec74a811417a7757c1e",
@@ -37135,7 +37175,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "5.2.2 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 3",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.2.2 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 3",
       "missing_count": 0,
       "text_hash": "cd99abe688f8cc5437245a9cd3427ffafd9f24e493ce4fe94677da2a124156c9",
@@ -37165,7 +37205,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "5.2.2 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 3",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.2.2 Opgevraagde stukken Besluitenlijst GS 24 november: besluit 3",
       "missing_count": 0,
       "text_hash": "4a691271e9a7fa1156d10446d79558369b573e0a6434261e0817220e2c585ee9",
@@ -37195,7 +37235,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Openbare besluiten college dinsdag 8 december 2026",
       "agendapunt": "5.3 VNG Lobbymemo",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.3 VNG Lobbymemo",
       "kw_sig": "4f53cda18c2b|78e6f401fbb27b4c7cc48042554684a2ca2ab71f218e68d79ac11b60ad645009|20261204 VNG Lobbymemo|B&W Openbare besluiten college dinsdag 8 december 2026 · agendapunt 5.3 VNG Lobbymemo",
       "missing_count": 0,
@@ -42068,7 +42108,7 @@
       "kind": "vergadering",
       "doc_date": "2026-12-08",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "kw_sig": "4f53cda18c2b||B&W Agenda dinsdag 8 december 2026|"
     },
     "31fc251cb40ea126d367fc1d16d931868423f1b860da361c7f7e2a1018d9f3e5": {
@@ -42094,7 +42134,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "B&W Agenda dinsdag 8 december 2026",
       "agendapunt": "Agenda collegevergadering van 8 december 2026",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "excerpt": "B&W Agenda dinsdag 8 december 2026 · agendapunt Agenda collegevergadering van 8 december 2026",
       "missing_count": 0,
       "text_hash": "6b1f880939b3b1d8d31fd4a69524362ca4b6da1a350bd9803a7e0922e318c5b2",
@@ -256763,61 +256803,63 @@
   "status": {
     "alkmaar": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-02T00:01:07+00:00",
+        "checked": "2027-01-02T00:30:50+00:00",
         "ok": true,
         "count": 379,
         "new": 0,
         "note": "Laatste 30 dagen: 379 van 379 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2027-01-02T00:01:21+00:00",
-        "ok": true,
-        "count": 10,
+        "checked": "2027-01-02T00:31:35+00:00",
+        "ok": false,
+        "count": 9,
         "new": 0,
-        "error": null,
-        "note": "10 van 14 vergaderingen in venster bijgewerkt; 1125 documenten bekend. Dekking: vergaderingen van 2026-11-03 t/m 2027-02-16 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
+        "error": "B&W Openbare besluiten college 2026-11-24: HTTPSConnectionPool(host='alkmaar.bestuurlijkeinformatie.nl'",
+        "note": "9 van 14 vergaderingen in venster bijgewerkt; 1125 documenten bekend. Dekking: vergaderingen van 2026-11-03 t/m 2027-02-16 (B&W Agenda, B&W Openbare besluiten college). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2027-01-02T00:01:23+00:00",
+        "checked": "2027-01-02T00:31:35+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
         "error": null,
-        "note": "Alle overzichten van het raadsportaal vanaf 2026-01-01 (Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
+        "note": "Overzichten van het raadsportaal (totaal in het portaal: Openbare besluitenlijsten B&W 0). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2027-01-02T00:02:53+00:00",
-        "ok": false,
-        "error": "HTTPSConnectionPool(host='www.alkmaar.nl', port=443): Max retries exceeded with url: /nieuws/feed (Caused by NewConnectionError(\"HTTPSConnection(host='www.alkmaar.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachabl"
+        "checked": "2027-01-02T00:31:37+00:00",
+        "ok": true,
+        "count": 10,
+        "new": 0,
+        "note": "RSS-feed van de gemeentesite: de 10 nieuwste berichten. Oudere berichten niet."
       },
       "Raadsinformatie (ORI)": {
-        "checked": "2027-01-02T00:02:54+00:00",
+        "checked": "2027-01-02T00:32:37+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='api.openraadsinformatie.nl', port=443): Max retries exceeded with url: /v1/elastic/ori_alkmaar_*/_search (Caused by NewConnectionError(\"HTTPSConnection(host='api.openraadsinformatie.nl', port=443): Failed to establish a new "
       },
       "In de media": {
-        "checked": "2027-01-02T00:02:58+00:00",
+        "checked": "2027-01-02T00:32:41+00:00",
         "ok": true,
-        "count": 67,
+        "count": 68,
         "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Alkmaar, De Rijp, Driehuizen, Graft, Grootschermer, Koedijk, Markenbinnen, Noordeinde, Oost-Graftdijk, Oterleek, Oudorp, Schermerhorn, Starnmeer, Stompetoren, Ursem, West-Graftdijk, Zuidschermer. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2027-01-02T00:04:23+00:00",
+        "checked": "2027-01-02T00:32:43+00:00",
         "ok": true,
-        "count": 50,
+        "count": 2,
         "errors": 0,
-        "note": "50 documenten gecontroleerd (50 pdf), 961 gevolgd (alle gemeenten), 2 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
+        "note": "2 documenten gecontroleerd (0 pdf), 961 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2027-01-02T00:04:23+00:00",
+        "checked": "2027-01-02T00:32:43+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2027-01-02T00:04:24+00:00",
+        "checked": "2027-01-02T00:32:43+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -257419,7 +257461,7 @@
         "documents": 69
       },
       "42f2dcbc-b02c-4292-98ff-133fe6c4b5a7": {
-        "checked": "2027-01-02T00:01:07+00:00",
+        "checked": "2027-01-02T00:30:50+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-03",
@@ -257427,7 +257469,7 @@
         "documents": 1
       },
       "b5f85388-de26-4e67-be6a-3bda136604ae": {
-        "checked": "2027-01-02T00:01:07+00:00",
+        "checked": "2027-01-02T00:30:50+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-03",
@@ -257435,7 +257477,7 @@
         "documents": 41
       },
       "bd0b6951-d6cf-4609-9cf9-810712dbd67d": {
-        "checked": "2027-01-02T00:01:07+00:00",
+        "checked": "2027-01-02T00:30:50+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-10",
@@ -257443,7 +257485,7 @@
         "documents": 1
       },
       "d8a8b9b0-d4f7-4b40-bd69-8939700e04b6": {
-        "checked": "2027-01-02T00:01:07+00:00",
+        "checked": "2027-01-02T00:30:50+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-10",
@@ -257451,7 +257493,7 @@
         "documents": 43
       },
       "250bb8c3-b2a9-4eda-b56e-44f612becf26": {
-        "checked": "2027-01-02T00:01:07+00:00",
+        "checked": "2027-01-02T00:30:50+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-11-17",
@@ -257459,7 +257501,7 @@
         "documents": 1
       },
       "983827f6-8833-455c-80d9-c880a2263c1b": {
-        "checked": "2027-01-02T00:01:07+00:00",
+        "checked": "2027-01-02T00:30:50+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-17",
@@ -257475,7 +257517,7 @@
         "documents": 1
       },
       "39bab978-e3d4-406f-86d2-60e143ad5468": {
-        "checked": "2027-01-01T23:30:51+00:00",
+        "checked": "2027-01-02T00:30:50+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-11-24",
@@ -257499,7 +257541,7 @@
         "documents": 50
       },
       "c608d673-ea57-4583-a971-6e70610c7f19": {
-        "checked": "2027-01-01T23:30:51+00:00",
+        "checked": "2027-01-02T00:30:50+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-08",
@@ -257507,7 +257549,7 @@
         "documents": 1
       },
       "e59ca5bc-d04d-4fd4-90ad-face2152315f": {
-        "checked": "2027-01-01T23:30:51+00:00",
+        "checked": "2027-01-02T00:30:50+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Openbare besluiten college",
         "date": "2026-12-08",
@@ -257515,7 +257557,7 @@
         "documents": 51
       },
       "2100189b-51e5-497d-a25a-a5fc132d5aab": {
-        "checked": "2027-01-01T23:30:51+00:00",
+        "checked": "2027-01-02T00:30:50+00:00",
         "gemeente": "alkmaar",
         "type": "B&W Agenda",
         "date": "2026-12-15",
@@ -257532,7 +257574,7 @@
       }
     },
     "meetings_listed": {
-      "alkmaar": "2027-01-02T00:01:11+00:00"
+      "alkmaar": "2027-01-02T00:30:54+00:00"
     },
     "reports": {
       "alkmaar": {
